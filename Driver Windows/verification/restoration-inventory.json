@@ -1,0 +1,229 @@
+{
+  "baseline_commit": "aef1e39fa2736d9cf7ddb2707fea61868a55c1c3",
+  "missing_entries_resolved": 55,
+  "restored_at_original_paths": 52,
+  "replaced_with_plain_text": 3,
+  "entries": [
+    {
+      "previous_manifest_path": "UNDERSTANDING-VERIFICATION.md",
+      "restored_path": "UNDERSTANDING-VERIFICATION.md"
+    },
+    {
+      "previous_manifest_path": "UPLOAD-GUIDE.md",
+      "restored_path": "UPLOAD-GUIDE.md"
+    },
+    {
+      "previous_manifest_path": "verification/Driver-Byte-Verification.pdf",
+      "restored_path": "verification/Driver-Byte-Verification.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/disc-byte-verification.json",
+      "restored_path": "verification/evidence/disc-byte-verification.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/disc-extraction.json",
+      "restored_path": "verification/evidence/disc-extraction.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/Driver-Disc-Byte-Verification.txt",
+      "restored_path": "verification/evidence/Driver-Disc-Byte-Verification.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/extract_reference_from_disc.py",
+      "restored_path": "verification/evidence/extract_reference_from_disc.py"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/credits-checks/link-entry-tu.tsv",
+      "restored_path": "verification/evidence/matching/credits-checks/link-entry-tu.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/credits-checks/link-entry.tsv",
+      "restored_path": "verification/evidence/matching/credits-checks/link-entry.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/final-byte-verification.json",
+      "restored_path": "verification/evidence/matching/final-byte-verification.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/final-function/link.tsv",
+      "restored_path": "verification/evidence/matching/final-function/link.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/final-main-build.log",
+      "restored_path": "verification/evidence/matching/final-main-build.log"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/final-overlays-build.log",
+      "restored_path": "verification/evidence/matching/final-overlays-build.log"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-copy-final.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-copy-final.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-copy.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-copy.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-cred-tu.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-cred-tu.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-face.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-face.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-rect-tu.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-rect-tu.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-rect.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-rect.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/frontend-checks/link-tu.tsv",
+      "restored_path": "verification/evidence/matching/frontend-checks/link-tu.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/integrity-nine.json",
+      "restored_path": "verification/evidence/matching/integrity-nine.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/main-checks/link-felony.tsv",
+      "restored_path": "verification/evidence/matching/main-checks/link-felony.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/main-checks/link-pathfind.tsv",
+      "restored_path": "verification/evidence/matching/main-checks/link-pathfind.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/main-checks/link-roadbits.tsv",
+      "restored_path": "verification/evidence/matching/main-checks/link-roadbits.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/main-checks/link20.tsv",
+      "restored_path": "verification/evidence/matching/main-checks/link20.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/main-checks/link62.tsv",
+      "restored_path": "verification/evidence/matching/main-checks/link62.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/mcard-checks/link75.tsv",
+      "restored_path": "verification/evidence/matching/mcard-checks/link75.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/mcard-checks/link96.tsv",
+      "restored_path": "verification/evidence/matching/mcard-checks/link96.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/mcard-checks/tu75.tsv",
+      "restored_path": "verification/evidence/matching/mcard-checks/tu75.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/mcard-checks/tu96.tsv",
+      "restored_path": "verification/evidence/matching/mcard-checks/tu96.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/mulhi-projection-review.json",
+      "restored_path": "verification/evidence/matching/mulhi-projection-review.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/result.json",
+      "restored_path": "verification/evidence/matching/result.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/root-mcard91/link.tsv",
+      "restored_path": "verification/evidence/matching/root-mcard91/link.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/matching/root-mcard91/tu.tsv",
+      "restored_path": "verification/evidence/matching/root-mcard91/tu.tsv"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/native-current-source.json",
+      "restored_path": "verification/evidence/native-current-source.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/native-export-validation.json",
+      "restored_path": "verification/evidence/native-export-validation.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/native-export.json",
+      "restored_path": "verification/evidence/native-export.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/native-scope.json",
+      "restored_path": "verification/evidence/native-scope.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/package-audit.json",
+      "restored_path": "verification/evidence/package-audit.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/python-requirements.txt",
+      "restored_path": "verification/evidence/python-requirements.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/reference-build-recheck.log",
+      "restored_path": "verification/evidence/reference-build-recheck.log"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/reference-current-build.json",
+      "restored_path": "verification/evidence/reference-current-build.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/reference-current-build.txt",
+      "restored_path": "verification/evidence/reference-current-build.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/source-state.json",
+      "restored_path": "verification/evidence/source-state.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/verification.json",
+      "restored_path": "verification/evidence/verification.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/verification.txt",
+      "restored_path": "verification/evidence/verification.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/verifier-tests.json",
+      "restored_path": "verification/evidence/verifier-tests.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/verify_binaries.py",
+      "restored_path": "verification/evidence/verify_binaries.py"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/windows-gameplay.txt",
+      "restored_path": "verification/evidence/windows-gameplay.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/windows-native-verification.json",
+      "restored_path": "verification/evidence/windows-native-verification.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/windows-source-update.json",
+      "restored_path": "verification/evidence/windows-source-update.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/WinMerge-Binary-Comparison.html",
+      "restored_path": "verification/evidence/WinMerge-Binary-Comparison.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/WinMerge-Disc-Comparison.html",
+      "restored_path": "verification/evidence/WinMerge-Disc-Comparison.txt"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/winmerge-disc-verification.json",
+      "restored_path": "verification/evidence/winmerge-disc-verification.json"
+    },
+    {
+      "previous_manifest_path": "verification/evidence/winmerge-verification.json",
+      "restored_path": "verification/evidence/winmerge-verification.json"
+    }
+  ],
+  "scope": "Documentation, verification tools and evidence restoration. Native and PS1 game source files are unchanged."
+}

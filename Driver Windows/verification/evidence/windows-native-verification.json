@@ -1,0 +1,122 @@
+{
+  "verified_at_utc": "2026-12-01T07:49:22.585437+00:00",
+  "target": "native Windows x64 development port",
+  "pe_machine": "AMD64 / PE32+",
+  "driver_exe_sha256": "34db53559cf420427f5eb788d81010e40d1cda0ba37e1f3a5cc06f03373a2c0b",
+  "runtime_zip_sha256": "13412b0d538122e6a5a5adf40dc601f9315c488f33c95309693f04d58f99a0f6",
+  "packaged_text_section_matches_tested_build": true,
+  "final_packaged_controls_test": {
+    "exit_code": 0,
+    "quit_vblank": 3500,
+    "opened_and_returned": true
+  },
+  "gameplay_test_build_sha256": "6928cbbd78b039d7c0a9728abeb0e436fc5da02768671869ccb1db5d14c83e04",
+  "subsequent_change": "Controls guide now opens and closes the menu display transition. Keyboard mapping is unchanged from the gameplay-tested build.",
+  "zip_crc_and_manifest_hashes": "pass",
+  "runtime_game_assets_included": false,
+  "components": {
+    "address_layout": "pass",
+    "rle_decode": "pass",
+    "windows_save": "pass",
+    "windows_keyboard": "pass",
+    "colour_endpoints": "pass"
+  },
+  "controls_regression": {
+    "exit_code": 0,
+    "opens": 2,
+    "closes": 2,
+    "first_exit_key": "Backspace",
+    "second_exit_key": "Enter",
+    "input_method": "D1_KEYS feeds SDL scancode states through the same keyboard mapping used by live input",
+    "script": "1800=A,1900=A,2100=Return,2300=S,2400=S,2600=Return,3100=Backspace,3300=Return,3600=Return,3800=Backspace,4000=A,4200=Return,4400=Return,4600-6000=W,5100-5400=A,6100=Escape,6400=Escape,6500-6800=W",
+    "quit_vblank": 7000
+  },
+  "packaged_controls_regression": {
+    "exit_code": 0,
+    "opened_and_returned": true,
+    "input_method": "D1_KEYS through live keyboard mapping",
+    "script": "1800=A,1900=A,2100=Return,2300=S,2400=S,2600=Return,3100=Backspace,3300=Return,3600=Return,3800=Backspace,4000=A,4200=Return,4400=Return,4600=Return,4800-6000=W,5100-5400=A,6100=Escape,6400=Escape,6500-6800=W"
+  },
+  "driving_telemetry": [
+    {
+      "tick": 0,
+      "position": [
+        134000,
+        164,
+        420739
+      ],
+      "speed": 0
+    },
+    {
+      "tick": 120,
+      "position": [
+        125796,
+        164,
+        420735
+      ],
+      "speed": 175
+    },
+    {
+      "tick": 240,
+      "position": [
+        115210,
+        175,
+        417271
+      ],
+      "speed": 93
+    },
+    {
+      "tick": 360,
+      "position": [
+        117092,
+        171,
+        416766
+      ],
+      "speed": 67
+    },
+    {
+      "tick": 480,
+      "position": [
+        125668,
+        182,
+        399093
+      ],
+      "speed": 251
+    },
+    {
+      "tick": 600,
+      "position": [
+        127816,
+        163,
+        391404
+      ],
+      "speed": 124
+    },
+    {
+      "tick": 720,
+      "position": [
+        128026,
+        192,
+        389906
+      ],
+      "speed": 1
+    },
+    {
+      "tick": 840,
+      "position": [
+        128011,
+        192,
+        389881
+      ],
+      "speed": 1
+    }
+  ],
+  "runtime_architecture": "Game functions compile to x86-64. No Sony BIOS or PS1 CPU interpreter/JIT is included.",
+  "limits": [
+    "Not a full campaign test.",
+    "Physical controller and speaker output were not tested in this pass.",
+    "UK/PAL data remains unverified.",
+    "Windows machine code is not byte-identical to the PS1 reference.",
+    "Android was not rebuilt or tested in this pass."
+  ]
+}

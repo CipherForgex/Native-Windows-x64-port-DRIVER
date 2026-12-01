@@ -1,0 +1,8 @@
+[driver] native Windows x64 startup (no BIOS, no CPU emulator)
+[driver1] data path verification-workspace/private/pcdata stat=0 errno=0 mode=40777 index=0 errno=0
+[pc_cd] 162 files from verification-workspace/private/pcdata/DISC.LBA
+PASS: FRONTEND.BIN loaded and fixed up (78600 bytes)
+PASS: MCARD.BIN loaded and fixed up (50312 bytes)
+PASS: CRED.BIN loaded and fixed up (79992 bytes)
+PASS: IVIEW.BIN loaded and fixed up (17120 bytes)
+PASS: native startup mappings, data initializers and main executable fixups

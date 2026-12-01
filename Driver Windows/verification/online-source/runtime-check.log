@@ -1,0 +1,26 @@
+[driver] native Windows x64 startup (no BIOS, no CPU emulator)
+[driver1] data path verification-workspace/private/pcdata stat=0 errno=0 mode=40777 index=0 errno=0
+[Psy-X] Initialising Psy-X 2.8
+[Psy-X] Build date: Dec  1 2026:08:38:08
+[Psy-X] *Video adapter: Intel(R) Iris(R) Xe Graphics by Intel
+[Psy-X] *OpenGL version: 3.3.0 - Build 30.0.101.2079
+[Psy-X] *GLSL version: 3.30 - Build 30.0.101.2079
+[mods] driver1_mods.ini not found: defaults (skip_garage_test=1)
+[Psy-X] display 640x480: picture 640x480 at 0,0, scene 640x480 (mode 0, filter linear, render scale 0)
+[pc_cd] 162 files from verification-workspace/private/pcdata/DISC.LBA
+[Psy-X] found sound device: OpenAL Soft
+[Psy-X] PSX SPU effects are supported and initialized
+[mcard] created formatted card card1.mcd
+[mcard] card card1.mcd
+[mcard] card card1.mcd
+[driver1] NFMV\NFMV.EXE not loaded (NFMV runs in-process, port/pc/pc_fmv.c)
+[fmv] movie 0 skipped (D1_FMV=0, or a D1_PAD run without D1_FMV=1)
+[Psy-X] found sound device: OpenAL Soft
+[Psy-X] PSX SPU effects are supported and initialized
+[driving] tick=0 car=(134000,164,420739) speed=0
+[driving] tick=120 car=(125972,164,420736) speed=173
+[driving] tick=240 car=(116424,164,423557) speed=109
+[driving] tick=360 car=(138226,176,424224) speed=38
+[driving] tick=480 car=(136696,164,419679) speed=68
+[driver1] D1_QUIT: exit at vblank 4200
+---- LOG CLOSED ----

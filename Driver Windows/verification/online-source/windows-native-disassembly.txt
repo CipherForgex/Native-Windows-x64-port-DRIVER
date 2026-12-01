@@ -1,0 +1,934 @@
+
+verification-workspace\build-windows\driver.exe:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140057fc0 <func_0002360C>:
+140057fc0: 48 83 ec 78                 	subq	$0x78, %rsp
+140057fc4: 31 c0                       	xorl	%eax, %eax
+140057fc6: 80 3d 54 c1 47 00 00        	cmpb	$0x0, 0x47c154(%rip)    # 0x1404d4121 <D_00096899>
+140057fcd: 88 44 24 53                 	movb	%al, 0x53(%rsp)
+140057fd1: 75 10                       	jne	0x140057fe3 <func_0002360C+0x23>
+140057fd3: 83 3d fa c0 47 00 00        	cmpl	$0x0, 0x47c0fa(%rip)    # 0x1404d40d4 <AttractMode>
+140057fda: 0f 95 c0                    	setne	%al
+140057fdd: 34 ff                       	xorb	$-0x1, %al
+140057fdf: 88 44 24 53                 	movb	%al, 0x53(%rsp)
+140057fe3: 8a 44 24 53                 	movb	0x53(%rsp), %al
+140057fe7: 24 01                       	andb	$0x1, %al
+140057fe9: 0f b6 c8                    	movzbl	%al, %ecx
+140057fec: e8 5f 55 07 00              	callq	0x1400cd550 <PC_SetDrivingInput>
+140057ff1: 89 44 24 74                 	movl	%eax, 0x74(%rsp)
+140057ff5: c7 44 24 70 00 00 00 00     	movl	$0x0, 0x70(%rsp)
+140057ffd: 83 3d c8 c0 47 00 02        	cmpl	$0x2, 0x47c0c8(%rip)    # 0x1404d40cc <D_0009683C>
+140058004: 75 1a                       	jne	0x140058020 <func_0002360C+0x60>
+140058006: 83 3d bb c0 47 00 05        	cmpl	$0x5, 0x47c0bb(%rip)    # 0x1404d40c8 <D_00096834>
+14005800d: 74 09                       	je	0x140058018 <func_0002360C+0x58>
+14005800f: 83 3d b2 c0 47 00 03        	cmpl	$0x3, 0x47c0b2(%rip)    # 0x1404d40c8 <D_00096834>
+140058016: 75 08                       	jne	0x140058020 <func_0002360C+0x60>
+140058018: c7 44 24 70 01 00 00 00     	movl	$0x1, 0x70(%rsp)
+140058020: 8b 44 24 70                 	movl	0x70(%rsp), %eax
+140058024: 89 05 a6 c0 47 00           	movl	%eax, 0x47c0a6(%rip)    # 0x1404d40d0 <D_00096840>
+14005802a: b9 02 00 00 00              	movl	$0x2, %ecx
+14005802f: ba 40 01 00 00              	movl	$0x140, %edx            # imm = 0x140
+140058034: 41 b8 00 02 00 00           	movl	$0x200, %r8d            # imm = 0x200
+14005803a: e8 01 33 04 00              	callq	0x14009b340 <CloseShutters>
+14005803f: e8 8c f7 03 00              	callq	0x1400977d0 <func_0003336C>
+140058044: b9 17 00 00 00              	movl	$0x17, %ecx
+140058049: e8 a2 de fc ff              	callq	0x140025ef0 <DentCar>
+14005804e: e8 9d 3b 04 00              	callq	0x14009bbf0 <func_000513B4>
+140058053: e8 d8 3d 04 00              	callq	0x14009be30 <func_00051540>
+140058058: e8 43 3b 04 00              	callq	0x14009bba0 <func_00051374>
+14005805d: b9 34 12 00 00              	movl	$0x1234, %ecx           # imm = 0x1234
+140058062: e8 f9 e6 06 00              	callq	0x1400c6760 <func_00077D7C>
+140058067: c6 05 b1 c0 47 00 00        	movb	$0x0, 0x47c0b1(%rip)    # 0x1404d411f <cameraview>
+14005806e: 48 8b 05 c3 14 3d 00        	movq	0x3d14c3(%rip), %rax    # 0x140429538 <.refptr.D_00097534>
+140058075: c7 00 00 00 00 00           	movl	$0x0, (%rax)
+14005807b: 48 8b 05 ee 14 3d 00        	movq	0x3d14ee(%rip), %rax    # 0x140429570 <.refptr.D_0009757C>
+140058082: c7 00 00 00 00 00           	movl	$0x0, (%rax)
+140058088: e8 43 01 04 00              	callq	0x1400981d0 <func_00033AF8>
+14005808d: e8 6e e1 03 00              	callq	0x140096200 <func_0004E08C>
+140058092: e8 e9 f4 fe ff              	callq	0x140047580 <func_0004C438>
+140058097: 48 8b 05 ea 0f 3d 00        	movq	0x3d0fea(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+14005809e: 83 38 05                    	cmpl	$0x5, (%rax)
+1400580a1: 74 11                       	je	0x1400580b4 <func_0002360C+0xf4>
+1400580a3: 48 8b 05 16 15 3d 00        	movq	0x3d1516(%rip), %rax    # 0x1404295c0 <.refptr.D_0009763C>
+1400580aa: 83 38 00                    	cmpl	$0x0, (%rax)
+1400580ad: 75 05                       	jne	0x1400580b4 <func_0002360C+0xf4>
+1400580af: e8 4c df 03 00              	callq	0x140096000 <func_0004DE58>
+1400580b4: 48 8b 05 15 0e 3d 00        	movq	0x3d0e15(%rip), %rax    # 0x140428ed0 <.refptr.D_00096C94>
+1400580bb: 8b 08                       	movl	(%rax), %ecx
+1400580bd: e8 ce d3 03 00              	callq	0x140095490 <SetMasterVolume>
+1400580c2: 48 8b 05 ff 0d 3d 00        	movq	0x3d0dff(%rip), %rax    # 0x140428ec8 <.refptr.D_00096C90>
+1400580c9: 8b 08                       	movl	(%rax), %ecx
+1400580cb: e8 d0 e5 03 00              	callq	0x1400966a0 <func_0004E454>
+1400580d0: 83 3d f5 c3 47 00 00        	cmpl	$0x0, 0x47c3f5(%rip)    # 0x1404d44cc <D_0009709C>
+1400580d7: 0f 85 06 0b 00 00           	jne	0x140058be3 <func_0002360C+0xc23>
+1400580dd: 83 3d b8 c3 47 00 03        	cmpl	$0x3, 0x47c3b8(%rip)    # 0x1404d449c <CameraCnt>
+1400580e4: 75 13                       	jne	0x1400580f9 <func_0002360C+0x139>
+1400580e6: 83 3d db bf 47 00 02        	cmpl	$0x2, 0x47bfdb(%rip)    # 0x1404d40c8 <D_00096834>
+1400580ed: 74 0a                       	je	0x1400580f9 <func_0002360C+0x139>
+1400580ef: b9 01 00 00 00              	movl	$0x1, %ecx
+1400580f4: e8 e7 e4 03 00              	callq	0x1400965e0 <StartXM>
+1400580f9: e8 92 f8 03 00              	callq	0x140097990 <func_000334B4>
+1400580fe: 83 3d 97 bf 47 00 01        	cmpl	$0x1, 0x47bf97(%rip)    # 0x1404d409c <D_00096800>
+140058105: 75 14                       	jne	0x14005811b <func_0002360C+0x15b>
+140058107: e8 64 01 fc ff              	callq	0x140018270 <func_1E19B4>
+14005810c: 83 f8 00                    	cmpl	$0x0, %eax
+14005810f: 74 0a                       	je	0x14005811b <func_0002360C+0x15b>
+140058111: c7 05 b1 c3 47 00 07 00 00 00       	movl	$0x7, 0x47c3b1(%rip) # 0x1404d44cc <D_0009709C>
+14005811b: 83 3d be bf 47 00 00        	cmpl	$0x0, 0x47bfbe(%rip)    # 0x1404d40e0 <gNight>
+140058122: 75 09                       	jne	0x14005812d <func_0002360C+0x16d>
+140058124: 83 3d 9d bf 47 00 03        	cmpl	$0x3, 0x47bf9d(%rip)    # 0x1404d40c8 <D_00096834>
+14005812b: 75 05                       	jne	0x140058132 <func_0002360C+0x172>
+14005812d: e8 ae 4a fc ff              	callq	0x14001cbe0 <func_000430B8>
+140058132: e8 d9 3a 04 00              	callq	0x14009bc10 <func_000513D4>
+140058137: e8 64 3c 04 00              	callq	0x14009bda0 <func_000514E0>
+14005813c: 48 8b 05 f5 13 3d 00        	movq	0x3d13f5(%rip), %rax    # 0x140429538 <.refptr.D_00097534>
+140058143: 83 38 03                    	cmpl	$0x3, (%rax)
+140058146: 75 0a                       	jne	0x140058152 <func_0002360C+0x192>
+140058148: b9 01 00 00 00              	movl	$0x1, %ecx
+14005814d: e8 8e f1 08 00              	callq	0x1400e72e0 <SetDispMask>
+140058152: 48 8b 05 d7 13 3d 00        	movq	0x3d13d7(%rip), %rax    # 0x140429530 <.refptr.D_0009752C>
+140058159: 66 8b 00                    	movw	(%rax), %ax
+14005815c: 66 89 44 24 62              	movw	%ax, 0x62(%rsp)
+140058161: 0f b7 44 24 62              	movzwl	0x62(%rsp), %eax
+140058166: 25 00 20 00 00              	andl	$0x2000, %eax           # imm = 0x2000
+14005816b: 83 f8 00                    	cmpl	$0x0, %eax
+14005816e: 74 28                       	je	0x140058198 <func_0002360C+0x1d8>
+140058170: 0f b7 44 24 62              	movzwl	0x62(%rsp), %eax
+140058175: 25 00 80 00 00              	andl	$0x8000, %eax           # imm = 0x8000
+14005817a: 83 f8 00                    	cmpl	$0x0, %eax
+14005817d: 74 17                       	je	0x140058196 <func_0002360C+0x1d6>
+14005817f: 0f b7 44 24 62              	movzwl	0x62(%rsp), %eax
+140058184: 25 ff 5f 00 00              	andl	$0x5fff, %eax           # imm = 0x5FFF
+140058189: 66 89 c1                    	movw	%ax, %cx
+14005818c: 48 8b 05 9d 13 3d 00        	movq	0x3d139d(%rip), %rax    # 0x140429530 <.refptr.D_0009752C>
+140058193: 66 89 08                    	movw	%cx, (%rax)
+140058196: eb 00                       	jmp	0x140058198 <func_0002360C+0x1d8>
+140058198: 48 8b 05 91 13 3d 00        	movq	0x3d1391(%rip), %rax    # 0x140429530 <.refptr.D_0009752C>
+14005819f: 66 8b 00                    	movw	(%rax), %ax
+1400581a2: 66 89 05 0b c3 47 00        	movw	%ax, 0x47c30b(%rip)     # 0x1404d44b4 <D_00097124>
+1400581a9: 48 8b 05 00 0f 3d 00        	movq	0x3d0f00(%rip), %rax    # 0x1404290b0 <.refptr.D_00096FE4>
+1400581b0: 83 38 00                    	cmpl	$0x0, (%rax)
+1400581b3: 7e 20                       	jle	0x1400581d5 <func_0002360C+0x215>
+1400581b5: 83 3d e8 c2 47 00 00        	cmpl	$0x0, 0x47c2e8(%rip)    # 0x1404d44a4 <D_00097080>
+1400581bc: 74 17                       	je	0x1400581d5 <func_0002360C+0x215>
+1400581be: 48 8b 05 eb 0e 3d 00        	movq	0x3d0eeb(%rip), %rax    # 0x1404290b0 <.refptr.D_00096FE4>
+1400581c5: 8b 08                       	movl	(%rax), %ecx
+1400581c7: 83 c1 ff                    	addl	$-0x1, %ecx
+1400581ca: 48 8b 05 df 0e 3d 00        	movq	0x3d0edf(%rip), %rax    # 0x1404290b0 <.refptr.D_00096FE4>
+1400581d1: 89 08                       	movl	%ecx, (%rax)
+1400581d3: eb 0d                       	jmp	0x1400581e2 <func_0002360C+0x222>
+1400581d5: 48 8b 05 d4 0e 3d 00        	movq	0x3d0ed4(%rip), %rax    # 0x1404290b0 <.refptr.D_00096FE4>
+1400581dc: c7 00 00 00 00 00           	movl	$0x0, (%rax)
+1400581e2: 83 3d 13 bf 47 00 00        	cmpl	$0x0, 0x47bf13(%rip)    # 0x1404d40fc <D_00096874>
+1400581e9: 75 11                       	jne	0x1400581fc <func_0002360C+0x23c>
+1400581eb: 48 8b 05 96 0e 3d 00        	movq	0x3d0e96(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+1400581f2: 83 38 05                    	cmpl	$0x5, (%rax)
+1400581f5: 75 05                       	jne	0x1400581fc <func_0002360C+0x23c>
+1400581f7: e8 e4 e7 ff ff              	callq	0x1400569e0 <func_00022168>
+1400581fc: 0f b6 05 1c bf 47 00        	movzbl	0x47bf1c(%rip), %eax    # 0x1404d411f <cameraview>
+140058203: 48 89 44 24 48              	movq	%rax, 0x48(%rsp)
+140058208: 48 83 e8 08                 	subq	$0x8, %rax
+14005820c: 0f 87 76 01 00 00           	ja	0x140058388 <func_0002360C+0x3c8>
+140058212: 48 8b 4c 24 48              	movq	0x48(%rsp), %rcx
+140058217: 48 8d 05 8a e8 36 00        	leaq	0x36e88a(%rip), %rax    # 0x1403c6aa8 <.rdata+0x88>
+14005821e: 48 63 0c 88                 	movslq	(%rax,%rcx,4), %rcx
+140058222: 48 01 c8                    	addq	%rcx, %rax
+140058225: ff e0                       	jmpq	*%rax
+140058227: 0f b6 05 f3 be 47 00        	movzbl	0x47bef3(%rip), %eax    # 0x1404d4121 <D_00096899>
+14005822e: 83 f8 00                    	cmpl	$0x0, %eax
+140058231: 75 0d                       	jne	0x140058240 <func_0002360C+0x280>
+140058233: 8b 0d d7 be 47 00           	movl	0x47bed7(%rip), %ecx    # 0x1404d4110 <D_00096888>
+140058239: e8 c2 c6 fa ff              	callq	0x140004900 <func_0003CFE8>
+14005823e: eb 07                       	jmp	0x140058247 <func_0002360C+0x287>
+140058240: 31 c9                       	xorl	%ecx, %ecx
+140058242: e8 b9 c6 fa ff              	callq	0x140004900 <func_0003CFE8>
+140058247: e9 3c 01 00 00              	jmp	0x140058388 <func_0002360C+0x3c8>
+14005824c: 0f b6 05 ce be 47 00        	movzbl	0x47bece(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058253: 83 f8 00                    	cmpl	$0x0, %eax
+140058256: 75 16                       	jne	0x14005826e <func_0002360C+0x2ae>
+140058258: 48 8b 05 29 0e 3d 00        	movq	0x3d0e29(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+14005825f: 83 38 05                    	cmpl	$0x5, (%rax)
+140058262: 75 0a                       	jne	0x14005826e <func_0002360C+0x2ae>
+140058264: 48 8b 05 55 53 3d 00        	movq	0x3d5355(%rip), %rax    # 0x14042d5c0 <.refptr.tracking_car>
+14005826b: c6 00 01                    	movb	$0x1, (%rax)
+14005826e: 8b 0d a4 be 47 00           	movl	0x47bea4(%rip), %ecx    # 0x1404d4118 <D_00096890>
+140058274: ba 01 00 00 00              	movl	$0x1, %edx
+140058279: e8 a2 cc fa ff              	callq	0x140004f20 <PlaceCameraAtLocation>
+14005827e: e9 05 01 00 00              	jmp	0x140058388 <func_0002360C+0x3c8>
+140058283: 48 63 05 8a be 47 00        	movslq	0x47be8a(%rip), %rax    # 0x1404d4114 <D_0009688C>
+14005828a: 48 8b 0d 9f 33 3d 00        	movq	0x3d339f(%rip), %rcx    # 0x14042b630 <.refptr.car_data>
+140058291: 48 69 c0 8c 01 00 00        	imulq	$0x18c, %rax, %rax      # imm = 0x18C
+140058298: 48 01 c1                    	addq	%rax, %rcx
+14005829b: e8 b0 38 ff ff              	callq	0x14004bb50 <func_0001D590>
+1400582a0: 8b 0d 6e be 47 00           	movl	0x47be6e(%rip), %ecx    # 0x1404d4114 <D_0009688C>
+1400582a6: ba 01 00 00 00              	movl	$0x1, %edx
+1400582ab: e8 00 d0 fa ff              	callq	0x1400052b0 <func_0003D810>
+1400582b0: e9 d3 00 00 00              	jmp	0x140058388 <func_0002360C+0x3c8>
+1400582b5: 48 63 05 58 be 47 00        	movslq	0x47be58(%rip), %rax    # 0x1404d4114 <D_0009688C>
+1400582bc: 48 8b 0d 6d 33 3d 00        	movq	0x3d336d(%rip), %rcx    # 0x14042b630 <.refptr.car_data>
+1400582c3: 48 69 c0 8c 01 00 00        	imulq	$0x18c, %rax, %rax      # imm = 0x18C
+1400582ca: 48 01 c1                    	addq	%rax, %rcx
+1400582cd: e8 7e 38 ff ff              	callq	0x14004bb50 <func_0001D590>
+1400582d2: 8b 0d 3c be 47 00           	movl	0x47be3c(%rip), %ecx    # 0x1404d4114 <D_0009688C>
+1400582d8: 31 d2                       	xorl	%edx, %edx
+1400582da: e8 d1 cf fa ff              	callq	0x1400052b0 <func_0003D810>
+1400582df: e9 a4 00 00 00              	jmp	0x140058388 <func_0002360C+0x3c8>
+1400582e4: 48 63 05 29 be 47 00        	movslq	0x47be29(%rip), %rax    # 0x1404d4114 <D_0009688C>
+1400582eb: 48 8b 0d 3e 33 3d 00        	movq	0x3d333e(%rip), %rcx    # 0x14042b630 <.refptr.car_data>
+1400582f2: 48 69 c0 8c 01 00 00        	imulq	$0x18c, %rax, %rax      # imm = 0x18C
+1400582f9: 48 01 c1                    	addq	%rax, %rcx
+1400582fc: e8 4f 38 ff ff              	callq	0x14004bb50 <func_0001D590>
+140058301: 8b 0d 0d be 47 00           	movl	0x47be0d(%rip), %ecx    # 0x1404d4114 <D_0009688C>
+140058307: 31 d2                       	xorl	%edx, %edx
+140058309: e8 a2 cf fa ff              	callq	0x1400052b0 <func_0003D810>
+14005830e: eb 78                       	jmp	0x140058388 <func_0002360C+0x3c8>
+140058310: 48 8b 05 71 0d 3d 00        	movq	0x3d0d71(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+140058317: 83 38 03                    	cmpl	$0x3, (%rax)
+14005831a: 75 07                       	jne	0x140058323 <func_0002360C+0x363>
+14005831c: e8 ef d1 fd ff              	callq	0x140035510 <func_0006DBC8>
+140058321: eb 24                       	jmp	0x140058347 <func_0002360C+0x387>
+140058323: 0f b6 05 f7 bd 47 00        	movzbl	0x47bdf7(%rip), %eax    # 0x1404d4121 <D_00096899>
+14005832a: 83 f8 00                    	cmpl	$0x0, %eax
+14005832d: 75 16                       	jne	0x140058345 <func_0002360C+0x385>
+14005832f: 48 8b 05 52 0d 3d 00        	movq	0x3d0d52(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+140058336: 83 38 05                    	cmpl	$0x5, (%rax)
+140058339: 75 0a                       	jne	0x140058345 <func_0002360C+0x385>
+14005833b: 48 8b 05 7e 52 3d 00        	movq	0x3d527e(%rip), %rax    # 0x14042d5c0 <.refptr.tracking_car>
+140058342: c6 00 01                    	movb	$0x1, (%rax)
+140058345: eb 00                       	jmp	0x140058347 <func_0002360C+0x387>
+140058347: 0f b6 05 d3 bd 47 00        	movzbl	0x47bdd3(%rip), %eax    # 0x1404d4121 <D_00096899>
+14005834e: 83 f8 00                    	cmpl	$0x0, %eax
+140058351: 75 0a                       	jne	0x14005835d <func_0002360C+0x39d>
+140058353: c7 05 bb bd 47 00 00 00 00 00       	movl	$0x0, 0x47bdbb(%rip) # 0x1404d4118 <D_00096890>
+14005835d: 8b 0d b5 bd 47 00           	movl	0x47bdb5(%rip), %ecx    # 0x1404d4118 <D_00096890>
+140058363: 31 d2                       	xorl	%edx, %edx
+140058365: e8 b6 cb fa ff              	callq	0x140004f20 <PlaceCameraAtLocation>
+14005836a: eb 1c                       	jmp	0x140058388 <func_0002360C+0x3c8>
+14005836c: 48 8b 0d 05 1c 3d 00        	movq	0x3d1c05(%rip), %rcx    # 0x140429f78 <.refptr.D_000C017C>
+140058373: e8 c8 cd fa ff              	callq	0x140005140 <func_0003D6C0>
+140058378: eb 0e                       	jmp	0x140058388 <func_0002360C+0x3c8>
+14005837a: 31 c9                       	xorl	%ecx, %ecx
+14005837c: e8 7f c5 fa ff              	callq	0x140004900 <func_0003CFE8>
+140058381: eb 05                       	jmp	0x140058388 <func_0002360C+0x3c8>
+140058383: e8 18 d4 fa ff              	callq	0x1400057a0 <func_0003DC00>
+140058388: 48 8b 05 21 1a 3d 00        	movq	0x3d1a21(%rip), %rax    # 0x140429db0 <.refptr.D_000BDCD8>
+14005838f: 48 8b 0d 82 32 3d 00        	movq	0x3d3282(%rip), %rcx    # 0x14042b618 <.refptr.camera_position>
+140058396: 48 8b 11                    	movq	(%rcx), %rdx
+140058399: 48 89 10                    	movq	%rdx, (%rax)
+14005839c: 48 8b 49 08                 	movq	0x8(%rcx), %rcx
+1400583a0: 48 89 48 08                 	movq	%rcx, 0x8(%rax)
+1400583a4: 48 8b 05 ad 0e 3d 00        	movq	0x3d0ead(%rip), %rax    # 0x140429258 <.refptr.D_00097148>
+1400583ab: c7 00 58 1b 00 00           	movl	$0x1b58, (%rax)         # imm = 0x1B58
+1400583b1: 48 8b 05 98 0e 3d 00        	movq	0x3d0e98(%rip), %rax    # 0x140429250 <.refptr.D_00097144>
+1400583b8: c7 00 28 23 00 00           	movl	$0x2328, (%rax)         # imm = 0x2328
+1400583be: 8b 05 14 c1 47 00           	movl	0x47c114(%rip), %eax    # 0x1404d44d8 <D_000970E4>
+1400583c4: 2d 00 01 00 00              	subl	$0x100, %eax            # imm = 0x100
+1400583c9: 6b c0 05                    	imull	$0x5, %eax, %eax
+1400583cc: c1 f8 04                    	sarl	$0x4, %eax
+1400583cf: b9 f4 01 00 00              	movl	$0x1f4, %ecx            # imm = 0x1F4
+1400583d4: 29 c1                       	subl	%eax, %ecx
+1400583d6: 48 8b 05 b3 0e 3d 00        	movq	0x3d0eb3(%rip), %rax    # 0x140429290 <.refptr.D_000971B4>
+1400583dd: 89 08                       	movl	%ecx, (%rax)
+1400583df: 48 8b 05 da 0c 3d 00        	movq	0x3d0cda(%rip), %rax    # 0x1404290c0 <.refptr.D_00097004>
+1400583e6: 83 38 00                    	cmpl	$0x0, (%rax)
+1400583e9: 74 0d                       	je	0x1400583f8 <func_0002360C+0x438>
+1400583eb: 83 3d 9e c0 47 00 64        	cmpl	$0x64, 0x47c09e(%rip)   # 0x1404d4490 <D_000970DC>
+1400583f2: 0f 8d ba 00 00 00           	jge	0x1400584b2 <func_0002360C+0x4f2>
+1400583f8: 8b 05 92 c0 47 00           	movl	0x47c092(%rip), %eax    # 0x1404d4490 <D_000970DC>
+1400583fe: 83 c0 ff                    	addl	$-0x1, %eax
+140058401: 89 05 89 c0 47 00           	movl	%eax, 0x47c089(%rip)    # 0x1404d4490 <D_000970DC>
+140058407: c7 05 ef bc 47 00 01 00 00 00       	movl	$0x1, 0x47bcef(%rip) # 0x1404d4100 <D_00096878>
+140058411: c7 05 fd bc 47 00 00 00 00 00       	movl	$0x0, 0x47bcfd(%rip) # 0x1404d4118 <D_00096890>
+14005841b: c6 05 fd bc 47 00 00        	movb	$0x0, 0x47bcfd(%rip)    # 0x1404d411f <cameraview>
+140058422: 48 8b 05 17 0a 3d 00        	movq	0x3d0a17(%rip), %rax    # 0x140428e40 <.refptr.D_00096A6C>
+140058429: 8b 08                       	movl	(%rax), %ecx
+14005842b: 83 e9 16                    	subl	$0x16, %ecx
+14005842e: 81 e1 ff 0f 00 00           	andl	$0xfff, %ecx            # imm = 0xFFF
+140058434: 48 8b 05 05 0a 3d 00        	movq	0x3d0a05(%rip), %rax    # 0x140428e40 <.refptr.D_00096A6C>
+14005843b: 89 08                       	movl	%ecx, (%rax)
+14005843d: 48 8b 05 e4 09 3d 00        	movq	0x3d09e4(%rip), %rax    # 0x140428e28 <.refptr.D_00096A60>
+140058444: 81 38 e8 03 00 00           	cmpl	$0x3e8, (%rax)          # imm = 0x3E8
+14005844a: 7d 2a                       	jge	0x140058476 <func_0002360C+0x4b6>
+14005844c: 48 8b 05 d5 09 3d 00        	movq	0x3d09d5(%rip), %rax    # 0x140428e28 <.refptr.D_00096A60>
+140058453: 8b 08                       	movl	(%rax), %ecx
+140058455: 83 c1 08                    	addl	$0x8, %ecx
+140058458: 48 8b 05 c9 09 3d 00        	movq	0x3d09c9(%rip), %rax    # 0x140428e28 <.refptr.D_00096A60>
+14005845f: 89 08                       	movl	%ecx, (%rax)
+140058461: 48 8b 05 c8 09 3d 00        	movq	0x3d09c8(%rip), %rax    # 0x140428e30 <.refptr.D_00096A64>
+140058468: 8b 08                       	movl	(%rax), %ecx
+14005846a: 83 c1 08                    	addl	$0x8, %ecx
+14005846d: 48 8b 05 bc 09 3d 00        	movq	0x3d09bc(%rip), %rax    # 0x140428e30 <.refptr.D_00096A64>
+140058474: 89 08                       	movl	%ecx, (%rax)
+140058476: 48 8b 05 13 05 3d 00        	movq	0x3d0513(%rip), %rax    # 0x140428990 <.refptr.D_0008A1DC>
+14005847d: 81 78 04 19 fc ff ff        	cmpl	$0xfffffc19, 0x4(%rax)  # imm = 0xFFFFFC19
+140058484: 7c 17                       	jl	0x14005849d <func_0002360C+0x4dd>
+140058486: 48 8b 05 03 05 3d 00        	movq	0x3d0503(%rip), %rax    # 0x140428990 <.refptr.D_0008A1DC>
+14005848d: 8b 48 04                    	movl	0x4(%rax), %ecx
+140058490: 83 e9 08                    	subl	$0x8, %ecx
+140058493: 48 8b 05 f6 04 3d 00        	movq	0x3d04f6(%rip), %rax    # 0x140428990 <.refptr.D_0008A1DC>
+14005849a: 89 48 04                    	movl	%ecx, 0x4(%rax)
+14005849d: 83 3d ec bf 47 00 00        	cmpl	$0x0, 0x47bfec(%rip)    # 0x1404d4490 <D_000970DC>
+1400584a4: 7d 0a                       	jge	0x1400584b0 <func_0002360C+0x4f0>
+1400584a6: c7 05 1c c0 47 00 01 00 00 00       	movl	$0x1, 0x47c01c(%rip) # 0x1404d44cc <D_0009709C>
+1400584b0: eb 00                       	jmp	0x1400584b2 <func_0002360C+0x4f2>
+1400584b2: c7 05 20 c0 47 00 00 00 00 00       	movl	$0x0, 0x47c020(%rip) # 0x1404d44dc <gLightsOn>
+1400584bc: 83 3d 21 bc 47 00 00        	cmpl	$0x0, 0x47bc21(%rip)    # 0x1404d40e4 <D_00096854>
+1400584c3: 74 0f                       	je	0x1400584d4 <func_0002360C+0x514>
+1400584c5: c7 05 11 c0 47 00 3c 00 00 00       	movl	$0x3c, 0x47c011(%rip) # 0x1404d44e0 <D_00097128>
+1400584cf: e9 6c 01 00 00              	jmp	0x140058640 <func_0002360C+0x680>
+1400584d4: 48 8b 05 2d 12 3d 00        	movq	0x3d122d(%rip), %rax    # 0x140429708 <.refptr.D_000977A8>
+1400584db: 83 38 00                    	cmpl	$0x0, (%rax)
+1400584de: 75 10                       	jne	0x1400584f0 <func_0002360C+0x530>
+1400584e0: 48 8b 05 19 12 3d 00        	movq	0x3d1219(%rip), %rax    # 0x140429700 <.refptr.D_000977A4>
+1400584e7: 83 38 00                    	cmpl	$0x0, (%rax)
+1400584ea: 0f 84 d2 00 00 00           	je	0x1400585c2 <func_0002360C+0x602>
+1400584f0: 48 8b 05 11 12 3d 00        	movq	0x3d1211(%rip), %rax    # 0x140429708 <.refptr.D_000977A8>
+1400584f7: 83 38 00                    	cmpl	$0x0, (%rax)
+1400584fa: 74 2d                       	je	0x140058529 <func_0002360C+0x569>
+1400584fc: 8b 05 aa bf 47 00           	movl	0x47bfaa(%rip), %eax    # 0x1404d44ac <D_00097118>
+140058502: c1 f8 07                    	sarl	$0x7, %eax
+140058505: 83 c0 1a                    	addl	$0x1a, %eax
+140058508: 89 44 24 5c                 	movl	%eax, 0x5c(%rsp)
+14005850c: 8b 44 24 5c                 	movl	0x5c(%rsp), %eax
+140058510: 89 05 ca bf 47 00           	movl	%eax, 0x47bfca(%rip)    # 0x1404d44e0 <D_00097128>
+140058516: 83 7c 24 5c 60              	cmpl	$0x60, 0x5c(%rsp)
+14005851b: 7e 0a                       	jle	0x140058527 <func_0002360C+0x567>
+14005851d: c7 05 b9 bf 47 00 60 00 00 00       	movl	$0x60, 0x47bfb9(%rip) # 0x1404d44e0 <D_00097128>
+140058527: eb 4f                       	jmp	0x140058578 <func_0002360C+0x5b8>
+140058529: 48 8b 05 30 09 3d 00        	movq	0x3d0930(%rip), %rax    # 0x140428e60 <.refptr.D_00096AA8>
+140058530: 80 38 00                    	cmpb	$0x0, (%rax)
+140058533: 74 18                       	je	0x14005854d <func_0002360C+0x58d>
+140058535: 8b 0d 71 bf 47 00           	movl	0x47bf71(%rip), %ecx    # 0x1404d44ac <D_00097118>
+14005853b: c1 f9 07                    	sarl	$0x7, %ecx
+14005853e: b8 4e 00 00 00              	movl	$0x4e, %eax
+140058543: 29 c8                       	subl	%ecx, %eax
+140058545: 89 05 95 bf 47 00           	movl	%eax, 0x47bf95(%rip)    # 0x1404d44e0 <D_00097128>
+14005854b: eb 16                       	jmp	0x140058563 <func_0002360C+0x5a3>
+14005854d: 8b 0d 59 bf 47 00           	movl	0x47bf59(%rip), %ecx    # 0x1404d44ac <D_00097118>
+140058553: c1 f9 05                    	sarl	$0x5, %ecx
+140058556: b8 80 00 00 00              	movl	$0x80, %eax
+14005855b: 29 c8                       	subl	%ecx, %eax
+14005855d: 89 05 7d bf 47 00           	movl	%eax, 0x47bf7d(%rip)    # 0x1404d44e0 <D_00097128>
+140058563: 83 3d 76 bf 47 00 1a        	cmpl	$0x1a, 0x47bf76(%rip)   # 0x1404d44e0 <D_00097128>
+14005856a: 7d 0a                       	jge	0x140058576 <func_0002360C+0x5b6>
+14005856c: c7 05 6a bf 47 00 1a 00 00 00       	movl	$0x1a, 0x47bf6a(%rip) # 0x1404d44e0 <D_00097128>
+140058576: eb 00                       	jmp	0x140058578 <func_0002360C+0x5b8>
+140058578: 48 8b 05 89 11 3d 00        	movq	0x3d1189(%rip), %rax    # 0x140429708 <.refptr.D_000977A8>
+14005857f: 83 38 00                    	cmpl	$0x0, (%rax)
+140058582: 74 13                       	je	0x140058597 <func_0002360C+0x5d7>
+140058584: 83 3d 55 bf 47 00 32        	cmpl	$0x32, 0x47bf55(%rip)   # 0x1404d44e0 <D_00097128>
+14005858b: 7d 0a                       	jge	0x140058597 <func_0002360C+0x5d7>
+14005858d: c7 05 45 bf 47 00 01 00 00 00       	movl	$0x1, 0x47bf45(%rip) # 0x1404d44dc <gLightsOn>
+140058597: 48 8b 05 62 11 3d 00        	movq	0x3d1162(%rip), %rax    # 0x140429700 <.refptr.D_000977A4>
+14005859e: 83 38 00                    	cmpl	$0x0, (%rax)
+1400585a1: 74 13                       	je	0x1400585b6 <func_0002360C+0x5f6>
+1400585a3: 83 3d 36 bf 47 00 50        	cmpl	$0x50, 0x47bf36(%rip)   # 0x1404d44e0 <D_00097128>
+1400585aa: 7d 0a                       	jge	0x1400585b6 <func_0002360C+0x5f6>
+1400585ac: c7 05 26 bf 47 00 01 00 00 00       	movl	$0x1, 0x47bf26(%rip) # 0x1404d44dc <gLightsOn>
+1400585b6: c7 05 20 bb 47 00 01 00 00 00       	movl	$0x1, 0x47bb20(%rip) # 0x1404d40e0 <gNight>
+1400585c0: eb 7c                       	jmp	0x14005863e <func_0002360C+0x67e>
+1400585c2: 83 3d 17 bb 47 00 00        	cmpl	$0x0, 0x47bb17(%rip)    # 0x1404d40e0 <gNight>
+1400585c9: 75 38                       	jne	0x140058603 <func_0002360C+0x643>
+1400585cb: 48 8b 05 8e 08 3d 00        	movq	0x3d088e(%rip), %rax    # 0x140428e60 <.refptr.D_00096AA8>
+1400585d2: 80 38 00                    	cmpb	$0x0, (%rax)
+1400585d5: 74 20                       	je	0x1400585f7 <func_0002360C+0x637>
+1400585d7: c7 05 ff be 47 00 4e 00 00 00       	movl	$0x4e, 0x47beff(%rip) # 0x1404d44e0 <D_00097128>
+1400585e1: 48 8b 05 80 08 3d 00        	movq	0x3d0880(%rip), %rax    # 0x140428e68 <.refptr.D_00096AA9>
+1400585e8: 0f b6 00                    	movzbl	(%rax), %eax
+1400585eb: 83 f8 00                    	cmpl	$0x0, %eax
+1400585ee: 75 05                       	jne	0x1400585f5 <func_0002360C+0x635>
+1400585f0: e8 cb d3 fc ff              	callq	0x1400259c0 <DoLightning>
+1400585f5: eb 0a                       	jmp	0x140058601 <func_0002360C+0x641>
+1400585f7: c7 05 df be 47 00 80 00 00 00       	movl	$0x80, 0x47bedf(%rip) # 0x1404d44e0 <D_00097128>
+140058601: eb 39                       	jmp	0x14005863c <func_0002360C+0x67c>
+140058603: c7 05 cf be 47 00 01 00 00 00       	movl	$0x1, 0x47becf(%rip) # 0x1404d44dc <gLightsOn>
+14005860d: c7 05 c9 be 47 00 1a 00 00 00       	movl	$0x1a, 0x47bec9(%rip) # 0x1404d44e0 <D_00097128>
+140058617: 48 8b 05 42 08 3d 00        	movq	0x3d0842(%rip), %rax    # 0x140428e60 <.refptr.D_00096AA8>
+14005861e: 0f b6 00                    	movzbl	(%rax), %eax
+140058621: 83 f8 00                    	cmpl	$0x0, %eax
+140058624: 74 14                       	je	0x14005863a <func_0002360C+0x67a>
+140058626: 48 8b 05 3b 08 3d 00        	movq	0x3d083b(%rip), %rax    # 0x140428e68 <.refptr.D_00096AA9>
+14005862d: 0f b6 00                    	movzbl	(%rax), %eax
+140058630: 83 f8 00                    	cmpl	$0x0, %eax
+140058633: 75 05                       	jne	0x14005863a <func_0002360C+0x67a>
+140058635: e8 86 d3 fc ff              	callq	0x1400259c0 <DoLightning>
+14005863a: eb 00                       	jmp	0x14005863c <func_0002360C+0x67c>
+14005863c: eb 00                       	jmp	0x14005863e <func_0002360C+0x67e>
+14005863e: eb 00                       	jmp	0x140058640 <func_0002360C+0x680>
+140058640: 83 3d 81 ba 47 00 03        	cmpl	$0x3, 0x47ba81(%rip)    # 0x1404d40c8 <D_00096834>
+140058647: 75 0a                       	jne	0x140058653 <func_0002360C+0x693>
+140058649: c7 05 89 be 47 00 01 00 00 00       	movl	$0x1, 0x47be89(%rip) # 0x1404d44dc <gLightsOn>
+140058653: 8b 05 87 be 47 00           	movl	0x47be87(%rip), %eax    # 0x1404d44e0 <D_00097128>
+140058659: 88 c1                       	movb	%al, %cl
+14005865b: 48 8b 05 9e 17 3d 00        	movq	0x3d179e(%rip), %rax    # 0x140429e00 <.refptr.D_000BDF94>
+140058662: 88 48 04                    	movb	%cl, 0x4(%rax)
+140058665: 8b 05 75 be 47 00           	movl	0x47be75(%rip), %eax    # 0x1404d44e0 <D_00097128>
+14005866b: 88 c1                       	movb	%al, %cl
+14005866d: 48 8b 05 8c 17 3d 00        	movq	0x3d178c(%rip), %rax    # 0x140429e00 <.refptr.D_000BDF94>
+140058674: 88 48 05                    	movb	%cl, 0x5(%rax)
+140058677: 8b 05 63 be 47 00           	movl	0x47be63(%rip), %eax    # 0x1404d44e0 <D_00097128>
+14005867d: 88 c1                       	movb	%al, %cl
+14005867f: 48 8b 05 7a 17 3d 00        	movq	0x3d177a(%rip), %rax    # 0x140429e00 <.refptr.D_000BDF94>
+140058686: 88 48 06                    	movb	%cl, 0x6(%rax)
+140058689: 8b 0d 51 be 47 00           	movl	0x47be51(%rip), %ecx    # 0x1404d44e0 <D_00097128>
+14005868f: 8b 05 4b be 47 00           	movl	0x47be4b(%rip), %eax    # 0x1404d44e0 <D_00097128>
+140058695: c1 e0 08                    	shll	$0x8, %eax
+140058698: 09 c1                       	orl	%eax, %ecx
+14005869a: 8b 05 40 be 47 00           	movl	0x47be40(%rip), %eax    # 0x1404d44e0 <D_00097128>
+1400586a0: c1 e0 10                    	shll	$0x10, %eax
+1400586a3: 09 c1                       	orl	%eax, %ecx
+1400586a5: 48 8b 05 8c 2f 3d 00        	movq	0x3d2f8c(%rip), %rax    # 0x14042b638 <.refptr.combointensity>
+1400586ac: 89 08                       	movl	%ecx, (%rax)
+1400586ae: 48 8b 05 6b 2c 3d 00        	movq	0x3d2c6b(%rip), %rax    # 0x14042b320 <.refptr.FastForward>
+1400586b5: 83 38 00                    	cmpl	$0x0, (%rax)
+1400586b8: 75 14                       	jne	0x1400586ce <func_0002360C+0x70e>
+1400586ba: e8 31 1d 00 00              	callq	0x14005a3f0 <func_00025748>
+1400586bf: 48 8b 05 02 07 3d 00        	movq	0x3d0702(%rip), %rax    # 0x140428dc8 <.refptr.D_00096980>
+1400586c6: c7 00 00 00 00 00           	movl	$0x0, (%rax)
+1400586cc: eb 05                       	jmp	0x1400586d3 <func_0002360C+0x713>
+1400586ce: e8 1d 5d fd ff              	callq	0x14002e3f0 <func_0002D79C>
+1400586d3: 0f b6 05 47 ba 47 00        	movzbl	0x47ba47(%rip), %eax    # 0x1404d4121 <D_00096899>
+1400586da: 83 f8 00                    	cmpl	$0x0, %eax
+1400586dd: 74 0e                       	je	0x1400586ed <func_0002360C+0x72d>
+1400586df: 83 3d ee b9 47 00 00        	cmpl	$0x0, 0x47b9ee(%rip)    # 0x1404d40d4 <AttractMode>
+1400586e6: 75 05                       	jne	0x1400586ed <func_0002360C+0x72d>
+1400586e8: e8 b3 09 fd ff              	callq	0x1400290a0 <func_00059B84>
+1400586ed: 48 8b 05 2c 2c 3d 00        	movq	0x3d2c2c(%rip), %rax    # 0x14042b320 <.refptr.FastForward>
+1400586f4: 83 38 00                    	cmpl	$0x0, (%rax)
+1400586f7: 75 0a                       	jne	0x140058703 <func_0002360C+0x743>
+1400586f9: e8 c2 a7 fc ff              	callq	0x140022ec0 <HandleDebris>
+1400586fe: e9 9d 00 00 00              	jmp	0x1400587a0 <func_0002360C+0x7e0>
+140058703: 8b 05 93 bd 47 00           	movl	0x47bd93(%rip), %eax    # 0x1404d449c <CameraCnt>
+140058709: 89 44 24 44                 	movl	%eax, 0x44(%rsp)
+14005870d: 48 8b 0d a4 2c 3d 00        	movq	0x3d2ca4(%rip), %rcx    # 0x14042b3b8 <.refptr.ReplayParameterPtr>
+140058714: e8 27 2d 0a 00              	callq	0x1400fb440 <d1_address_load>
+140058719: 89 c1                       	movl	%eax, %ecx
+14005871b: e8 50 2e 0a 00              	callq	0x1400fb570 <d1_require_address>
+140058720: 48 89 c1                    	movq	%rax, %rcx
+140058723: 8b 44 24 44                 	movl	0x44(%rsp), %eax
+140058727: 8b 09                       	movl	(%rcx), %ecx
+140058729: 83 e9 01                    	subl	$0x1, %ecx
+14005872c: 39 c8                       	cmpl	%ecx, %eax
+14005872e: 7d 6e                       	jge	0x14005879e <func_0002360C+0x7de>
+140058730: 8b 05 66 bd 47 00           	movl	0x47bd66(%rip), %eax    # 0x1404d449c <CameraCnt>
+140058736: 83 e0 1f                    	andl	$0x1f, %eax
+140058739: 89 44 24 58                 	movl	%eax, 0x58(%rsp)
+14005873d: 83 7c 24 58 10              	cmpl	$0x10, 0x58(%rsp)
+140058742: 7d 0a                       	jge	0x14005874e <func_0002360C+0x78e>
+140058744: 8b 44 24 58                 	movl	0x58(%rsp), %eax
+140058748: 89 44 24 54                 	movl	%eax, 0x54(%rsp)
+14005874c: eb 0d                       	jmp	0x14005875b <func_0002360C+0x79b>
+14005874e: b8 20 00 00 00              	movl	$0x20, %eax
+140058753: 2b 44 24 58                 	subl	0x58(%rsp), %eax
+140058757: 89 44 24 54                 	movl	%eax, 0x54(%rsp)
+14005875b: 8b 44 24 54                 	movl	0x54(%rsp), %eax
+14005875f: c1 e0 03                    	shll	$0x3, %eax
+140058762: 88 c1                       	movb	%al, %cl
+140058764: 45 31 c0                    	xorl	%r8d, %r8d
+140058767: 44 89 c2                    	movl	%r8d, %edx
+14005876a: e8 b1 28 03 00              	callq	0x14008b020 <SetTextColour>
+14005876f: 48 8d 0d 82 e4 36 00        	leaq	0x36e482(%rip), %rcx    # 0x1403c6bf8 <.rdata+0x1d8>
+140058776: ba 64 00 00 00              	movl	$0x64, %edx
+14005877b: 41 b8 1e 00 00 00           	movl	$0x1e, %r8d
+140058781: 41 b9 00 10 00 00           	movl	$0x1000, %r9d           # imm = 0x1000
+140058787: 31 c0                       	xorl	%eax, %eax
+140058789: c7 44 24 20 00 10 00 00     	movl	$0x1000, 0x20(%rsp)     # imm = 0x1000
+140058791: c7 44 24 28 00 00 00 00     	movl	$0x0, 0x28(%rsp)
+140058799: e8 72 35 03 00              	callq	0x14008bd10 <func_0005D164>
+14005879e: eb 00                       	jmp	0x1400587a0 <func_0002360C+0x7e0>
+1400587a0: 48 8b 05 79 2b 3d 00        	movq	0x3d2b79(%rip), %rax    # 0x14042b320 <.refptr.FastForward>
+1400587a7: 83 38 00                    	cmpl	$0x0, (%rax)
+1400587aa: 74 05                       	je	0x1400587b1 <func_0002360C+0x7f1>
+1400587ac: e8 0f 2b fd ff              	callq	0x14002b2c0 <func_0005B70C>
+1400587b1: 83 3d 1c b9 47 00 00        	cmpl	$0x0, 0x47b91c(%rip)    # 0x1404d40d4 <AttractMode>
+1400587b8: 0f 85 cf 00 00 00           	jne	0x14005888d <func_0002360C+0x8cd>
+1400587be: 48 8b 05 7b 0d 3d 00        	movq	0x3d0d7b(%rip), %rax    # 0x140429540 <.refptr.D_00097538>
+1400587c5: 0f bf 00                    	movswl	(%rax), %eax
+1400587c8: 3d 00 08 00 00              	cmpl	$0x800, %eax            # imm = 0x800
+1400587cd: 0f 85 ba 00 00 00           	jne	0x14005888d <func_0002360C+0x8cd>
+1400587d3: 83 3d 2a b9 47 00 00        	cmpl	$0x0, 0x47b92a(%rip)    # 0x1404d4104 <pauseflag>
+1400587da: 0f 85 ad 00 00 00           	jne	0x14005888d <func_0002360C+0x8cd>
+1400587e0: 0f b6 05 3a b9 47 00        	movzbl	0x47b93a(%rip), %eax    # 0x1404d4121 <D_00096899>
+1400587e7: 83 f8 00                    	cmpl	$0x0, %eax
+1400587ea: 0f 85 9d 00 00 00           	jne	0x14005888d <func_0002360C+0x8cd>
+1400587f0: 83 3d a5 b8 47 00 01        	cmpl	$0x1, 0x47b8a5(%rip)    # 0x1404d409c <D_00096800>
+1400587f7: 75 0f                       	jne	0x140058808 <func_0002360C+0x848>
+1400587f9: c7 05 c9 bc 47 00 07 00 00 00       	movl	$0x7, 0x47bcc9(%rip) # 0x1404d44cc <D_0009709C>
+140058803: e9 83 00 00 00              	jmp	0x14005888b <func_0002360C+0x8cb>
+140058808: 48 8b 05 79 08 3d 00        	movq	0x3d0879(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+14005880f: 83 38 05                    	cmpl	$0x5, (%rax)
+140058812: 75 75                       	jne	0x140058889 <func_0002360C+0x8c9>
+140058814: 48 8b 05 1d 0d 3d 00        	movq	0x3d0d1d(%rip), %rax    # 0x140429538 <.refptr.D_00097534>
+14005881b: 83 38 03                    	cmpl	$0x3, (%rax)
+14005881e: 7c 69                       	jl	0x140058889 <func_0002360C+0x8c9>
+140058820: c7 05 da b8 47 00 01 00 00 00       	movl	$0x1, 0x47b8da(%rip) # 0x1404d4104 <pauseflag>
+14005882a: e8 81 d8 03 00              	callq	0x1400960b0 <func_0004DF28>
+14005882f: 31 c9                       	xorl	%ecx, %ecx
+140058831: e8 1a b1 02 00              	callq	0x140083950 <func_0006C964>
+140058836: 89 44 24 6c                 	movl	%eax, 0x6c(%rsp)
+14005883a: 83 7c 24 6c 01              	cmpl	$0x1, 0x6c(%rsp)
+14005883f: 75 0c                       	jne	0x14005884d <func_0002360C+0x88d>
+140058841: c7 05 81 bc 47 00 03 00 00 00       	movl	$0x3, 0x47bc81(%rip) # 0x1404d44cc <D_0009709C>
+14005884b: eb 3a                       	jmp	0x140058887 <func_0002360C+0x8c7>
+14005884d: 83 7c 24 6c 03              	cmpl	$0x3, 0x6c(%rsp)
+140058852: 75 0c                       	jne	0x140058860 <func_0002360C+0x8a0>
+140058854: c7 05 6e bc 47 00 04 00 00 00       	movl	$0x4, 0x47bc6e(%rip) # 0x1404d44cc <D_0009709C>
+14005885e: eb 25                       	jmp	0x140058885 <func_0002360C+0x8c5>
+140058860: 83 7c 24 6c 04              	cmpl	$0x4, 0x6c(%rsp)
+140058865: 75 0c                       	jne	0x140058873 <func_0002360C+0x8b3>
+140058867: c7 05 5b bc 47 00 05 00 00 00       	movl	$0x5, 0x47bc5b(%rip) # 0x1404d44cc <D_0009709C>
+140058871: eb 10                       	jmp	0x140058883 <func_0002360C+0x8c3>
+140058873: 83 3d 52 bc 47 00 00        	cmpl	$0x0, 0x47bc52(%rip)    # 0x1404d44cc <D_0009709C>
+14005887a: 75 05                       	jne	0x140058881 <func_0002360C+0x8c1>
+14005887c: e8 7f d9 03 00              	callq	0x140096200 <func_0004E08C>
+140058881: eb 00                       	jmp	0x140058883 <func_0002360C+0x8c3>
+140058883: eb 00                       	jmp	0x140058885 <func_0002360C+0x8c5>
+140058885: eb 00                       	jmp	0x140058887 <func_0002360C+0x8c7>
+140058887: eb 00                       	jmp	0x140058889 <func_0002360C+0x8c9>
+140058889: eb 00                       	jmp	0x14005888b <func_0002360C+0x8cb>
+14005888b: eb 00                       	jmp	0x14005888d <func_0002360C+0x8cd>
+14005888d: 0f b6 05 8d b8 47 00        	movzbl	0x47b88d(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058894: 83 f8 00                    	cmpl	$0x0, %eax
+140058897: 75 4a                       	jne	0x1400588e3 <func_0002360C+0x923>
+140058899: 48 8b 05 58 05 3d 00        	movq	0x3d0558(%rip), %rax    # 0x140428df8 <.refptr.D_00096A08>
+1400588a0: 83 38 00                    	cmpl	$0x0, (%rax)
+1400588a3: 75 0f                       	jne	0x1400588b4 <func_0002360C+0x8f4>
+1400588a5: c7 05 55 b8 47 00 01 00 00 00       	movl	$0x1, 0x47b855(%rip) # 0x1404d4104 <pauseflag>
+1400588af: e8 fc d7 03 00              	callq	0x1400960b0 <func_0004DF28>
+1400588b4: 0f b6 05 66 b8 47 00        	movzbl	0x47b866(%rip), %eax    # 0x1404d4121 <D_00096899>
+1400588bb: 83 f8 00                    	cmpl	$0x0, %eax
+1400588be: 75 21                       	jne	0x1400588e1 <func_0002360C+0x921>
+1400588c0: 48 8b 05 a9 0c 3d 00        	movq	0x3d0ca9(%rip), %rax    # 0x140429570 <.refptr.D_0009757C>
+1400588c7: 83 38 00                    	cmpl	$0x0, (%rax)
+1400588ca: 74 15                       	je	0x1400588e1 <func_0002360C+0x921>
+1400588cc: 48 8b 05 9d 0c 3d 00        	movq	0x3d0c9d(%rip), %rax    # 0x140429570 <.refptr.D_0009757C>
+1400588d3: 8b 08                       	movl	(%rax), %ecx
+1400588d5: 83 c1 ff                    	addl	$-0x1, %ecx
+1400588d8: 48 8b 05 91 0c 3d 00        	movq	0x3d0c91(%rip), %rax    # 0x140429570 <.refptr.D_0009757C>
+1400588df: 89 08                       	movl	%ecx, (%rax)
+1400588e1: eb 00                       	jmp	0x1400588e3 <func_0002360C+0x923>
+1400588e3: 48 8b 05 e6 0c 3d 00        	movq	0x3d0ce6(%rip), %rax    # 0x1404295d0 <.refptr.D_00097660>
+1400588ea: c6 00 00                    	movb	$0x0, (%rax)
+1400588ed: 83 3d 10 b8 47 00 00        	cmpl	$0x0, 0x47b810(%rip)    # 0x1404d4104 <pauseflag>
+1400588f4: 75 17                       	jne	0x14005890d <func_0002360C+0x94d>
+1400588f6: 0f b6 05 24 b8 47 00        	movzbl	0x47b824(%rip), %eax    # 0x1404d4121 <D_00096899>
+1400588fd: 83 f8 00                    	cmpl	$0x0, %eax
+140058900: 74 0b                       	je	0x14005890d <func_0002360C+0x94d>
+140058902: 8b 0d 94 bb 47 00           	movl	0x47bb94(%rip), %ecx    # 0x1404d449c <CameraCnt>
+140058908: e8 73 f2 fc ff              	callq	0x140027b80 <CheckCameraChange>
+14005890d: 83 3d f0 b7 47 00 00        	cmpl	$0x0, 0x47b7f0(%rip)    # 0x1404d4104 <pauseflag>
+140058914: 75 6a                       	jne	0x140058980 <func_0002360C+0x9c0>
+140058916: 48 8b 05 6b 07 3d 00        	movq	0x3d076b(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+14005891d: 83 38 05                    	cmpl	$0x5, (%rax)
+140058920: 74 0c                       	je	0x14005892e <func_0002360C+0x96e>
+140058922: 48 8b 05 5f 07 3d 00        	movq	0x3d075f(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+140058929: 83 38 01                    	cmpl	$0x1, (%rax)
+14005892c: 75 05                       	jne	0x140058933 <func_0002360C+0x973>
+14005892e: e8 dd f0 ff ff              	callq	0x140057a10 <func_000230B0>
+140058933: 83 3d 8a 56 36 00 16        	cmpl	$0x16, 0x36568a(%rip)   # 0x1403bdfc4 <D_000967F4>
+14005893a: 75 0e                       	jne	0x14005894a <func_0002360C+0x98a>
+14005893c: 83 3d 85 b7 47 00 06        	cmpl	$0x6, 0x47b785(%rip)    # 0x1404d40c8 <D_00096834>
+140058943: 75 05                       	jne	0x14005894a <func_0002360C+0x98a>
+140058945: e8 86 b0 ff ff              	callq	0x1400539d0 <func_1E2E70>
+14005894a: 80 3d cb b7 47 00 00        	cmpb	$0x0, 0x47b7cb(%rip)    # 0x1404d411c <D_00096894>
+140058951: 74 28                       	je	0x14005897b <func_0002360C+0x9bb>
+140058953: c6 05 c3 b7 47 00 01        	movb	$0x1, 0x47b7c3(%rip)    # 0x1404d411d <D_00096895>
+14005895a: 0f b6 05 c0 b7 47 00        	movzbl	0x47b7c0(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058961: 83 f8 00                    	cmpl	$0x0, %eax
+140058964: 75 0e                       	jne	0x140058974 <func_0002360C+0x9b4>
+140058966: 83 3d 67 b7 47 00 00        	cmpl	$0x0, 0x47b767(%rip)    # 0x1404d40d4 <AttractMode>
+14005896d: 75 05                       	jne	0x140058974 <func_0002360C+0x9b4>
+14005896f: e8 ec 1e 00 00              	callq	0x14005a860 <func_00025C68>
+140058974: c6 05 a1 b7 47 00 00        	movb	$0x0, 0x47b7a1(%rip)    # 0x1404d411c <D_00096894>
+14005897b: e9 09 01 00 00              	jmp	0x140058a89 <func_0002360C+0xac9>
+140058980: e8 4b 77 02 00              	callq	0x1400800d0 <func_000359BC>
+140058985: e8 36 af 02 00              	callq	0x1400838c0 <func_0006C8CC>
+14005898a: 0f b6 05 90 b7 47 00        	movzbl	0x47b790(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058991: 83 f8 00                    	cmpl	$0x0, %eax
+140058994: 0f 85 e8 00 00 00           	jne	0x140058a82 <func_0002360C+0xac2>
+14005899a: 83 3d 33 b7 47 00 00        	cmpl	$0x0, 0x47b733(%rip)    # 0x1404d40d4 <AttractMode>
+1400589a1: 0f 85 db 00 00 00           	jne	0x140058a82 <func_0002360C+0xac2>
+1400589a7: 48 8b 05 4a 04 3d 00        	movq	0x3d044a(%rip), %rax    # 0x140428df8 <.refptr.D_00096A08>
+1400589ae: 83 38 00                    	cmpl	$0x0, (%rax)
+1400589b1: 75 27                       	jne	0x1400589da <func_0002360C+0xa1a>
+1400589b3: 41 b8 ff 00 00 00           	movl	$0xff, %r8d
+1400589b9: 44 89 c1                    	movl	%r8d, %ecx
+1400589bc: 44 89 c2                    	movl	%r8d, %edx
+1400589bf: e8 5c 26 03 00              	callq	0x14008b020 <SetTextColour>
+1400589c4: 48 8d 0d 3a e2 36 00        	leaq	0x36e23a(%rip), %rcx    # 0x1403c6c05 <.rdata+0x1e5>
+1400589cb: ba 78 00 00 00              	movl	$0x78, %edx
+1400589d0: e8 eb 27 03 00              	callq	0x14008b1c0 <func_0005C8F4>
+1400589d5: e9 a6 00 00 00              	jmp	0x140058a80 <func_0002360C+0xac0>
+1400589da: 48 8b 05 17 04 3d 00        	movq	0x3d0417(%rip), %rax    # 0x140428df8 <.refptr.D_00096A08>
+1400589e1: 83 38 ff                    	cmpl	$-0x1, (%rax)
+1400589e4: 75 24                       	jne	0x140058a0a <func_0002360C+0xa4a>
+1400589e6: 41 b8 ff 00 00 00           	movl	$0xff, %r8d
+1400589ec: 44 89 c1                    	movl	%r8d, %ecx
+1400589ef: 44 89 c2                    	movl	%r8d, %edx
+1400589f2: e8 29 26 03 00              	callq	0x14008b020 <SetTextColour>
+1400589f7: 48 8d 0d 1f e2 36 00        	leaq	0x36e21f(%rip), %rcx    # 0x1403c6c1d <.rdata+0x1fd>
+1400589fe: ba 78 00 00 00              	movl	$0x78, %edx
+140058a03: e8 b8 27 03 00              	callq	0x14008b1c0 <func_0005C8F4>
+140058a08: eb 74                       	jmp	0x140058a7e <func_0002360C+0xabe>
+140058a0a: 83 3d bb ba 47 00 00        	cmpl	$0x0, 0x47babb(%rip)    # 0x1404d44cc <D_0009709C>
+140058a11: 75 69                       	jne	0x140058a7c <func_0002360C+0xabc>
+140058a13: c7 05 e7 b6 47 00 01 00 00 00       	movl	$0x1, 0x47b6e7(%rip) # 0x1404d4104 <pauseflag>
+140058a1d: e8 8e d6 03 00              	callq	0x1400960b0 <func_0004DF28>
+140058a22: 31 c9                       	xorl	%ecx, %ecx
+140058a24: e8 27 af 02 00              	callq	0x140083950 <func_0006C964>
+140058a29: 89 44 24 6c                 	movl	%eax, 0x6c(%rsp)
+140058a2d: 83 7c 24 6c 01              	cmpl	$0x1, 0x6c(%rsp)
+140058a32: 75 0c                       	jne	0x140058a40 <func_0002360C+0xa80>
+140058a34: c7 05 8e ba 47 00 03 00 00 00       	movl	$0x3, 0x47ba8e(%rip) # 0x1404d44cc <D_0009709C>
+140058a3e: eb 3a                       	jmp	0x140058a7a <func_0002360C+0xaba>
+140058a40: 83 7c 24 6c 03              	cmpl	$0x3, 0x6c(%rsp)
+140058a45: 75 0c                       	jne	0x140058a53 <func_0002360C+0xa93>
+140058a47: c7 05 7b ba 47 00 04 00 00 00       	movl	$0x4, 0x47ba7b(%rip) # 0x1404d44cc <D_0009709C>
+140058a51: eb 25                       	jmp	0x140058a78 <func_0002360C+0xab8>
+140058a53: 83 7c 24 6c 04              	cmpl	$0x4, 0x6c(%rsp)
+140058a58: 75 0c                       	jne	0x140058a66 <func_0002360C+0xaa6>
+140058a5a: c7 05 68 ba 47 00 05 00 00 00       	movl	$0x5, 0x47ba68(%rip) # 0x1404d44cc <D_0009709C>
+140058a64: eb 10                       	jmp	0x140058a76 <func_0002360C+0xab6>
+140058a66: 83 3d 5f ba 47 00 00        	cmpl	$0x0, 0x47ba5f(%rip)    # 0x1404d44cc <D_0009709C>
+140058a6d: 75 05                       	jne	0x140058a74 <func_0002360C+0xab4>
+140058a6f: e8 8c d7 03 00              	callq	0x140096200 <func_0004E08C>
+140058a74: eb 00                       	jmp	0x140058a76 <func_0002360C+0xab6>
+140058a76: eb 00                       	jmp	0x140058a78 <func_0002360C+0xab8>
+140058a78: eb 00                       	jmp	0x140058a7a <func_0002360C+0xaba>
+140058a7a: eb 00                       	jmp	0x140058a7c <func_0002360C+0xabc>
+140058a7c: eb 00                       	jmp	0x140058a7e <func_0002360C+0xabe>
+140058a7e: eb 00                       	jmp	0x140058a80 <func_0002360C+0xac0>
+140058a80: eb 00                       	jmp	0x140058a82 <func_0002360C+0xac2>
+140058a82: c6 05 93 b6 47 00 01        	movb	$0x1, 0x47b693(%rip)    # 0x1404d411c <D_00096894>
+140058a89: 83 3d 38 b6 47 00 02        	cmpl	$0x2, 0x47b638(%rip)    # 0x1404d40c8 <D_00096834>
+140058a90: 74 26                       	je	0x140058ab8 <func_0002360C+0xaf8>
+140058a92: 83 3d 4f b6 47 00 00        	cmpl	$0x0, 0x47b64f(%rip)    # 0x1404d40e8 <D_00096858>
+140058a99: 74 1d                       	je	0x140058ab8 <func_0002360C+0xaf8>
+140058a9b: 0f b6 05 7e b6 47 00        	movzbl	0x47b67e(%rip), %eax    # 0x1404d4120 <D_00096898>
+140058aa2: 83 f8 03                    	cmpl	$0x3, %eax
+140058aa5: 74 0c                       	je	0x140058ab3 <func_0002360C+0xaf3>
+140058aa7: 0f b6 05 72 b6 47 00        	movzbl	0x47b672(%rip), %eax    # 0x1404d4120 <D_00096898>
+140058aae: 83 f8 08                    	cmpl	$0x8, %eax
+140058ab1: 75 05                       	jne	0x140058ab8 <func_0002360C+0xaf8>
+140058ab3: e8 e8 99 ff ff              	callq	0x1400524a0 <func_1E1E08>
+140058ab8: 83 3d 25 b6 47 00 00        	cmpl	$0x0, 0x47b625(%rip)    # 0x1404d40e4 <D_00096854>
+140058abf: 74 05                       	je	0x140058ac6 <func_0002360C+0xb06>
+140058ac1: e8 7a 74 ff ff              	callq	0x14004ff40 <func_1E0290>
+140058ac6: 83 3d f7 54 36 00 05        	cmpl	$0x5, 0x3654f7(%rip)    # 0x1403bdfc4 <D_000967F4>
+140058acd: 74 12                       	je	0x140058ae1 <func_0002360C+0xb21>
+140058acf: 83 3d ee 54 36 00 10        	cmpl	$0x10, 0x3654ee(%rip)   # 0x1403bdfc4 <D_000967F4>
+140058ad6: 7f 09                       	jg	0x140058ae1 <func_0002360C+0xb21>
+140058ad8: 83 3d e5 54 36 00 03        	cmpl	$0x3, 0x3654e5(%rip)    # 0x1403bdfc4 <D_000967F4>
+140058adf: 75 0c                       	jne	0x140058aed <func_0002360C+0xb2d>
+140058ae1: 48 8b 0d 70 15 3d 00        	movq	0x3d1570(%rip), %rcx    # 0x14042a058 <.refptr.D_000C6F04>
+140058ae8: e8 63 12 01 00              	callq	0x140069d50 <func_0006A934>
+140058aed: 48 8b 05 cc 0a 3d 00        	movq	0x3d0acc(%rip), %rax    # 0x1404295c0 <.refptr.D_0009763C>
+140058af4: 83 38 01                    	cmpl	$0x1, (%rax)
+140058af7: 75 09                       	jne	0x140058b02 <func_0002360C+0xb42>
+140058af9: 48 8b 05 38 0a 3d 00        	movq	0x3d0a38(%rip), %rax    # 0x140429538 <.refptr.D_00097534>
+140058b00: 8b 00                       	movl	(%rax), %eax
+140058b02: 48 8b 05 7f 05 3d 00        	movq	0x3d057f(%rip), %rax    # 0x140429088 <.refptr.D_00096F80>
+140058b09: 83 38 05                    	cmpl	$0x5, (%rax)
+140058b0c: 74 11                       	je	0x140058b1f <func_0002360C+0xb5f>
+140058b0e: 0f b6 05 0c b6 47 00        	movzbl	0x47b60c(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058b15: 83 f8 00                    	cmpl	$0x0, %eax
+140058b18: 75 05                       	jne	0x140058b1f <func_0002360C+0xb5f>
+140058b1a: e8 61 d2 fd ff              	callq	0x140035d80 <func_0006E040>
+140058b1f: 0f b6 05 fb b5 47 00        	movzbl	0x47b5fb(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058b26: 83 f8 00                    	cmpl	$0x0, %eax
+140058b29: 74 0e                       	je	0x140058b39 <func_0002360C+0xb79>
+140058b2b: 83 3d a2 b5 47 00 00        	cmpl	$0x0, 0x47b5a2(%rip)    # 0x1404d40d4 <AttractMode>
+140058b32: 75 05                       	jne	0x140058b39 <func_0002360C+0xb79>
+140058b34: e8 87 07 fd ff              	callq	0x1400292c0 <ControlReplay>
+140058b39: 48 8b 05 e0 27 3d 00        	movq	0x3d27e0(%rip), %rax    # 0x14042b320 <.refptr.FastForward>
+140058b40: 83 38 00                    	cmpl	$0x0, (%rax)
+140058b43: 75 29                       	jne	0x140058b6e <func_0002360C+0xbae>
+140058b45: eb 00                       	jmp	0x140058b47 <func_0002360C+0xb87>
+140058b47: b9 ff ff ff ff              	movl	$0xffffffff, %ecx       # imm = 0xFFFFFFFF
+140058b4c: e8 ef 2f 07 00              	callq	0x1400cbb40 <__wrap_VSync>
+140058b51: 2b 05 e1 b5 47 00           	subl	0x47b5e1(%rip), %eax    # 0x1404d4138 <D_00096924>
+140058b57: 83 f8 02                    	cmpl	$0x2, %eax
+140058b5a: 73 02                       	jae	0x140058b5e <func_0002360C+0xb9e>
+140058b5c: eb e9                       	jmp	0x140058b47 <func_0002360C+0xb87>
+140058b5e: b9 ff ff ff ff              	movl	$0xffffffff, %ecx       # imm = 0xFFFFFFFF
+140058b63: e8 d8 2f 07 00              	callq	0x1400cbb40 <__wrap_VSync>
+140058b68: 89 05 ca b5 47 00           	movl	%eax, 0x47b5ca(%rip)    # 0x1404d4138 <D_00096924>
+140058b6e: 48 8b 05 c3 09 3d 00        	movq	0x3d09c3(%rip), %rax    # 0x140429538 <.refptr.D_00097534>
+140058b75: 8b 08                       	movl	(%rax), %ecx
+140058b77: 83 c1 01                    	addl	$0x1, %ecx
+140058b7a: 48 8b 05 b7 09 3d 00        	movq	0x3d09b7(%rip), %rax    # 0x140429538 <.refptr.D_00097534>
+140058b81: 89 08                       	movl	%ecx, (%rax)
+140058b83: 31 c9                       	xorl	%ecx, %ecx
+140058b85: e8 66 e2 08 00              	callq	0x1400e6df0 <DrawSync>
+140058b8a: 83 3d 43 b5 47 00 00        	cmpl	$0x0, 0x47b543(%rip)    # 0x1404d40d4 <AttractMode>
+140058b91: 74 4b                       	je	0x140058bde <func_0002360C+0xc1e>
+140058b93: 48 8b 05 a6 09 3d 00        	movq	0x3d09a6(%rip), %rax    # 0x140429540 <.refptr.D_00097538>
+140058b9a: 0f bf 00                    	movswl	(%rax), %eax
+140058b9d: 83 f8 00                    	cmpl	$0x0, %eax
+140058ba0: 75 28                       	jne	0x140058bca <func_0002360C+0xc0a>
+140058ba2: 8b 05 f4 b8 47 00           	movl	0x47b8f4(%rip), %eax    # 0x1404d449c <CameraCnt>
+140058ba8: 89 44 24 40                 	movl	%eax, 0x40(%rsp)
+140058bac: 48 8b 0d 05 28 3d 00        	movq	0x3d2805(%rip), %rcx    # 0x14042b3b8 <.refptr.ReplayParameterPtr>
+140058bb3: e8 88 28 0a 00              	callq	0x1400fb440 <d1_address_load>
+140058bb8: 89 c1                       	movl	%eax, %ecx
+140058bba: e8 b1 29 0a 00              	callq	0x1400fb570 <d1_require_address>
+140058bbf: 48 89 c1                    	movq	%rax, %rcx
+140058bc2: 8b 44 24 40                 	movl	0x40(%rsp), %eax
+140058bc6: 3b 01                       	cmpl	(%rcx), %eax
+140058bc8: 7c 14                       	jl	0x140058bde <func_0002360C+0xc1e>
+140058bca: c7 05 30 b5 47 00 01 00 00 00       	movl	$0x1, 0x47b530(%rip) # 0x1404d4104 <pauseflag>
+140058bd4: c7 05 ee b8 47 00 01 00 00 00       	movl	$0x1, 0x47b8ee(%rip) # 0x1404d44cc <D_0009709C>
+140058bde: e9 ed f4 ff ff              	jmp	0x1400580d0 <func_0002360C+0x110>
+140058be3: 0f b6 05 36 b5 47 00        	movzbl	0x47b536(%rip), %eax    # 0x1404d4120 <D_00096898>
+140058bea: 83 f8 03                    	cmpl	$0x3, %eax
+140058bed: 74 09                       	je	0x140058bf8 <func_0002360C+0xc38>
+140058bef: 83 3d ce 53 36 00 16        	cmpl	$0x16, 0x3653ce(%rip)   # 0x1403bdfc4 <D_000967F4>
+140058bf6: 75 2f                       	jne	0x140058c27 <func_0002360C+0xc67>
+140058bf8: 0f b6 05 22 b5 47 00        	movzbl	0x47b522(%rip), %eax    # 0x1404d4121 <D_00096899>
+140058bff: 83 f8 00                    	cmpl	$0x0, %eax
+140058c02: 75 23                       	jne	0x140058c27 <func_0002360C+0xc67>
+140058c04: 8b 05 92 b8 47 00           	movl	0x47b892(%rip), %eax    # 0x1404d449c <CameraCnt>
+140058c0a: 89 44 24 3c                 	movl	%eax, 0x3c(%rsp)
+140058c0e: 48 8b 0d a3 27 3d 00        	movq	0x3d27a3(%rip), %rcx    # 0x14042b3b8 <.refptr.ReplayParameterPtr>
+140058c15: e8 26 28 0a 00              	callq	0x1400fb440 <d1_address_load>
+140058c1a: 89 c1                       	movl	%eax, %ecx
+140058c1c: e8 4f 29 0a 00              	callq	0x1400fb570 <d1_require_address>
+140058c21: 8b 4c 24 3c                 	movl	0x3c(%rsp), %ecx
+140058c25: 89 08                       	movl	%ecx, (%rax)
+140058c27: e8 a4 74 02 00              	callq	0x1400800d0 <func_000359BC>
+140058c2c: e8 af d6 03 00              	callq	0x1400962e0 <func_0004E170>
+140058c31: 8b 4c 24 74                 	movl	0x74(%rsp), %ecx
+140058c35: e8 16 49 07 00              	callq	0x1400cd550 <PC_SetDrivingInput>
+140058c3a: 90                          	nop
+140058c3b: 48 83 c4 78                 	addq	$0x78, %rsp
+140058c3f: c3                          	retq
+
+0000000140058f10 <d1_main>:
+140058f10: 48 83 ec 28                 	subq	$0x28, %rsp
+140058f14: c7 44 24 24 00 00 00 00     	movl	$0x0, 0x24(%rsp)
+140058f1c: 48 8b 05 95 fc 3c 00        	movq	0x3cfc95(%rip), %rax    # 0x140428bb8 <.refptr.D_000943E8>
+140058f23: c7 00 00 40 00 00           	movl	$0x4000, (%rax)         # imm = 0x4000
+140058f29: 48 8b 05 90 fc 3c 00        	movq	0x3cfc90(%rip), %rax    # 0x140428bc0 <.refptr.D_000943EC>
+140058f30: c7 00 00 00 20 00           	movl	$0x200000, (%rax)       # imm = 0x200000
+140058f36: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f3a: e8 a1 e3 08 00              	callq	0x1400e72e0 <SetDispMask>
+140058f3f: c7 05 6b 50 36 00 01 00 00 00       	movl	$0x1, 0x36506b(%rip) # 0x1403bdfb4 <D_000967C0>
+140058f49: e8 12 db 08 00              	callq	0x1400e6a60 <func_000777E8>
+140058f4e: e8 1d db 08 00              	callq	0x1400e6a70 <func_000776F4>
+140058f53: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f57: e8 84 e0 08 00              	callq	0x1400e6fe0 <func_00073F88>
+140058f5c: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f60: 8b 54 24 24                 	movl	0x24(%rsp), %edx
+140058f64: 44 8b 44 24 24              	movl	0x24(%rsp), %r8d
+140058f69: e8 92 da 06 00              	callq	0x1400c6a00 <SsSetSerialVol>
+140058f6e: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f72: e8 69 e3 08 00              	callq	0x1400e72e0 <SetDispMask>
+140058f77: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f7b: e8 d0 e0 08 00              	callq	0x1400e7050 <func_000740FC>
+140058f80: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f84: e8 a7 db 08 00              	callq	0x1400e6b30 <func_00079800>
+140058f89: e8 42 71 06 00              	callq	0x1400c00d0 <CdInit>
+140058f8e: 8b 4c 24 24                 	movl	0x24(%rsp), %ecx
+140058f92: 8b 54 24 24                 	movl	0x24(%rsp), %edx
+140058f96: 44 8b 44 24 24              	movl	0x24(%rsp), %r8d
+140058f9b: e8 60 da 06 00              	callq	0x1400c6a00 <SsSetSerialVol>
+140058fa0: e8 eb 35 09 00              	callq	0x1400ec590 <SpuInit>
+140058fa5: 48 8d 0d 92 dc 36 00        	leaq	0x36dc92(%rip), %rcx    # 0x1403c6c3e <.rdata+0x21e>
+140058fac: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+140058fb2: 44 89 c2                    	movl	%r8d, %edx
+140058fb5: e8 26 19 04 00              	callq	0x14009a8e0 <ShowLoadingScreen>
+140058fba: c7 44 24 24 00 00 00 00     	movl	$0x0, 0x24(%rsp)
+140058fc2: 81 7c 24 24 fa 00 00 00     	cmpl	$0xfa, 0x24(%rsp)
+140058fca: 7d 14                       	jge	0x140058fe0 <d1_main+0xd0>
+140058fcc: 8b 44 24 24                 	movl	0x24(%rsp), %eax
+140058fd0: 83 c0 01                    	addl	$0x1, %eax
+140058fd3: 89 44 24 24                 	movl	%eax, 0x24(%rsp)
+140058fd7: 31 c9                       	xorl	%ecx, %ecx
+140058fd9: e8 62 2b 07 00              	callq	0x1400cbb40 <__wrap_VSync>
+140058fde: eb e2                       	jmp	0x140058fc2 <d1_main+0xb2>
+140058fe0: e8 bb fa 08 00              	callq	0x1400e8aa0 <InitGeom>
+140058fe5: c7 44 24 24 00 00 00 00     	movl	$0x0, 0x24(%rsp)
+140058fed: b9 00 01 00 00              	movl	$0x100, %ecx            # imm = 0x100
+140058ff2: ba 78 00 00 00              	movl	$0x78, %edx
+140058ff7: e8 24 fb 08 00              	callq	0x1400e8b20 <func_000739B4>
+140058ffc: c7 05 d2 b4 47 00 00 01 00 00       	movl	$0x100, 0x47b4d2(%rip) # imm = 0x100
+                                                                        # 0x1404d44d8 <D_000970E4>
+140059006: b9 00 01 00 00              	movl	$0x100, %ecx            # imm = 0x100
+14005900b: e8 50 fb 08 00              	callq	0x1400e8b60 <func_00077D6C>
+140059010: b9 01 00 00 00              	movl	$0x1, %ecx
+140059015: e8 26 9c 06 00              	callq	0x1400c2c40 <func_00077E1C>
+14005901a: e8 61 6e 02 00              	callq	0x14007fe80 <func_000357B4>
+14005901f: e8 dc 11 04 00              	callq	0x14009a200 <func_000503F4>
+140059024: e8 87 c0 03 00              	callq	0x1400950b0 <InitSound>
+140059029: 48 8d 0d 0e dc 36 00        	leaq	0x36dc0e(%rip), %rcx    # 0x1403c6c3e <.rdata+0x21e>
+140059030: ba 02 00 00 00              	movl	$0x2, %edx
+140059035: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+14005903b: e8 a0 18 04 00              	callq	0x14009a8e0 <ShowLoadingScreen>
+140059040: 31 c9                       	xorl	%ecx, %ecx
+140059042: e8 99 e2 08 00              	callq	0x1400e72e0 <SetDispMask>
+140059047: 48 8d 0d 00 dc 36 00        	leaq	0x36dc00(%rip), %rcx    # 0x1403c6c4e <.rdata+0x22e>
+14005904e: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+140059054: 44 89 c2                    	movl	%r8d, %edx
+140059057: e8 84 18 04 00              	callq	0x14009a8e0 <ShowLoadingScreen>
+14005905c: c7 44 24 24 00 00 00 00     	movl	$0x0, 0x24(%rsp)
+140059064: 81 7c 24 24 fa 00 00 00     	cmpl	$0xfa, 0x24(%rsp)
+14005906c: 7d 14                       	jge	0x140059082 <d1_main+0x172>
+14005906e: 8b 44 24 24                 	movl	0x24(%rsp), %eax
+140059072: 83 c0 01                    	addl	$0x1, %eax
+140059075: 89 44 24 24                 	movl	%eax, 0x24(%rsp)
+140059079: 31 c9                       	xorl	%ecx, %ecx
+14005907b: e8 c0 2a 07 00              	callq	0x1400cbb40 <__wrap_VSync>
+140059080: eb e2                       	jmp	0x140059064 <d1_main+0x154>
+140059082: 48 8d 0d c5 db 36 00        	leaq	0x36dbc5(%rip), %rcx    # 0x1403c6c4e <.rdata+0x22e>
+140059089: ba 02 00 00 00              	movl	$0x2, %edx
+14005908e: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+140059094: e8 47 18 04 00              	callq	0x14009a8e0 <ShowLoadingScreen>
+140059099: 31 c9                       	xorl	%ecx, %ecx
+14005909b: e8 40 e2 08 00              	callq	0x1400e72e0 <SetDispMask>
+1400590a0: c7 44 24 24 00 00 00 00     	movl	$0x0, 0x24(%rsp)
+1400590a8: 48 8d 0d aa db 36 00        	leaq	0x36dbaa(%rip), %rcx    # 0x1403c6c59 <.rdata+0x239>
+1400590af: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+1400590b5: 44 89 c2                    	movl	%r8d, %edx
+1400590b8: e8 23 18 04 00              	callq	0x14009a8e0 <ShowLoadingScreen>
+1400590bd: c7 44 24 24 00 00 00 00     	movl	$0x0, 0x24(%rsp)
+1400590c5: 81 7c 24 24 fa 00 00 00     	cmpl	$0xfa, 0x24(%rsp)
+1400590cd: 7d 14                       	jge	0x1400590e3 <d1_main+0x1d3>
+1400590cf: 8b 44 24 24                 	movl	0x24(%rsp), %eax
+1400590d3: 83 c0 01                    	addl	$0x1, %eax
+1400590d6: 89 44 24 24                 	movl	%eax, 0x24(%rsp)
+1400590da: 31 c9                       	xorl	%ecx, %ecx
+1400590dc: e8 5f 2a 07 00              	callq	0x1400cbb40 <__wrap_VSync>
+1400590e1: eb e2                       	jmp	0x1400590c5 <d1_main+0x1b5>
+1400590e3: 48 8d 0d 6f db 36 00        	leaq	0x36db6f(%rip), %rcx    # 0x1403c6c59 <.rdata+0x239>
+1400590ea: ba 02 00 00 00              	movl	$0x2, %edx
+1400590ef: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+1400590f5: e8 e6 17 04 00              	callq	0x14009a8e0 <ShowLoadingScreen>
+1400590fa: 31 c9                       	xorl	%ecx, %ecx
+1400590fc: e8 df e1 08 00              	callq	0x1400e72e0 <SetDispMask>
+140059101: b9 00 66 0e 00              	movl	$0xe6600, %ecx          # imm = 0xE6600
+140059106: e8 f5 23 0a 00              	callq	0x1400fb500 <d1_legacy_address>
+14005910b: 89 c2                       	movl	%eax, %edx
+14005910d: 48 8d 0d 51 db 36 00        	leaq	0x36db51(%rip), %rcx    # 0x1403c6c65 <.rdata+0x245>
+140059114: e8 e7 23 04 00              	callq	0x14009b500 <Loadfile>
+140059119: e8 f2 a8 00 00              	callq	0x140063a10 <func_EC89C>
+14005911e: e8 7d d7 06 00              	callq	0x1400c68a0 <func_00079AE0>
+140059123: 89 44 24 20                 	movl	%eax, 0x20(%rsp)
+140059127: c7 05 97 4e 36 00 00 00 00 00       	movl	$0x0, 0x364e97(%rip) # 0x1403bdfc8 <D_000967F8>
+140059131: 31 c9                       	xorl	%ecx, %ecx
+140059133: e8 28 d1 fd ff              	callq	0x140036260 <PlayRender>
+140059138: 8b 4c 24 20                 	movl	0x20(%rsp), %ecx
+14005913c: e8 6f d7 06 00              	callq	0x1400c68b0 <func_00079AF0>
+140059141: e8 9a d0 fd ff              	callq	0x1400361e0 <ReInitSystem>
+140059146: b9 00 00 1c 00              	movl	$0x1c0000, %ecx         # imm = 0x1C0000
+14005914b: e8 b0 23 0a 00              	callq	0x1400fb500 <d1_legacy_address>
+140059150: 89 c2                       	movl	%eax, %edx
+140059152: 48 8d 0d 16 db 36 00        	leaq	0x36db16(%rip), %rcx    # 0x1403c6c6f <.rdata+0x24f>
+140059159: e8 a2 23 04 00              	callq	0x14009b500 <Loadfile>
+14005915e: e8 cd 1d fe ff              	callq	0x14003af30 <func_1C0AE8>
+140059163: 90                          	nop
+140059164: 48 83 c4 28                 	addq	$0x28, %rsp
+140059168: c3                          	retq
+140059169: 0f 1f 80 00 00 00 00        	nopl	(%rax)
+
+00000001400c13f0 <PC_FmvExec>:
+1400c13f0: 48 83 ec 48                 	subq	$0x48, %rsp
+1400c13f4: 89 4c 24 40                 	movl	%ecx, 0x40(%rsp)
+1400c13f8: 89 54 24 3c                 	movl	%edx, 0x3c(%rsp)
+1400c13fc: 48 8d 0d a5 6d 30 00        	leaq	0x306da5(%rip), %rcx    # 0x1403c81a8 <.rdata>
+1400c1403: e8 20 9c 1b 00              	callq	0x14027b028 <getenv>
+1400c1408: 48 89 44 24 30              	movq	%rax, 0x30(%rsp)
+1400c140d: c7 44 24 2c 01 00 00 00     	movl	$0x1, 0x2c(%rsp)
+1400c1415: e8 d6 00 00 00              	callq	0x1400c14f0 <fmv_enabled>
+1400c141a: 83 f8 00                    	cmpl	$0x0, %eax
+1400c141d: 75 1d                       	jne	0x1400c143c <PC_FmvExec+0x4c>
+1400c141f: 8b 54 24 3c                 	movl	0x3c(%rsp), %edx
+1400c1423: 48 8d 0d 8a 6d 30 00        	leaq	0x306d8a(%rip), %rcx    # 0x1403c81b4 <.rdata+0xc>
+1400c142a: e8 11 a0 1b 00              	callq	0x14027b440 <printf>
+1400c142f: c7 44 24 44 01 00 00 00     	movl	$0x1, 0x44(%rsp)
+1400c1437: e9 aa 00 00 00              	jmp	0x1400c14e6 <PC_FmvExec+0xf6>
+1400c143c: e8 1f 01 00 00              	callq	0x1400c1560 <alloc_buffers>
+1400c1441: 48 83 7c 24 30 00           	cmpq	$0x0, 0x30(%rsp)
+1400c1447: 0f 84 88 00 00 00           	je	0x1400c14d5 <PC_FmvExec+0xe5>
+1400c144d: 48 8b 44 24 30              	movq	0x30(%rsp), %rax
+1400c1452: 0f b6 00                    	movzbl	(%rax), %eax
+1400c1455: 83 f8 00                    	cmpl	$0x0, %eax
+1400c1458: 74 7b                       	je	0x1400c14d5 <PC_FmvExec+0xe5>
+1400c145a: 8b 05 e8 cf 51 00           	movl	0x51cfe8(%rip), %eax    # 0x1405de448 <PC_FmvExec.list_done>
+1400c1460: 89 c1                       	movl	%eax, %ecx
+1400c1462: 83 c1 01                    	addl	$0x1, %ecx
+1400c1465: 89 0d dd cf 51 00           	movl	%ecx, 0x51cfdd(%rip)    # 0x1405de448 <PC_FmvExec.list_done>
+1400c146b: 83 f8 00                    	cmpl	$0x0, %eax
+1400c146e: 75 65                       	jne	0x1400c14d5 <PC_FmvExec+0xe5>
+1400c1470: eb 00                       	jmp	0x1400c1472 <PC_FmvExec+0x82>
+1400c1472: 48 8b 44 24 30              	movq	0x30(%rsp), %rax
+1400c1477: 80 38 00                    	cmpb	$0x0, (%rax)
+1400c147a: 74 4f                       	je	0x1400c14cb <PC_FmvExec+0xdb>
+1400c147c: 8b 44 24 40                 	movl	0x40(%rsp), %eax
+1400c1480: 89 44 24 28                 	movl	%eax, 0x28(%rsp)
+1400c1484: 48 8b 4c 24 30              	movq	0x30(%rsp), %rcx
+1400c1489: e8 5a 9b 1b 00              	callq	0x14027afe8 <atoi>
+1400c148e: 8b 4c 24 28                 	movl	0x28(%rsp), %ecx
+1400c1492: 89 c2                       	movl	%eax, %edx
+1400c1494: e8 f7 01 00 00              	callq	0x1400c1690 <play_one>
+1400c1499: 89 44 24 2c                 	movl	%eax, 0x2c(%rsp)
+1400c149d: 48 8b 4c 24 30              	movq	0x30(%rsp), %rcx
+1400c14a2: ba 2c 00 00 00              	movl	$0x2c, %edx
+1400c14a7: e8 0c a2 1b 00              	callq	0x14027b6b8 <strchr>
+1400c14ac: 48 89 44 24 30              	movq	%rax, 0x30(%rsp)
+1400c14b1: 48 83 7c 24 30 00           	cmpq	$0x0, 0x30(%rsp)
+1400c14b7: 75 02                       	jne	0x1400c14bb <PC_FmvExec+0xcb>
+1400c14b9: eb 10                       	jmp	0x1400c14cb <PC_FmvExec+0xdb>
+1400c14bb: 48 8b 44 24 30              	movq	0x30(%rsp), %rax
+1400c14c0: 48 83 c0 01                 	addq	$0x1, %rax
+1400c14c4: 48 89 44 24 30              	movq	%rax, 0x30(%rsp)
+1400c14c9: eb a7                       	jmp	0x1400c1472 <PC_FmvExec+0x82>
+1400c14cb: 8b 44 24 2c                 	movl	0x2c(%rsp), %eax
+1400c14cf: 89 44 24 44                 	movl	%eax, 0x44(%rsp)
+1400c14d3: eb 11                       	jmp	0x1400c14e6 <PC_FmvExec+0xf6>
+1400c14d5: 8b 4c 24 40                 	movl	0x40(%rsp), %ecx
+1400c14d9: 8b 54 24 3c                 	movl	0x3c(%rsp), %edx
+1400c14dd: e8 ae 01 00 00              	callq	0x1400c1690 <play_one>
+1400c14e2: 89 44 24 44                 	movl	%eax, 0x44(%rsp)
+1400c14e6: 8b 44 24 44                 	movl	0x44(%rsp), %eax
+1400c14ea: 48 83 c4 48                 	addq	$0x48, %rsp
+1400c14ee: c3                          	retq
+1400c14ef: 90                          	nop
+
+00000001400c6780 <func_00079DB0>:
+1400c6780: 48 83 ec 48                 	subq	$0x48, %rsp
+1400c6784: 48 89 4c 24 40              	movq	%rcx, 0x40(%rsp)
+1400c6789: 48 89 54 24 38              	movq	%rdx, 0x38(%rsp)
+1400c678e: 44 89 44 24 34              	movl	%r8d, 0x34(%rsp)
+1400c6793: 48 8b 4c 24 40              	movq	0x40(%rsp), %rcx
+1400c6798: 48 89 4c 24 28              	movq	%rcx, 0x28(%rsp)
+1400c679d: 48 8b 54 24 38              	movq	0x38(%rsp), %rdx
+1400c67a2: 4c 63 44 24 34              	movslq	0x34(%rsp), %r8
+1400c67a7: e8 fc 4e 1b 00              	callq	0x14027b6a8 <memcpy>
+1400c67ac: 48 8b 44 24 28              	movq	0x28(%rsp), %rax
+1400c67b1: 48 83 c4 48                 	addq	$0x48, %rsp
+1400c67b5: c3                          	retq
+1400c67b6: 66 2e 0f 1f 84 00 00 00 00 00       	nopw	%cs:(%rax,%rax)
+
+00000001400fb850 <d1_require_function>:
+1400fb850: 48 83 ec 38                 	subq	$0x38, %rsp
+1400fb854: 89 4c 24 34                 	movl	%ecx, 0x34(%rsp)
+1400fb858: 8b 54 24 34                 	movl	0x34(%rsp), %edx
+1400fb85c: 48 8d 0d cd 1f d6 00        	leaq	0xd61fcd(%rip), %rcx    # 0x140e5d830 <d1_game_addresses>
+1400fb863: e8 38 fb ff ff              	callq	0x1400fb3a0 <d1_function_decode>
+1400fb868: 48 89 44 24 28              	movq	%rax, 0x28(%rsp)
+1400fb86d: 48 83 7c 24 28 00           	cmpq	$0x0, 0x28(%rsp)
+1400fb873: 75 24                       	jne	0x1400fb899 <d1_require_function+0x49>
+1400fb875: b9 02 00 00 00              	movl	$0x2, %ecx
+1400fb87a: ff 15 c8 73 e5 00           	callq	*0xe573c8(%rip)         # 0x140f52c48 <__imp___acrt_iob_func>
+1400fb880: 48 89 c1                    	movq	%rax, %rcx
+1400fb883: 44 8b 44 24 34              	movl	0x34(%rsp), %r8d
+1400fb888: 48 8d 15 41 41 2d 00        	leaq	0x2d4141(%rip), %rdx    # 0x1403cf9d0 <.rdata+0x80>
+1400fb88f: e8 5c fb 17 00              	callq	0x14027b3f0 <fprintf>
+1400fb894: e8 27 f9 17 00              	callq	0x14027b1c0 <abort>
+1400fb899: 48 8b 44 24 28              	movq	0x28(%rsp), %rax
+1400fb89e: 48 83 c4 38                 	addq	$0x38, %rsp
+1400fb8a2: c3                          	retq
+1400fb8a3: 66 2e 0f 1f 84 00 00 00 00 00       	nopw	%cs:(%rax,%rax)
+1400fb8ad: 0f 1f 00                    	nopl	(%rax)

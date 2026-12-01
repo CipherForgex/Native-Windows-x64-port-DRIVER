@@ -1,0 +1,85 @@
+{
+  "application": "WinMerge",
+  "version": "2.16.60.2",
+  "mode": "Binary",
+  "window_type": "Folder",
+  "result": "Identical",
+  "identical_pairs": 6,
+  "exit_code": 0,
+  "left_read_only": true,
+  "right_read_only": true,
+  "preferences": "/noprefs: saved user comparison preferences were not used",
+  "report_time_local": "2026-12-01 06:33:56 Europe/London",
+  "original_native_report_sha256": "0799026c5e0c52b11ed6dbd52299bda679331e76c4963854a97a4606ea59ce64",
+  "redaction": "Only machine-local folder prefixes replaced by Original/Rebuilt labels; result rows and times preserved.",
+  "copied_input_checks": [
+    {
+      "File": "SLUS_008.42",
+      "Side": "Original",
+      "Sha256": "51B383D5A6C9F4FE3151B30833596B5C37FF602E7281926439856BD95DB552ED"
+    },
+    {
+      "File": "SLUS_008.42",
+      "Side": "Rebuilt",
+      "Sha256": "51B383D5A6C9F4FE3151B30833596B5C37FF602E7281926439856BD95DB552ED"
+    },
+    {
+      "File": "FRONTEND.BIN",
+      "Side": "Original",
+      "Sha256": "48C8FC35572E1917620CE4EA73B89E74F58E6E2EAFBB76642B5EC88A38C3D641"
+    },
+    {
+      "File": "FRONTEND.BIN",
+      "Side": "Rebuilt",
+      "Sha256": "48C8FC35572E1917620CE4EA73B89E74F58E6E2EAFBB76642B5EC88A38C3D641"
+    },
+    {
+      "File": "MCARD.BIN",
+      "Side": "Original",
+      "Sha256": "4B16DE6278FA43B12741826F89E380B2823B4236F59DC875B94684278BE80732"
+    },
+    {
+      "File": "MCARD.BIN",
+      "Side": "Rebuilt",
+      "Sha256": "4B16DE6278FA43B12741826F89E380B2823B4236F59DC875B94684278BE80732"
+    },
+    {
+      "File": "CRED.BIN",
+      "Side": "Original",
+      "Sha256": "9F2C5905BAA6F587CD10D33F7A82F0A3ACC84C69BB3639F6D945DEDF66B5365D"
+    },
+    {
+      "File": "CRED.BIN",
+      "Side": "Rebuilt",
+      "Sha256": "9F2C5905BAA6F587CD10D33F7A82F0A3ACC84C69BB3639F6D945DEDF66B5365D"
+    },
+    {
+      "File": "IVIEW.BIN",
+      "Side": "Original",
+      "Sha256": "14BC3EC3A95612AA67B488F3162E342D266F504355EECCC9F5F86833019AB376"
+    },
+    {
+      "File": "IVIEW.BIN",
+      "Side": "Rebuilt",
+      "Sha256": "14BC3EC3A95612AA67B488F3162E342D266F504355EECCC9F5F86833019AB376"
+    },
+    {
+      "File": "NFMV.EXE",
+      "Side": "Original",
+      "Sha256": "25955584E850A6523A22EB80BBCF6355C69D9A9957553ECAA8BF46C4151EDCCB"
+    },
+    {
+      "File": "NFMV.EXE",
+      "Side": "Rebuilt",
+      "Sha256": "25955584E850A6523A22EB80BBCF6355C69D9A9957553ECAA8BF46C4151EDCCB"
+    }
+  ],
+  "command_template": "WinMergeU.exe /noninteractive /noprefs /enableexitcode /s- /m Binary /t Folder /u /wl /wr /cfg ReportFiles/ReportType=2 Original Rebuilt /or WinMerge-Binary-Comparison.html",
+  "command_documentation": "https://manual.winmerge.org/en/Command_line.html",
+  "scope": "The reference binaries were compared. No game binaries are present in this package.",
+  "historical_shared_html_sha256": "072fd24765ebcbb1408d0da05b2f2db45f1bf9771e14065e302c8d87ee5a1ef1",
+  "shared_report_file": "WinMerge-Binary-Comparison.txt",
+  "shared_report_format": "plain text",
+  "shared_report_sha256": "37359c16099b6ad4abeaa94e225e211a8fc57f3c8a151a32cd158577733469bf",
+  "text_transcription_note": "Comparison rows and recorded timestamps retained; formatting converted to plain text. Historical HTML fingerprints identify the earlier report and are not checksums of this text file."
+}

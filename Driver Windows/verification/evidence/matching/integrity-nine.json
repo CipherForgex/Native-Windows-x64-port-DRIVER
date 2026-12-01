@@ -1,0 +1,147 @@
+{
+  "reviewed_on": "2026-12-01",
+  "scope": "Read-only integrity review of nine newly verified original-build C matches; report records already completed checks, with no new validation runs.",
+  "material_issues": [],
+  "functions": [
+    {
+      "symbol": "func_00020AE4",
+      "target": "main",
+      "source": "src/pilot/func_00020AE4.c",
+      "size_bytes": 720,
+      "instruction_rows": 180,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link20.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/link-roadbits.tsv"
+    },
+    {
+      "symbol": "func_00062DB0",
+      "target": "main",
+      "source": "src/pilot/func_00062DB0.c",
+      "size_bytes": 868,
+      "instruction_rows": 217,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link62.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/link-pathfind.tsv"
+    },
+    {
+      "symbol": "func_001E06B8",
+      "target": "cred",
+      "source": "src/pilot/cred/func_001E06B8.c",
+      "size_bytes": 468,
+      "instruction_rows": 117,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link-entry.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/link-entry-tu.tsv"
+    },
+    {
+      "symbol": "func_001E0F1C",
+      "target": "cred",
+      "source": "src/pilot/cred/func_001E0F1C.c",
+      "size_bytes": 440,
+      "instruction_rows": 110,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link-face.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/link-cred-tu.tsv"
+    },
+    {
+      "symbol": "func_001C2114",
+      "target": "frontend",
+      "source": "src/pilot/frontend/func_001C2114.c",
+      "size_bytes": 1328,
+      "instruction_rows": 332,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link-rect.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/link-rect-tu.tsv"
+    },
+    {
+      "symbol": "func_001CD7C0",
+      "target": "frontend",
+      "source": "src/pilot/frontend/func_001CD7C0.c",
+      "size_bytes": 332,
+      "instruction_rows": 83,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link-copy-final.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/link-tu.tsv"
+    },
+    {
+      "symbol": "func_000E7508",
+      "target": "mcard",
+      "source": "src/pilot/mcard/func_000E7508.c",
+      "size_bytes": 1572,
+      "instruction_rows": 393,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link75.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/tu75.tsv"
+    },
+    {
+      "symbol": "func_000E91B8",
+      "target": "mcard",
+      "source": "src/pilot/mcard/func_000E91B8.c",
+      "size_bytes": 852,
+      "instruction_rows": 213,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/root-mcard91/link.tsv",
+      "owning_tu_linkcheck": "build/root-mcard91/tu.tsv"
+    },
+    {
+      "symbol": "func_000E96F8",
+      "target": "mcard",
+      "source": "src/pilot/mcard/func_000E96F8.c",
+      "size_bytes": 1512,
+      "instruction_rows": 378,
+      "score_percent": 100.0,
+      "psx_pc_preprocess_exit_code": 0,
+      "psx_pc_asm_occurrences": 0,
+      "individual_linkcheck": "build/<local-directory>/link96.tsv",
+      "owning_tu_linkcheck": "build/<local-directory>/tu96.tsv"
+    }
+  ],
+  "reviewed_code_bytes": 8092,
+  "current_totals_at_review": {
+    "matched_functions": 1258,
+    "total_functions": 1259,
+    "matched_code_bytes": 500640,
+    "total_code_bytes": 501420,
+    "remaining_unmatched": [
+      "func_00064360"
+    ]
+  },
+  "findings": {
+    "individual_sizes_agree_with_instruction_counts": true,
+    "recorded_full_binary_linkchecks_pass": true,
+    "all_new_instruction_asm_templates_empty": true,
+    "nonempty_asm_strings_are_register_bindings_or_symbol_aliases_only": true,
+    "owning_tu_matching_replacements_excluded_under_PSX_PC": true,
+    "existing_native_implementations_preserved": true,
+    "unchanged_checker_files": [
+      "tools/fnscore.py",
+      "tools/linkcheck.py",
+      "tools/progress.py",
+      "tools/targets.py"
+    ]
+  },
+  "original_binary_sha1": {
+    "main": "94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d",
+    "frontend": "62f9e054eccd83f0aa688b6e1b5aad5693f35849",
+    "mcard": "d25d51e8bf2226168551f46da83b238f7a62754b",
+    "cred": "ea5a8e516f3642789131882aa5a2d17edd09ad4d"
+  },
+  "caveat": "This review validates original-build matching integrity. It is not a new Android build or runtime validation and does not establish absence of hardware-behavior simulation in native compatibility routines.",
+  "export_note": "Local historical build directory names are redacted; comparison results are retained."
+}

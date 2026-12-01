@@ -1,0 +1,3 @@
+symbol	result	detail
+func_00020AE4	pass	src/pilot/func_00020AE4.wip.c: 0x00020AE4 size 0x2D0; exe identical
+(combined)	pass	1 passing functions linked together: sha1 94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d

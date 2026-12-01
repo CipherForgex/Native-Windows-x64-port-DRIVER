@@ -1,0 +1,3 @@
+symbol	result	detail
+mcard	pass	src/mcard/mcard.c: 35 functions func_000E6D60..func_000EC89C 0x000E6D60-0x000ED52C; .rodata 3 pieces at 0xE66E0+0x1C,0xE685C+0x6,0xE6BBC+0x4; exe identical
+(combined)	pass	1 passing units linked together: sha1 d25d51e8bf2226168551f46da83b238f7a62754b

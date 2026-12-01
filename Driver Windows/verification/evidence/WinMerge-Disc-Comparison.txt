@@ -1,0 +1,13 @@
+WINMERGE BINARY COMPARISON — TEXT TRANSCRIPTION
+
+Compare Original-disc-files with Rebuilt-PS1-files
+01/12/2026 07:50:38
+Filename | Folder | Comparison Result | Left Date | Right Date | Extension
+CRED.BIN | .\ | Identical | 01/12/2026 07:50:09 | * 01/12/2026 07:50:15 | BIN
+FRONTEND.BIN | .\ | Identical | 01/12/2026 07:50:09 | * 01/12/2026 07:50:15 | BIN
+IVIEW.BIN | .\ | Identical | 01/12/2026 07:50:09 | * 01/12/2026 07:50:15 | BIN
+MCARD.BIN | .\ | Identical | 01/12/2026 07:50:09 | * 01/12/2026 07:50:15 | BIN
+NFMV.EXE | .\ | Identical | 01/12/2026 07:50:09 | * 01/12/2026 07:50:15 | EXE
+SLUS_008.42 | .\ | Identical | 01/12/2026 07:50:09 | * 01/12/2026 07:50:15 | 42
+
+Transcribed from the recorded WinMerge report; comparison results and timestamps are retained. The native report was HTML; only this text version is distributed.

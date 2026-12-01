@@ -1,0 +1,3 @@
+symbol	result	detail
+felony	pass	src/felony.c: 20 functions func_000635A8..func_000660D8 0x000635A8-0x000661A8; .bss one block at 0xC4690+0x2648; .data one block at 0x8BB6C+0xC8; .sbss one block at 0x976F8+0x70; .sdata one block at 0x96E5C+0x10; exe identical
+(combined)	pass	1 passing units linked together: sha1 94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d

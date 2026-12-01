@@ -1,0 +1,999 @@
+
+File: verification-workspace\build-windows\driver.exe
+Format: COFF-x86-64
+Arch: x86_64
+AddressSize: 64bit
+ImageFileHeader {
+  Machine: IMAGE_FILE_MACHINE_AMD64 (0x8664)
+  SectionCount: 19
+  TimeDateStamp: 1970-01-01 00:00:00 (0x0)
+  PointerToSymbolTable: 0x206C800
+  SymbolCount: 175491
+  StringTableSize: 11219922
+  OptionalHeaderSize: 240
+  Characteristics [ (0x26)
+    IMAGE_FILE_EXECUTABLE_IMAGE (0x2)
+    IMAGE_FILE_LARGE_ADDRESS_AWARE (0x20)
+    IMAGE_FILE_LINE_NUMS_STRIPPED (0x4)
+  ]
+}
+ImageOptionalHeader {
+  Magic: 0x20B
+  MajorLinkerVersion: 2
+  MinorLinkerVersion: 47
+  SizeOfCode: 3911168
+  SizeOfInitializedData: 1166848
+  SizeOfUninitializedData: 10994176
+  AddressOfEntryPoint: 0x13B0
+  BaseOfCode: 0x1000
+  ImageBase: 0x140000000
+  SectionAlignment: 4096
+  FileAlignment: 512
+  MajorOperatingSystemVersion: 4
+  MinorOperatingSystemVersion: 0
+  MajorImageVersion: 0
+  MinorImageVersion: 0
+  MajorSubsystemVersion: 5
+  MinorSubsystemVersion: 2
+  SizeOfImage: 45031424
+  SizeOfHeaders: 1536
+  CheckSum: 0x2E274A6
+  Subsystem: IMAGE_SUBSYSTEM_WINDOWS_CUI (0x3)
+  Characteristics [ (0x160)
+    IMAGE_DLL_CHARACTERISTICS_DYNAMIC_BASE (0x40)
+    IMAGE_DLL_CHARACTERISTICS_HIGH_ENTROPY_VA (0x20)
+    IMAGE_DLL_CHARACTERISTICS_NX_COMPAT (0x100)
+  ]
+  SizeOfStackReserve: 1048576
+  SizeOfStackCommit: 4096
+  SizeOfHeapReserve: 1048576
+  SizeOfHeapCommit: 4096
+  NumberOfRvaAndSize: 16
+  DataDirectory {
+    ExportTableRVA: 0xF50000
+    ExportTableSize: 0x80
+    ImportTableRVA: 0xF51000
+    ImportTableSize: 0x5F9A
+    ResourceTableRVA: 0x0
+    ResourceTableSize: 0x0
+    ExceptionTableRVA: 0x446000
+    ExceptionTableSize: 0x49C50
+    CertificateTableRVA: 0x0
+    CertificateTableSize: 0x0
+    BaseRelocationTableRVA: 0xF58000
+    BaseRelocationTableSize: 0x2E2C
+    DebugRVA: 0x0
+    DebugSize: 0x0
+    ArchitectureRVA: 0x0
+    ArchitectureSize: 0x0
+    GlobalPtrRVA: 0x0
+    GlobalPtrSize: 0x0
+    TLSTableRVA: 0x4433B0
+    TLSTableSize: 0x28
+    LoadConfigTableRVA: 0x0
+    LoadConfigTableSize: 0x0
+    BoundImportRVA: 0x0
+    BoundImportSize: 0x0
+    IATRVA: 0xF52148
+    IATSize: 0xFA0
+    DelayImportDescriptorRVA: 0x0
+    DelayImportDescriptorSize: 0x0
+    CLRRuntimeHeaderRVA: 0x0
+    CLRRuntimeHeaderSize: 0x0
+    ReservedRVA: 0x0
+    ReservedSize: 0x0
+  }
+}
+DOSHeader {
+  Magic: MZ
+  UsedBytesInTheLastPage: 144
+  FileSizeInPages: 3
+  NumberOfRelocationItems: 0
+  HeaderSizeInParagraphs: 4
+  MinimumExtraParagraphs: 0
+  MaximumExtraParagraphs: 65535
+  InitialRelativeSS: 0
+  InitialSP: 184
+  Checksum: 0
+  InitialIP: 0
+  InitialRelativeCS: 0
+  AddressOfRelocationTable: 64
+  OverlayNumber: 0
+  OEMid: 0
+  OEMinfo: 0
+  AddressOfNewExeHeader: 128
+}
+Sections [
+  Section {
+    Number: 1
+    Name: .text (2E 74 65 78 74 00 00 00)
+    VirtualSize: 0x3BAD20
+    VirtualAddress: 0x1000
+    RawDataSize: 3911168
+    PointerToRawData: 0x600
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x60000020)
+      IMAGE_SCN_CNT_CODE (0x20)
+      IMAGE_SCN_MEM_EXECUTE (0x20000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 2
+    Name: .data (2E 64 61 74 61 00 00 00)
+    VirtualSize: 0x9F99
+    VirtualAddress: 0x3BC000
+    RawDataSize: 40960
+    PointerToRawData: 0x3BB400
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0xC0000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+      IMAGE_SCN_MEM_WRITE (0x80000000)
+    ]
+  }
+  Section {
+    Number: 3
+    Name: .rdata (2E 72 64 61 74 61 00 00)
+    VirtualSize: 0x7D3D8
+    VirtualAddress: 0x3C6000
+    RawDataSize: 513024
+    PointerToRawData: 0x3C5400
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 4
+    Name: .gfids (2E 67 66 69 64 73 00 00)
+    VirtualSize: 0x54
+    VirtualAddress: 0x444000
+    RawDataSize: 512
+    PointerToRawData: 0x442800
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 5
+    Name: .00cfg (2E 30 30 63 66 67 00 00)
+    VirtualSize: 0x10
+    VirtualAddress: 0x445000
+    RawDataSize: 512
+    PointerToRawData: 0x442A00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 6
+    Name: .pdata (2E 70 64 61 74 61 00 00)
+    VirtualSize: 0x49C50
+    VirtualAddress: 0x446000
+    RawDataSize: 302592
+    PointerToRawData: 0x442C00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 7
+    Name: .xdata (2E 78 64 61 74 61 00 00)
+    VirtualSize: 0x42378
+    VirtualAddress: 0x490000
+    RawDataSize: 271360
+    PointerToRawData: 0x48CA00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 8
+    Name: .bss (2E 62 73 73 00 00 00 00)
+    VirtualSize: 0xA7C141
+    VirtualAddress: 0x4D3000
+    RawDataSize: 0
+    PointerToRawData: 0x0
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0xC0000080)
+      IMAGE_SCN_CNT_UNINITIALIZED_DATA (0x80)
+      IMAGE_SCN_MEM_READ (0x40000000)
+      IMAGE_SCN_MEM_WRITE (0x80000000)
+    ]
+  }
+  Section {
+    Number: 9
+    Name: .edata (2E 65 64 61 74 61 00 00)
+    VirtualSize: 0x80
+    VirtualAddress: 0xF50000
+    RawDataSize: 512
+    PointerToRawData: 0x4CEE00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 10
+    Name: .idata (2E 69 64 61 74 61 00 00)
+    VirtualSize: 0x5F9A
+    VirtualAddress: 0xF51000
+    RawDataSize: 24576
+    PointerToRawData: 0x4CF000
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x40000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 11
+    Name: .tls (2E 74 6C 73 00 00 00 00)
+    VirtualSize: 0x20
+    VirtualAddress: 0xF57000
+    RawDataSize: 512
+    PointerToRawData: 0x4D5000
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0xC0000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_READ (0x40000000)
+      IMAGE_SCN_MEM_WRITE (0x80000000)
+    ]
+  }
+  Section {
+    Number: 12
+    Name: .reloc (2E 72 65 6C 6F 63 00 00)
+    VirtualSize: 0x2E2C
+    VirtualAddress: 0xF58000
+    RawDataSize: 12288
+    PointerToRawData: 0x4D5200
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 13
+    Name: .debug_aranges (2F 34 00 00 00 00 00 00)
+    VirtualSize: 0x30
+    VirtualAddress: 0xF5B000
+    RawDataSize: 512
+    PointerToRawData: 0x4D8200
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 14
+    Name: .debug_info (2F 31 39 00 00 00 00 00)
+    VirtualSize: 0x808B3C
+    VirtualAddress: 0xF5C000
+    RawDataSize: 8424448
+    PointerToRawData: 0x4D8400
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 15
+    Name: .debug_abbrev (2F 33 31 00 00 00 00 00)
+    VirtualSize: 0x3BCB4
+    VirtualAddress: 0x1765000
+    RawDataSize: 245248
+    PointerToRawData: 0xCE1000
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 16
+    Name: .debug_line (2F 34 35 00 00 00 00 00)
+    VirtualSize: 0x28BF2C
+    VirtualAddress: 0x17A1000
+    RawDataSize: 2670592
+    PointerToRawData: 0xD1CE00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 17
+    Name: .debug_str (2F 35 37 00 00 00 00 00)
+    VirtualSize: 0x102BD56
+    VirtualAddress: 0x1A2D000
+    RawDataSize: 16956928
+    PointerToRawData: 0xFA8E00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 18
+    Name: .debug_loc (2F 36 38 00 00 00 00 00)
+    VirtualSize: 0x151FF
+    VirtualAddress: 0x2A59000
+    RawDataSize: 86528
+    PointerToRawData: 0x1FD4C00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+  Section {
+    Number: 19
+    Name: .debug_ranges (2F 37 39 00 00 00 00 00)
+    VirtualSize: 0x82920
+    VirtualAddress: 0x2A6F000
+    RawDataSize: 535040
+    PointerToRawData: 0x1FE9E00
+    PointerToRelocations: 0x0
+    PointerToLineNumbers: 0x0
+    RelocationCount: 0
+    LineNumberCount: 0
+    Characteristics [ (0x42000040)
+      IMAGE_SCN_CNT_INITIALIZED_DATA (0x40)
+      IMAGE_SCN_MEM_DISCARDABLE (0x2000000)
+      IMAGE_SCN_MEM_READ (0x40000000)
+    ]
+  }
+]
+Import {
+  Name: AVRT.dll
+  ImportLookupTableRVA: 0xF511A8
+  ImportAddressTableRVA: 0xF52148
+  Symbol: AvRevertMmThreadCharacteristics (0)
+  Symbol: AvSetMmThreadCharacteristicsW (0)
+}
+Import {
+  Name: libc++.dll
+  ImportLookupTableRVA: 0xF511C0
+  ImportAddressTableRVA: 0xF52160
+  Symbol: _ZNKSt13runtime_error4whatEv (0)
+  Symbol: _ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE4findEcy (0)
+  Symbol: _ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEyyPKcy (0)
+  Symbol: _ZNKSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE5rfindEwy (0)
+  Symbol: _ZNKSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7compareEyyPKwy (0)
+  Symbol: _ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info (0)
+  Symbol: _ZNKSt3__14__fs10filesystem18directory_iterator13__dereferenceEv (0)
+  Symbol: _ZNKSt3__14__fs10filesystem4path10__filenameEv (0)
+  Symbol: _ZNKSt3__14__fs10filesystem4path11__extensionEv (0)
+  Symbol: _ZNKSt3__14__fs10filesystem4path11__root_nameEv (0)
+  Symbol: _ZNKSt3__14__fs10filesystem4path16__root_directoryEv (0)
+  Symbol: _ZNKSt3__14__fs10filesystem4path16lexically_normalEv (0)
+  Symbol: _ZNKSt3__16locale9has_facetERNS0_2idE (0)
+  Symbol: _ZNKSt3__16locale9use_facetERNS0_2idE (0)
+  Symbol: _ZNKSt3__16localeeqERKS0_ (0)
+  Symbol: _ZNKSt3__18ios_base6getlocEv (0)
+  Symbol: _ZNSt11logic_errorC2EPKc (0)
+  Symbol: _ZNSt11logic_errorC2ERKS_ (0)
+  Symbol: _ZNSt12length_errorD1Ev (0)
+  Symbol: _ZNSt12out_of_rangeD1Ev (0)
+  Symbol: _ZNSt13exception_ptr31__from_native_exception_pointerEPv (0)
+  Symbol: _ZNSt13exception_ptrC1ERKS_ (0)
+  Symbol: _ZNSt13exception_ptrD1Ev (0)
+  Symbol: _ZNSt13runtime_errorC1EPKc (0)
+  Symbol: _ZNSt13runtime_errorC1ERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE (0)
+  Symbol: _ZNSt13runtime_errorC2EPKc (0)
+  Symbol: _ZNSt13runtime_errorC2ERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE (0)
+  Symbol: _ZNSt13runtime_errorD1Ev (0)
+  Symbol: _ZNSt13runtime_errorD2Ev (0)
+  Symbol: _ZNSt14overflow_errorD1Ev (0)
+  Symbol: _ZNSt19bad_optional_accessD1Ev (0)
+  Symbol: _ZNSt20bad_array_new_lengthC1Ev (0)
+  Symbol: _ZNSt20bad_array_new_lengthD1Ev (0)
+  Symbol: _ZNSt3__111__call_onceERVmPvPFvS2_E (0)
+  Symbol: _ZNSt3__111this_thread9sleep_forERKNS_6chrono8durationIxNS_5ratioILx1ELx1000000000EEEEE (0)
+  Symbol: _ZNSt3__112__next_primeEy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE2atEy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE5eraseEyy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6__initEPKcy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6__initEyc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKcy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEyc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEyPKc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6insertEyPKcy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6resizeEyc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9__grow_byEyyyyyy (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE9push_backEc (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_ (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED1Ev (0)
+  Symbol: _ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_ (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6__initEPKwy (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6__initEyw (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6appendEPKwy (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6assignEPKw (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6assignEPKwy (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE6resizeEyw (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE7reserveEy (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9__grow_byEyyyyyy (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEE9push_backEw (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEC1ERKS5_ (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEED1Ev (0)
+  Symbol: _ZNSt3__112basic_stringIwNS_11char_traitsIwEENS_9allocatorIwEEEaSERKS5_ (0)
+  Symbol: _ZNSt3__112future_errorC1ENS_10error_codeE (0)
+  Symbol: _ZNSt3__112future_errorD1Ev (0)
+  Symbol: _ZNSt3__112system_errorC1ENS_10error_codeE (0)
+  Symbol: _ZNSt3__112system_errorC1ENS_10error_codeEPKc (0)
+  Symbol: _ZNSt3__112system_errorC1ENS_10error_codeERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEE (0)
+  Symbol: _ZNSt3__112system_errorD1Ev (0)
+  Symbol: _ZNSt3__113__hash_memoryEPKvy (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEE3getEv (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEE4peekEv (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEE4readEPcx (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEE5tellgEv (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEE6ignoreExi (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED0Ev (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED1Ev (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED2Ev (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEErsERf (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEErsERi (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEErsERj (0)
+  Symbol: _ZNSt3__113basic_istreamIcNS_11char_traitsIcEEErsERy (0)
+  Symbol: _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEE5flushEv (0)
+  Symbol: _ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED1Ev (0)
+  Symbol: _ZNSt3__114__shared_countD2Ev (0)
+  Symbol: _ZNSt3__115__thread_structC1Ev (0)
+  Symbol: _ZNSt3__115__thread_structD1Ev (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE4syncEv (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5uflowEv (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6setbufEPcx (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsgetnEPcx (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsputnEPKcx (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE7seekoffExNS_8ios_base7seekdirEj (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE7seekposENS_4fposI9_MbstatetEEj (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE8overflowEi (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9pbackfailEi (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9showmanycEv (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9underflowEv (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEEC2Ev (0)
+  Symbol: _ZNSt3__115basic_streambufIcNS_11char_traitsIcEEED2Ev (0)
+  Symbol: _ZNSt3__115future_categoryEv (0)
+  Symbol: _ZNSt3__115recursive_mutex4lockEv (0)
+  Symbol: _ZNSt3__115recursive_mutex6unlockEv (0)
+  Symbol: _ZNSt3__115recursive_mutexC1Ev (0)
+  Symbol: _ZNSt3__115recursive_mutexD1Ev (0)
+  Symbol: _ZNSt3__116__libcpp_tls_setElPv (0)
+  Symbol: _ZNSt3__116__narrow_to_utf8ILy16EED1Ev (0)
+  Symbol: _ZNSt3__116generic_categoryEv (0)
+  Symbol: _ZNSt3__117__assoc_sub_state10__sub_waitERNS_11unique_lockINS_5mutexEEE (0)
+  Symbol: _ZNSt3__117__assoc_sub_state13set_exceptionESt13exception_ptr (0)
+  Symbol: _ZNSt3__117__assoc_sub_state9__executeEv (0)
+  Symbol: _ZNSt3__117__widen_from_utf8ILy16EED1Ev (0)
+  Symbol: _ZNSt3__118condition_variable10notify_allEv (0)
+  Symbol: _ZNSt3__118condition_variable4waitERNS_11unique_lockINS_5mutexEEE (0)
+  Symbol: _ZNSt3__119__shared_weak_count14__release_weakEv (0)
+  Symbol: _ZNSt3__119__shared_weak_countD2Ev (0)
+  Symbol: _ZNSt3__119__thread_local_dataEv (0)
+  Symbol: _ZNSt3__120__throw_system_errorEiPKc (0)
+  Symbol: _ZNSt3__121__libcpp_thread_yieldEv (0)
+  Symbol: _ZNSt3__121__throw_runtime_errorEPKc (0)
+  Symbol: _ZNSt3__122__libcpp_thread_createEPPvPFS0_S0_ES0_ (0)
+  Symbol: _ZNSt3__122__libcpp_thread_isnullEPKPv (0)
+  Symbol: _ZNSt3__14__fs10filesystem14__current_pathEPNS_10error_codeE (0)
+  Symbol: _ZNSt3__14__fs10filesystem18directory_iterator11__incrementEPNS_10error_codeE (0)
+  Symbol: _ZNSt3__14__fs10filesystem18directory_iteratorC2ERKNS1_4pathEPNS_10error_codeENS1_17directory_optionsE (0)
+  Symbol: _ZNSt3__14__fs10filesystem8__statusERKNS1_4pathEPNS_10error_codeE (0)
+  Symbol: _ZNSt3__14stofERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPy (0)
+  Symbol: _ZNSt3__14stoiERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPyi (0)
+  Symbol: _ZNSt3__14stolERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPyi (0)
+  Symbol: _ZNSt3__15ctypeIcE2idE (0)
+  Symbol: _ZNSt3__15mutex4lockEv (0)
+  Symbol: _ZNSt3__15mutex6unlockEv (0)
+  Symbol: _ZNSt3__15stollERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPyi (0)
+  Symbol: _ZNSt3__15stoulERKNS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEEPyi (0)
+  Symbol: _ZNSt3__16chrono12steady_clock3nowEv (0)
+  Symbol: _ZNSt3__16locale5facet16__on_zero_sharedEv (0)
+  Symbol: _ZNSt3__16locale5facetD2Ev (0)
+  Symbol: _ZNSt3__16locale7classicEv (0)
+  Symbol: _ZNSt3__16localeC1ERKS0_ (0)
+  Symbol: _ZNSt3__16localeC1Ev (0)
+  Symbol: _ZNSt3__16localeD1Ev (0)
+  Symbol: _ZNSt3__16localeaSERKS0_ (0)
+  Symbol: _ZNSt3__16thread4joinEv (0)
+  Symbol: _ZNSt3__16thread6detachEv (0)
+  Symbol: _ZNSt3__16threadD1Ev (0)
+  Symbol: _ZNSt3__17codecvtIDic9_MbstatetE2idE (0)
+  Symbol: _ZNSt3__17codecvtIcc9_MbstatetE2idE (0)
+  Symbol: _ZNSt3__18ios_base4initEPv (0)
+  Symbol: _ZNSt3__18ios_base5clearEj (0)
+  Symbol: _ZNSt3__18ios_base5imbueERKNS_6localeE (0)
+  Symbol: _ZNSt3__18ios_base6binaryE (0)
+  Symbol: _ZNSt3__18numpunctIcE2idE (0)
+  Symbol: _ZNSt3__18numpunctIwE2idE (0)
+  Symbol: _ZNSt3__18time_putIcNS_19ostreambuf_iteratorIcNS_11char_traitsIcEEEEE2idE (0)
+  Symbol: _ZNSt3__19basic_iosIcNS_11char_traitsIcEEED2Ev (0)
+  Symbol: _ZNSt3__19to_stringEi (0)
+  Symbol: _ZNSt3__19to_stringEj (0)
+  Symbol: _ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_ (0)
+  Symbol: _ZNSt8bad_castC1Ev (0)
+  Symbol: _ZNSt8bad_castD1Ev (0)
+  Symbol: _ZNSt9bad_allocC1Ev (0)
+  Symbol: _ZNSt9bad_allocD1Ev (0)
+  Symbol: _ZNSt9exceptionD2Ev (0)
+  Symbol: _ZSt17current_exceptionv (0)
+  Symbol: _ZSt17rethrow_exceptionSt13exception_ptr (0)
+  Symbol: _ZSt7nothrow (0)
+  Symbol: _ZSt9terminatev (0)
+  Symbol: _ZTVN10__cxxabiv117__class_type_infoE (0)
+  Symbol: _ZTVN10__cxxabiv120__si_class_type_infoE (0)
+  Symbol: _ZTVN10__cxxabiv121__vmi_class_type_infoE (0)
+  Symbol: _ZTVNSt3__112future_errorE (0)
+  Symbol: _ZTVNSt3__113basic_ostreamIcNS_11char_traitsIcEEEE (0)
+  Symbol: _ZTVNSt3__114__shared_countE (0)
+  Symbol: _ZTVNSt3__116__narrow_to_utf8ILy16EEE (0)
+  Symbol: _ZTVNSt3__117__assoc_sub_stateE (0)
+  Symbol: _ZTVNSt3__117__widen_from_utf8ILy16EEE (0)
+  Symbol: _ZTVNSt3__119__shared_weak_countE (0)
+  Symbol: _ZTVNSt3__16locale5facetE (0)
+  Symbol: _ZTVNSt3__17codecvtIDsc9_MbstatetEE (0)
+  Symbol: _ZTVNSt3__18ios_baseE (0)
+  Symbol: _ZTVNSt3__19basic_iosIcNS_11char_traitsIcEEEE (0)
+  Symbol: _ZTVSt12length_error (0)
+  Symbol: _ZTVSt12out_of_range (0)
+  Symbol: _ZTVSt14overflow_error (0)
+  Symbol: _ZTVSt18bad_variant_access (0)
+  Symbol: _ZTVSt19bad_optional_access (0)
+  Symbol: _ZTVSt29__bad_variant_access_with_msg (0)
+  Symbol: _ZTVSt9exception (0)
+  Symbol: _ZTv0_n24_NSt3__113basic_istreamIcNS_11char_traitsIcEEED0Ev (0)
+  Symbol: _ZTv0_n24_NSt3__113basic_istreamIcNS_11char_traitsIcEEED1Ev (0)
+  Symbol: _ZdaPv (0)
+  Symbol: _ZdaPvSt11align_val_t (0)
+  Symbol: _ZdlPv (0)
+  Symbol: _ZdlPvSt11align_val_t (0)
+  Symbol: _Znay (0)
+  Symbol: _ZnaySt11align_val_t (0)
+  Symbol: _Znwy (0)
+  Symbol: _ZnwyRKSt9nothrow_t (0)
+  Symbol: _ZnwySt11align_val_t (0)
+  Symbol: __cxa_allocate_exception (0)
+  Symbol: __cxa_begin_catch (0)
+  Symbol: __cxa_end_catch (0)
+  Symbol: __cxa_free_exception (0)
+  Symbol: __cxa_guard_abort (0)
+  Symbol: __cxa_guard_acquire (0)
+  Symbol: __cxa_guard_release (0)
+  Symbol: __cxa_init_primary_exception (0)
+  Symbol: __cxa_pure_virtual (0)
+  Symbol: __cxa_rethrow (0)
+  Symbol: __cxa_throw (0)
+  Symbol: __dynamic_cast (0)
+  Symbol: __gxx_personality_seh0 (0)
+  Symbol: __muldc3 (0)
+}
+Import {
+  Name: KERNEL32.dll
+  ImportLookupTableRVA: 0xF51890
+  ImportAddressTableRVA: 0xF52830
+  Symbol: CloseHandle (0)
+  Symbol: CreateEventW (0)
+  Symbol: CreateSemaphoreW (0)
+  Symbol: DebugBreak (0)
+  Symbol: EnterCriticalSection (0)
+  Symbol: FreeLibrary (0)
+  Symbol: GetConsoleScreenBufferInfo (0)
+  Symbol: GetCurrentThread (0)
+  Symbol: GetCurrentThreadStackLimits (0)
+  Symbol: GetLastError (0)
+  Symbol: GetModuleFileNameA (0)
+  Symbol: GetModuleFileNameW (0)
+  Symbol: GetModuleHandleW (0)
+  Symbol: GetProcAddress (0)
+  Symbol: GetStdHandle (0)
+  Symbol: GetThreadPriority (0)
+  Symbol: InitializeCriticalSection (0)
+  Symbol: IsDebuggerPresent (0)
+  Symbol: LeaveCriticalSection (0)
+  Symbol: LoadLibraryW (0)
+  Symbol: MoveFileExA (0)
+  Symbol: MultiByteToWideChar (0)
+  Symbol: OutputDebugStringA (0)
+  Symbol: OutputDebugStringW (0)
+  Symbol: QueryPerformanceCounter (0)
+  Symbol: QueryPerformanceFrequency (0)
+  Symbol: ReleaseSemaphore (0)
+  Symbol: ResetEvent (0)
+  Symbol: SetConsoleTextAttribute (0)
+  Symbol: SetThreadPriority (0)
+  Symbol: SetUnhandledExceptionFilter (0)
+  Symbol: Sleep (0)
+  Symbol: TlsAlloc (0)
+  Symbol: TlsFree (0)
+  Symbol: TlsGetValue (0)
+  Symbol: TlsSetValue (0)
+  Symbol: WaitForSingleObject (0)
+  Symbol: WaitForSingleObjectEx (0)
+  Symbol: WideCharToMultiByte (0)
+  Symbol: WriteConsoleW (0)
+  Symbol: DeleteCriticalSection (0)
+  Symbol: VirtualProtect (0)
+  Symbol: VirtualQuery (0)
+  Symbol: GetFileAttributesA (0)
+}
+Import {
+  Name: api-ms-win-crt-convert-l1-1-0.dll
+  ImportLookupTableRVA: 0xF519F8
+  ImportAddressTableRVA: 0xF52998
+  Symbol: atoi (0)
+  Symbol: mbrtowc (0)
+  Symbol: strtol (0)
+  Symbol: strtoll (0)
+  Symbol: strtoul (0)
+  Symbol: strtoull (0)
+}
+Import {
+  Name: api-ms-win-crt-environment-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51A30
+  ImportAddressTableRVA: 0xF529D0
+  Symbol: _putenv_s (0)
+  Symbol: _wgetenv (0)
+  Symbol: getenv (0)
+  Symbol: __p__environ (0)
+}
+Import {
+  Name: api-ms-win-crt-filesystem-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51A58
+  ImportAddressTableRVA: 0xF529F8
+  Symbol: _fullpath (0)
+  Symbol: _lock_file (0)
+  Symbol: _unlock_file (0)
+  Symbol: remove (0)
+  Symbol: _stat64i32 (0)
+}
+Import {
+  Name: api-ms-win-crt-heap-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51A88
+  ImportAddressTableRVA: 0xF52A28
+  Symbol: calloc (0)
+  Symbol: free (0)
+  Symbol: malloc (0)
+  Symbol: realloc (0)
+  Symbol: _set_new_mode (0)
+}
+Import {
+  Name: api-ms-win-crt-locale-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51AB8
+  ImportAddressTableRVA: 0xF52A58
+  Symbol: _configthreadlocale (0)
+  Symbol: localeconv (0)
+}
+Import {
+  Name: api-ms-win-crt-math-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51AD0
+  ImportAddressTableRVA: 0xF52A70
+  Symbol: __setusermatherr (0)
+  Symbol: _hypot (0)
+  Symbol: acosf (0)
+  Symbol: asinf (0)
+  Symbol: atan2f (0)
+  Symbol: atanf (0)
+  Symbol: cbrtf (0)
+  Symbol: ceil (0)
+  Symbol: ceilf (0)
+  Symbol: cos (0)
+  Symbol: cosf (0)
+  Symbol: expf (0)
+  Symbol: floor (0)
+  Symbol: floorf (0)
+  Symbol: log (0)
+  Symbol: log10f (0)
+  Symbol: log2f (0)
+  Symbol: logf (0)
+  Symbol: lround (0)
+  Symbol: modf (0)
+  Symbol: pow (0)
+  Symbol: powf (0)
+  Symbol: round (0)
+  Symbol: sin (0)
+  Symbol: sinf (0)
+  Symbol: sinh (0)
+  Symbol: sinhf (0)
+  Symbol: sqrtf (0)
+  Symbol: tanf (0)
+}
+Import {
+  Name: api-ms-win-crt-private-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51BC0
+  ImportAddressTableRVA: 0xF52B60
+  Symbol: memchr (0)
+  Symbol: memcmp (0)
+  Symbol: memcpy (0)
+  Symbol: memmove (0)
+  Symbol: strchr (0)
+  Symbol: strrchr (0)
+  Symbol: strstr (0)
+}
+Import {
+  Name: api-ms-win-crt-runtime-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51C00
+  ImportAddressTableRVA: 0xF52BA0
+  Symbol: _assert (0)
+  Symbol: _beginthreadex (0)
+  Symbol: _cexit (0)
+  Symbol: _crt_atexit (0)
+  Symbol: _endthreadex (0)
+  Symbol: _errno (0)
+  Symbol: _exit (0)
+  Symbol: _fpreset (0)
+  Symbol: _initterm (0)
+  Symbol: _initterm_e (0)
+  Symbol: _register_thread_local_exe_atexit_callback (0)
+  Symbol: _set_invalid_parameter_handler (0)
+  Symbol: abort (0)
+  Symbol: exit (0)
+  Symbol: __p___argc (0)
+  Symbol: __p___argv (0)
+  Symbol: _configure_narrow_argv (0)
+  Symbol: _initialize_narrow_environment (0)
+  Symbol: _seh_filter_exe (0)
+  Symbol: _set_app_type (0)
+}
+Import {
+  Name: api-ms-win-crt-stdio-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51CA8
+  ImportAddressTableRVA: 0xF52C48
+  Symbol: __acrt_iob_func (0)
+  Symbol: __p__commode (0)
+  Symbol: __p__fmode (0)
+  Symbol: _fileno (0)
+  Symbol: _fseeki64 (0)
+  Symbol: _ftelli64 (0)
+  Symbol: _get_osfhandle (0)
+  Symbol: _isatty (0)
+  Symbol: _wfopen (0)
+  Symbol: clearerr (0)
+  Symbol: fclose (0)
+  Symbol: ferror (0)
+  Symbol: fflush (0)
+  Symbol: fgets (0)
+  Symbol: fopen (0)
+  Symbol: fputc (0)
+  Symbol: fputs (0)
+  Symbol: fread (0)
+  Symbol: fseek (0)
+  Symbol: ftell (0)
+  Symbol: fwrite (0)
+  Symbol: getc (0)
+  Symbol: puts (0)
+  Symbol: setbuf (0)
+  Symbol: setvbuf (0)
+  Symbol: ungetc (0)
+  Symbol: __stdio_common_vfprintf (0)
+  Symbol: __stdio_common_vsprintf (0)
+  Symbol: __stdio_common_vsscanf (0)
+}
+Import {
+  Name: api-ms-win-crt-string-l1-1-0.dll
+  ImportLookupTableRVA: 0xF51D98
+  ImportAddressTableRVA: 0xF52D38
+  Symbol: isalnum (0)
+  Symbol: isdigit (0)
+  Symbol: isspace (0)
+  Symbol: isxdigit (0)
+  Symbol: mbrlen (0)
+  Symbol: memset (0)
+  Symbol: strcat (0)
+  Symbol: strcmp (0)
+  Symbol: strcpy (0)
+  Symbol: strcspn (0)
+  Symbol: strlen (0)
+  Symbol: strncmp (0)
+  Symbol: strncpy (0)
+  Symbol: tolower (0)
+  Symbol: toupper (0)
+  Symbol: towupper (0)
+  Symbol: wcslen (0)
+  Symbol: _stricmp (0)
+  Symbol: _strnicmp (0)
+}
+Import {
+  Name: ole32.dll
+  ImportLookupTableRVA: 0xF51E38
+  ImportAddressTableRVA: 0xF52DD8
+  Symbol: CLSIDFromString (0)
+  Symbol: CoCreateInstance (0)
+  Symbol: CoInitializeEx (0)
+  Symbol: CoTaskMemFree (0)
+  Symbol: CoUninitialize (0)
+  Symbol: PropVariantClear (0)
+  Symbol: StringFromCLSID (0)
+}
+Import {
+  Name: SHELL32.dll
+  ImportLookupTableRVA: 0xF51E78
+  ImportAddressTableRVA: 0xF52E18
+  Symbol: SHGetKnownFolderPath (0)
+}
+Import {
+  Name: libunwind.dll
+  ImportLookupTableRVA: 0xF51E88
+  ImportAddressTableRVA: 0xF52E28
+  Symbol: _Unwind_Resume (0)
+}
+Import {
+  Name: USER32.dll
+  ImportLookupTableRVA: 0xF51E98
+  ImportAddressTableRVA: 0xF52E38
+  Symbol: GetForegroundWindow (0)
+}
+Import {
+  Name: WINMM.dll
+  ImportLookupTableRVA: 0xF51EA8
+  ImportAddressTableRVA: 0xF52E48
+  Symbol: waveInAddBuffer (0)
+  Symbol: waveInClose (0)
+  Symbol: waveInGetDevCapsW (0)
+  Symbol: waveInGetNumDevs (0)
+  Symbol: waveInOpen (0)
+  Symbol: waveInPrepareHeader (0)
+  Symbol: waveInReset (0)
+  Symbol: waveInStart (0)
+  Symbol: waveInStop (0)
+  Symbol: waveInUnprepareHeader (0)
+  Symbol: waveOutClose (0)
+  Symbol: waveOutGetDevCapsW (0)
+  Symbol: waveOutGetNumDevs (0)
+  Symbol: waveOutOpen (0)
+  Symbol: waveOutPrepareHeader (0)
+  Symbol: waveOutUnprepareHeader (0)
+  Symbol: waveOutWrite (0)
+}
+Import {
+  Name: SDL2d.dll
+  ImportLookupTableRVA: 0xF51F38
+  ImportAddressTableRVA: 0xF52ED8
+  Symbol: SDL_CondBroadcast (0)
+  Symbol: SDL_CondWaitTimeout (0)
+  Symbol: SDL_CreateCond (0)
+  Symbol: SDL_CreateMutex (0)
+  Symbol: SDL_CreateRGBSurfaceFrom (0)
+  Symbol: SDL_CreateThread (0)
+  Symbol: SDL_CreateWindow (0)
+  Symbol: SDL_Delay (0)
+  Symbol: SDL_DestroyWindow (0)
+  Symbol: SDL_FreeSurface (0)
+  Symbol: SDL_GL_CreateContext (0)
+  Symbol: SDL_GL_DeleteContext (0)
+  Symbol: SDL_GL_GetCurrentContext (0)
+  Symbol: SDL_GL_GetDrawableSize (0)
+  Symbol: SDL_GL_GetProcAddress (0)
+  Symbol: SDL_GL_MakeCurrent (0)
+  Symbol: SDL_GL_SetAttribute (0)
+  Symbol: SDL_GL_SetSwapInterval (0)
+  Symbol: SDL_GL_SwapWindow (0)
+  Symbol: SDL_GameControllerAddMappingsFromRW (0)
+  Symbol: SDL_GameControllerClose (0)
+  Symbol: SDL_GameControllerGetAttached (0)
+  Symbol: SDL_GameControllerGetAxis (0)
+  Symbol: SDL_GameControllerGetButton (0)
+  Symbol: SDL_GameControllerGetStringForAxis (0)
+  Symbol: SDL_GameControllerGetStringForButton (0)
+  Symbol: SDL_GameControllerNameForIndex (0)
+  Symbol: SDL_GameControllerOpen (0)
+  Symbol: SDL_GameControllerRumble (0)
+  Symbol: SDL_GetError (0)
+  Symbol: SDL_GetKeyboardState (0)
+  Symbol: SDL_GetPerformanceCounter (0)
+  Symbol: SDL_GetPerformanceFrequency (0)
+  Symbol: SDL_GetScancodeFromName (0)
+  Symbol: SDL_GetScancodeName (0)
+  Symbol: SDL_GetTicks (0)
+  Symbol: SDL_GetWindowDisplayMode (0)
+  Symbol: SDL_GetWindowFlags (0)
+  Symbol: SDL_GetWindowSize (0)
+  Symbol: SDL_HapticName (0)
+  Symbol: SDL_Init (0)
+  Symbol: SDL_InitSubSystem (0)
+  Symbol: SDL_IsGameController (0)
+  Symbol: SDL_LockMutex (0)
+  Symbol: SDL_NumHaptics (0)
+  Symbol: SDL_NumJoysticks (0)
+  Symbol: SDL_PollEvent (0)
+  Symbol: SDL_PumpEvents (0)
+  Symbol: SDL_Quit (0)
+  Symbol: SDL_QuitSubSystem (0)
+  Symbol: SDL_RWFromFile (0)
+  Symbol: SDL_SaveBMP_RW (0)
+  Symbol: SDL_SetHint (0)
+  Symbol: SDL_SetMainReady (0)
+  Symbol: SDL_SetRelativeMouseMode (0)
+  Symbol: SDL_SetThreadPriority (0)
+  Symbol: SDL_SetWindowFullscreen (0)
+  Symbol: SDL_ShowCursor (0)
+  Symbol: SDL_ThreadID (0)
+  Symbol: SDL_UnlockMutex (0)
+  Symbol: SDL_WaitThread (0)
+  Symbol: SDL_WarpMouseInWindow (0)
+  Symbol: SDL_memcpy (0)
+  Symbol: SDL_memset (0)
+  Symbol: SDL_strcasecmp (0)
+}

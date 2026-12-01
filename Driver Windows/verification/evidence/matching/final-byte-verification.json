@@ -1,0 +1,60 @@
+{
+  "verified_on": "2026-12-01T06:16:26.240195+00:00",
+  "method": "Direct byte comparisons of complete linked output with user-supplied original binaries; original SHA-1 checks retained.",
+  "targets": {
+    "main": {
+      "binary": "SLUS_008.42",
+      "file_bytes": 555008,
+      "sha1": "94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d",
+      "byte_identical": true,
+      "counted_functions": 799,
+      "counted_code_bytes": 398364
+    },
+    "frontend": {
+      "binary": "FRONTEND.BIN",
+      "file_bytes": 78600,
+      "sha1": "62f9e054eccd83f0aa688b6e1b5aad5693f35849",
+      "byte_identical": true,
+      "counted_functions": 362,
+      "counted_code_bytes": 53616
+    },
+    "mcard": {
+      "binary": "MCARD.BIN",
+      "file_bytes": 50312,
+      "sha1": "d25d51e8bf2226168551f46da83b238f7a62754b",
+      "byte_identical": true,
+      "counted_functions": 35,
+      "counted_code_bytes": 26568
+    },
+    "cred": {
+      "binary": "CRED.BIN",
+      "file_bytes": 79992,
+      "sha1": "ea5a8e516f3642789131882aa5a2d17edd09ad4d",
+      "byte_identical": true,
+      "counted_functions": 13,
+      "counted_code_bytes": 5116
+    },
+    "iview": {
+      "binary": "IVIEW.BIN",
+      "file_bytes": 17120,
+      "sha1": "8ef018b016a0fd9679c87659ef16433fac2d26da",
+      "byte_identical": true,
+      "counted_functions": 23,
+      "counted_code_bytes": 12488
+    },
+    "nfmv": {
+      "binary": "NFMV.EXE",
+      "file_bytes": 159744,
+      "sha1": "45592283155ef3bcf04d64d68aa5b54d7dc87834",
+      "byte_identical": true,
+      "counted_functions": 27,
+      "counted_code_bytes": 5268
+    }
+  },
+  "counted_functions": 1259,
+  "counted_code_bytes": 501420,
+  "final_function_proof": "symbol\tresult\tdetail\nfunc_00064360\tpass\tsrc/pilot/func_00064360.c: 0x00064360 size 0x30C; exe identical\n(combined)\tpass\t1 passing functions linked together: sha1 94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d\n",
+  "final_translation_unit_proof": "symbol\tresult\tdetail\nfelony\tpass\tsrc/felony.c: 20 functions func_000635A8..func_000660D8 0x000635A8-0x000661A8; .bss one block at 0xC4690+0x2648; .data one block at 0x8BB6C+0xC8; .sbss one block at 0x976F8+0x70; .sdata one block at 0x96E5C+0x10; exe identical\n(combined)\tpass\t1 passing units linked together: sha1 94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d\n",
+  "checker_changes": [],
+  "scope": "All counted game functions; original SDK routines excluded, original handwritten assembly counted separately. Reference matching does not certify Android runtime parity."
+}

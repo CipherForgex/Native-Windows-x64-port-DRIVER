@@ -1,0 +1,185 @@
+splat 0.50.1 (powered by spimdisasm 1.43.0)
+
+  0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs):   0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs): 100%|##########| 339/339 [00:00<00:00, 59455.11it/s]
+
+0it [00:00, ?it/s]
+Loading relocs (reloc_addrs): : 0it [00:00, ?it/s]
+Loading relocs (reloc_addrs): : 0it [00:00, ?it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+Scanning header:   0%|          | 0/2 [00:00<?, ?it/s]
+Scanning main:   0%|          | 0/2 [00:00<?, ?it/s]  
+Rodata segment '800' may belong to the text segment '2C8C'
+    Based on the usage from the function func_0001A9BC to the symbol D_00010000
+
+The rodata segment '800' has jumptables that are not aligned properly file-wise, indicating one or more likely file split.
+File split suggestions for this segment will follow in config yaml format:
+      - [0xA9C, rodata]
+      - [0x10A8, rodata]
+      - [0x165C, rodata]
+      - [0x1728, rodata]
+      - [0x178C, rodata]
+      - [0x18D8, rodata]
+      - [0x1F3C, rodata]
+      - [0x2300, rodata]
+
+
+Scanning main: 100%|##########| 2/2 [00:01<00:00,  1.04it/s]
+Scanning main: 100%|##########| 2/2 [00:01<00:00,  1.04it/s]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+Splitting header:   0%|          | 0/2 [00:00<?, ?it/s]
+Splitting header:  50%|#####     | 1/2 [00:02<00:02,  2.38s/it]
+Splitting main:  50%|#####     | 1/2 [00:02<00:02,  2.38s/it]  
+Splitting main: 100%|##########| 2/2 [00:04<00:00,  2.50s/it]
+Splitting main: 100%|##########| 2/2 [00:04<00:00,  2.48s/it]
+
+  0%|          | 0/2 [00:00<?, ?it/s]
+Linker script header:   0%|          | 0/2 [00:00<?, ?it/s]
+Linker script main:   0%|          | 0/2 [00:00<?, ?it/s]  
+Linker script main: 100%|##########| 2/2 [00:00<?, ?it/s]
+Split 472 KB (85.17%) in defined segments
+              header:     2 KB (0.37%) 1 split, 0 cached
+                 asm:   470 KB (84.80%) 1 split, 0 cached
+             unknown:      0 B (0.00%) from unknown bin files
+splat 0.50.1 (powered by spimdisasm 1.43.0)
+
+  0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs):   0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs): 100%|##########| 339/339 [00:00<00:00, 169451.68it/s]
+
+  0%|          | 0/362 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.frontend):   0%|          | 0/362 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.frontend): 100%|##########| 362/362 [00:00<00:00, 40964.20it/s]
+
+  0%|          | 0/35 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.mcard):   0%|          | 0/35 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.mcard): 100%|##########| 35/35 [00:00<?, ?it/s]
+
+0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.frontend): : 0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.frontend): : 0it [00:00, ?it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Scanning frontend:   0%|          | 0/1 [00:00<?, ?it/s]
+Rodata segment 'frontend_rodata' may belong to the text segment 'frontend'
+    Based on the usage from the function func_001C1270 to the symbol D_001C0138
+
+Scanning frontend: 100%|##########| 1/1 [00:00<00:00,  3.72it/s]
+Scanning frontend: 100%|##########| 1/1 [00:00<00:00,  3.72it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Splitting frontend:   0%|          | 0/1 [00:00<?, ?it/s]
+Splitting frontend: 100%|##########| 1/1 [00:00<00:00,  1.97it/s]
+Splitting frontend: 100%|##########| 1/1 [00:00<00:00,  1.97it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Linker script frontend:   0%|          | 0/1 [00:00<?, ?it/s]
+Linker script frontend: 100%|##########| 1/1 [00:00<00:00, 130.65it/s]
+Split 53 KB (68.26%) in defined segments
+                 asm:    53 KB (68.26%) 1 split, 0 cached
+             unknown:      0 B (0.00%) from unknown bin files
+splat 0.50.1 (powered by spimdisasm 1.43.0)
+
+  0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs):   0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs): 100%|##########| 339/339 [00:00<?, ?it/s]
+
+  0%|          | 0/35 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.mcard):   0%|          | 0/35 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.mcard): 100%|##########| 35/35 [00:00<?, ?it/s]
+
+  0%|          | 0/362 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.frontend):   0%|          | 0/362 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.frontend): 100%|##########| 362/362 [00:00<00:00, 21271.50it/s]
+
+0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.mcard): : 0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.mcard): : 0it [00:00, ?it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Scanning mcard:   0%|          | 0/1 [00:00<?, ?it/s]
+Rodata segment 'mcard_rodata' may belong to the text segment 'mcard'
+    Based on the usage from the function func_000E6D60 to the symbol D_000E6600
+
+Scanning mcard: 100%|##########| 1/1 [00:00<00:00,  6.08it/s]
+Scanning mcard: 100%|##########| 1/1 [00:00<00:00,  6.08it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Splitting mcard:   0%|          | 0/1 [00:00<?, ?it/s]
+Splitting mcard: 100%|##########| 1/1 [00:00<00:00,  5.00it/s]
+Splitting mcard: 100%|##########| 1/1 [00:00<00:00,  5.00it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Linker script mcard:   0%|          | 0/1 [00:00<?, ?it/s]
+Linker script mcard: 100%|##########| 1/1 [00:00<00:00, 54.81it/s]
+Split 26 KB (52.81%) in defined segments
+                 asm:    26 KB (52.81%) 1 split, 0 cached
+             unknown:      0 B (0.00%) from unknown bin files
+splat 0.50.1 (powered by spimdisasm 1.43.0)
+
+  0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs):   0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs): 100%|##########| 339/339 [00:00<?, ?it/s]
+
+  0%|          | 0/13 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.cred):   0%|          | 0/13 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.cred): 100%|##########| 13/13 [00:00<?, ?it/s]
+
+0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.cred): : 0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.cred): : 0it [00:00, ?it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Scanning cred:   0%|          | 0/1 [00:00<?, ?it/s]
+Rodata segment 'cred_rodata' may belong to the text segment 'cred'
+    Based on the usage from the function func_001E06B8 to the symbol D_001E06A8
+
+Scanning cred: 100%|##########| 1/1 [00:00<00:00,  5.33it/s]
+Scanning cred: 100%|##########| 1/1 [00:00<00:00,  5.30it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Splitting cred:   0%|          | 0/1 [00:00<?, ?it/s]
+Splitting cred: 100%|##########| 1/1 [00:00<00:00,  2.67it/s]
+Splitting cred: 100%|##########| 1/1 [00:00<00:00,  2.67it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Linker script cred:   0%|          | 0/1 [00:00<?, ?it/s]
+Linker script cred: 100%|##########| 1/1 [00:00<00:00, 101.68it/s]
+Split 5 KB (6.40%) in defined segments
+                 asm:     5 KB (6.40%) 1 split, 0 cached
+             unknown:      0 B (0.00%) from unknown bin files
+splat 0.50.1 (powered by spimdisasm 1.43.0)
+
+  0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs):   0%|          | 0/339 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs): 100%|##########| 339/339 [00:00<?, ?it/s]
+
+  0%|          | 0/23 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.iview):   0%|          | 0/23 [00:00<?, ?it/s]
+Loading symbols (symbol_addrs.iview): 100%|##########| 23/23 [00:00<?, ?it/s]
+
+0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.iview): : 0it [00:00, ?it/s]
+Loading relocs (reloc_addrs.iview): : 0it [00:00, ?it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Scanning iview:   0%|          | 0/1 [00:00<?, ?it/s]
+Rodata segment 'iview_rodata' may belong to the text segment 'iview'
+    Based on the usage from the function func_001E0290 to the symbol D_001E0028
+
+Scanning iview: 100%|##########| 1/1 [00:00<00:00, 12.03it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Splitting iview:   0%|          | 0/1 [00:00<?, ?it/s]
+Splitting iview: 100%|##########| 1/1 [00:00<00:00, 12.20it/s]
+
+  0%|          | 0/1 [00:00<?, ?it/s]
+Linker script iview:   0%|          | 0/1 [00:00<?, ?it/s]
+Linker script iview: 100%|##########| 1/1 [00:00<00:00, 1315.65it/s]
+Split 12 KB (72.94%) in defined segments
+                 asm:    12 KB (72.94%) 1 split, 0 cached
+             unknown:      0 B (0.00%) from unknown bin files
+Validated six original files and regenerated private data/fixup inputs: verification-workspace\private\split

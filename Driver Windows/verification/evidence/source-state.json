@@ -1,0 +1,296 @@
+{
+  "recorded_at_utc": "2026-12-01T06:21:20.811130+00:00",
+  "repository": "https://github.com/olink9/driver1-decomp",
+  "base_commit": "e8d3aa93bffd312830580e074d7c0b2e5568264f",
+  "working_tree_contains_uncommitted_matching_changes": true,
+  "status_note": "The base commit identifies the starting repository revision. It does not include the local matching changes listed and hashed below. Reconstruct that source state using the base checkout plus source-changes.patch; the patch does not include original game binaries or assets.",
+  "tracked_diff_sha256": "2653055905f41893ecb740efd2be7f7296de6e5714309986d62ad25e85480c30",
+  "changed_files": [
+    {
+      "status": " M",
+      "path": "README.md",
+      "exists": true,
+      "bytes": 19107,
+      "sha256": "b99de4fa7e2d7d7dc68cb6dd6712d425fd53bd8910c1745ba0e8fadaa55c6ce9"
+    },
+    {
+      "status": " M",
+      "path": "pilot/linkcheck-cred.tsv",
+      "exists": true,
+      "bytes": 1299,
+      "sha256": "79829bacbef0322496e7233cd0b2e089996b5f95905e49af72d6804299a028b5"
+    },
+    {
+      "status": " M",
+      "path": "pilot/linkcheck-frontend.tsv",
+      "exists": true,
+      "bytes": 33369,
+      "sha256": "0b7df8602a55d59552dffe01e155244fb20ef4c2e89abc4b3a43bc764fd87619"
+    },
+    {
+      "status": " M",
+      "path": "pilot/linkcheck-mcard.tsv",
+      "exists": true,
+      "bytes": 3320,
+      "sha256": "adb84ecfc9401e07086f0467d75eeed58b4057e9aa2fe874daf241fb1e5ea916"
+    },
+    {
+      "status": " M",
+      "path": "pilot/linkcheck-nfmv.tsv",
+      "exists": true,
+      "bytes": 2500,
+      "sha256": "2de01db07be0cfb63f913361e9ccc44b4918ef19ff77a9c3eed845a082bb3f3b"
+    },
+    {
+      "status": " M",
+      "path": "pilot/linkcheck.tsv",
+      "exists": true,
+      "bytes": 66864,
+      "sha256": "5d41ee716d38fcb911226801bca631e4f04e9304c34b3e3af7e76a99175b2ee9"
+    },
+    {
+      "status": " M",
+      "path": "pilot/results.tsv",
+      "exists": true,
+      "bytes": 92857,
+      "sha256": "288bcfd8cbe33240d72ffd84e3eef05a20137e98518f59137a4cc5387c37e3ff"
+    },
+    {
+      "status": " M",
+      "path": "src/cred/cred.c",
+      "exists": true,
+      "bytes": 21183,
+      "sha256": "8177d613bab3b7e3322a31127470c5d4e5ed47cb132becfc0bd4bccfa8a32231"
+    },
+    {
+      "status": " M",
+      "path": "src/felony.c",
+      "exists": true,
+      "bytes": 59055,
+      "sha256": "ba6b610a6c6555d9531038ed3d94d741aa04eea32691bed1b819d2a5c28269f7"
+    },
+    {
+      "status": " M",
+      "path": "src/frontend/fecore.c",
+      "exists": true,
+      "bytes": 23409,
+      "sha256": "a44b082eebeb1faa9d5efd59b33c3dd8ff4f5a5e25caea43a467a777e4c00aaf"
+    },
+    {
+      "status": " M",
+      "path": "src/frontend/ladoptions.c",
+      "exists": true,
+      "bytes": 9519,
+      "sha256": "8559dd782c967abe9e233a5400e584b8b25f4b3cbb944872b2a2eef67d0ef050"
+    },
+    {
+      "status": " M",
+      "path": "src/mcard/mcard.c",
+      "exists": true,
+      "bytes": 92197,
+      "sha256": "b4f4fed4789b68dbfa4ca37d7ab19529fd6d100beaa6cb2cef20bac54205c1f6"
+    },
+    {
+      "status": " M",
+      "path": "src/nfmv/main.c",
+      "exists": true,
+      "bytes": 8528,
+      "sha256": "af68da3bd2991f55632b8fd2c4e1a063c621107f684a60555e2afcc0be2296c5"
+    },
+    {
+      "status": " M",
+      "path": "src/pathfind.c",
+      "exists": true,
+      "bytes": 23912,
+      "sha256": "228e9c03c59a95093bc6ae90f4128b9cc2d6bd73a8dbe562984bed5442c07bd4"
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/cred/func_001E06B8.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/cred/func_001E0F1C.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/frontend/func_001C2114.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/frontend/func_001CD7C0.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/func_00020AE4.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/func_00062DB0.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/func_00064360.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/mcard/func_000E7508.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/mcard/func_000E91B8.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/mcard/func_000E96F8.wip.c",
+      "exists": false
+    },
+    {
+      "status": " D",
+      "path": "src/pilot/nfmv/main.wip.c",
+      "exists": false
+    },
+    {
+      "status": " M",
+      "path": "src/roadbits.c",
+      "exists": true,
+      "bytes": 22900,
+      "sha256": "543de1126d5caa7c16f9b4a0f6ad9ec8dedb491bd9d5a805897a9046b3677368"
+    },
+    {
+      "status": " M",
+      "path": "tools/setup.sh",
+      "exists": true,
+      "bytes": 1032,
+      "sha256": "6681f52f64504b43a6e205b268d550452ed7627b110be6a28216da6860059821"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/cred/func_001E06B8.c",
+      "exists": true,
+      "bytes": 2796,
+      "sha256": "33e97e703118915debd2d4553cdcd93055df2e28401ace737ec80ce34fda3d6b"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/cred/func_001E0F1C.c",
+      "exists": true,
+      "bytes": 2860,
+      "sha256": "a2c756cb740230b93b76a467a1715b1f1106c89c6881708a5e50be24a58e3d85"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/frontend/func_001C2114.c",
+      "exists": true,
+      "bytes": 4065,
+      "sha256": "877e9abf3845874c2ec71b418e17209eb69b5a720543120c1681fe04236972fe"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/frontend/func_001CD7C0.c",
+      "exists": true,
+      "bytes": 1301,
+      "sha256": "03ac01fb3df3d83b6d59a363cd0fec6e4f81324d5bbd25bf5606bda7f505bdba"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/func_00020AE4.c",
+      "exists": true,
+      "bytes": 5854,
+      "sha256": "b8a11a5dad4548177f7f09737fffc67d4bea215987a77a0f480c32dbba1b6868"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/func_00062DB0.c",
+      "exists": true,
+      "bytes": 3887,
+      "sha256": "b4fc5a111f87813d12e88668f6dc064c5d1c023d18f1a1ad938f866a59d4dee2"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/func_00064360.c",
+      "exists": true,
+      "bytes": 11973,
+      "sha256": "e282b24468c8721ec8afde7d15b927fe566baa9995fa6b0f81a486719ddb24a4"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/mcard/func_000E7508.c",
+      "exists": true,
+      "bytes": 8578,
+      "sha256": "de129711f82b0bf571c053b59e6a504c74b359b295abf192e5f5b9e5891408f3"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/mcard/func_000E91B8.c",
+      "exists": true,
+      "bytes": 6996,
+      "sha256": "21788722fae4bda720abfb1c16c68d0d8b86dff634b2da9deef03c3e78e12c52"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/mcard/func_000E96F8.c",
+      "exists": true,
+      "bytes": 6015,
+      "sha256": "019cbe00d023f7ef527311e64b97c0e37ec3b58c2902ade84e044e562d97057f"
+    },
+    {
+      "status": "??",
+      "path": "src/pilot/nfmv/main.c",
+      "exists": true,
+      "bytes": 2037,
+      "sha256": "a551c51f9d47123178610aed00920b9749b71fe8dee08502384dd2b76d2a05ac"
+    }
+  ],
+  "verification_components": [
+    {
+      "path": "tools/fnscore.py",
+      "working_tree_sha256": "8b17971ae48465a380c73d50a54d0e38b4c611b2d1524ad44d0d674ce395a1b4",
+      "base_commit_sha256": "8b17971ae48465a380c73d50a54d0e38b4c611b2d1524ad44d0d674ce395a1b4",
+      "identical_to_base_commit": true
+    },
+    {
+      "path": "tools/linkcheck.py",
+      "working_tree_sha256": "e4ee864025d18517136e69edef08ec3d3ff2d8bb092bc2e7364bd5fe2b95c02e",
+      "base_commit_sha256": "e4ee864025d18517136e69edef08ec3d3ff2d8bb092bc2e7364bd5fe2b95c02e",
+      "identical_to_base_commit": true
+    },
+    {
+      "path": "tools/targets.py",
+      "working_tree_sha256": "50436c257a6b46799b2732c2c8c6ead54d12afe2b81f06f06885c22915d065bd",
+      "base_commit_sha256": "50436c257a6b46799b2732c2c8c6ead54d12afe2b81f06f06885c22915d065bd",
+      "identical_to_base_commit": true
+    },
+    {
+      "path": "Makefile",
+      "working_tree_sha256": "38aad62dcb56308bf2893d05471e2720f13d78a040f7679ddf783b18b8a05ae1",
+      "base_commit_sha256": "38aad62dcb56308bf2893d05471e2720f13d78a040f7679ddf783b18b8a05ae1",
+      "identical_to_base_commit": true
+    }
+  ],
+  "all_verification_components_identical_to_base_commit": true,
+  "toolchain": {
+    "compiler": "GNU C version cygnus-2.7.2-970404 SN32.3.7.0004 (SonyPSX) compiled by CC.",
+    "compiler_binary_sha256": "90db2db7bcfe372244ca4d9785a7bfbf7613d711f69ee3bfe6c91d82a85e611d",
+    "maspsx_commit": "e85ecb373828aabea96d7e6400974d4f91ce8c74",
+    "maspsx_note": "Build uses repository tools/maspsx-extern-gp.patch; recorded commit is upstream base, not a claim that the dependency working tree is unmodified.",
+    "assembler": "GNU assembler (GNU Binutils for Ubuntu) 2.42",
+    "linker": "GNU ld (GNU Binutils for Ubuntu) 2.42",
+    "python": "Python 3.12.3",
+    "os_pretty_name": "Ubuntu 24.04.5 LTS",
+    "host_environment": "WSL Ubuntu-24.04",
+    "build_flags_source": "Makefile and tools/fnscore.py; main -O2 -G8, overlays -G0; GCC 2.7.2 CDK; maspsx aspsx-version=2.79"
+  },
+  "verification_command": "python3 evidence/verify_binaries.py --original-dir <repository>/orig --rebuilt-dir <repository>/build --json evidence/verification.json --text evidence/verification.txt",
+  "scope": "Binary files and local source state were checked. No third-party certification, publisher endorsement, or Android runtime certification is implied.",
+  "publication_note": "This records the verified build source state. The full public reference snapshot is supplied separately, with export-only documentation/ignore edits and exclusions identified in reference/EXPORT-MANIFEST.json. The private development patch is not needed by this source package."
+}

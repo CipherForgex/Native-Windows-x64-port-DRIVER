@@ -1,0 +1,58 @@
+DRIVER 1 - DIRECT BYTE-FOR-BYTE VERIFICATION
+UTC: 2026-12-01T06:20:37.878995+00:00
+Release: Driver: You Are the Wheelman - PlayStation US Rev 1, SLUS-008.42
+Result: PASS
+Method: Read each complete input and compare every byte directly; independently calculate SHA-1 and SHA-256 for both inputs; require the recorded reference SHA-1.
+
+PASS SLUS_008.42
+  Original bytes: 555008 | Rebuilt bytes: 555008 | Differing positions: 0
+  Original SHA-1:   94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d
+  Rebuilt  SHA-1:   94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d
+  Original SHA-256: 51b383d5a6c9f4fe3151b30833596b5c37ff602e7281926439856bd95db552ed
+  Rebuilt  SHA-256: 51b383d5a6c9f4fe3151b30833596b5c37ff602e7281926439856bd95db552ed
+  Reference SHA-1 verified: True
+
+PASS FRONTEND.BIN
+  Original bytes: 78600 | Rebuilt bytes: 78600 | Differing positions: 0
+  Original SHA-1:   62f9e054eccd83f0aa688b6e1b5aad5693f35849
+  Rebuilt  SHA-1:   62f9e054eccd83f0aa688b6e1b5aad5693f35849
+  Original SHA-256: 48c8fc35572e1917620ce4ea73b89e74f58e6e2eafbb76642b5ec88a38c3d641
+  Rebuilt  SHA-256: 48c8fc35572e1917620ce4ea73b89e74f58e6e2eafbb76642b5ec88a38c3d641
+  Reference SHA-1 verified: True
+
+PASS MCARD.BIN
+  Original bytes: 50312 | Rebuilt bytes: 50312 | Differing positions: 0
+  Original SHA-1:   d25d51e8bf2226168551f46da83b238f7a62754b
+  Rebuilt  SHA-1:   d25d51e8bf2226168551f46da83b238f7a62754b
+  Original SHA-256: 4b16de6278fa43b12741826f89e380b2823b4236f59dc875b94684278be80732
+  Rebuilt  SHA-256: 4b16de6278fa43b12741826f89e380b2823b4236f59dc875b94684278be80732
+  Reference SHA-1 verified: True
+
+PASS CRED.BIN
+  Original bytes: 79992 | Rebuilt bytes: 79992 | Differing positions: 0
+  Original SHA-1:   ea5a8e516f3642789131882aa5a2d17edd09ad4d
+  Rebuilt  SHA-1:   ea5a8e516f3642789131882aa5a2d17edd09ad4d
+  Original SHA-256: 9f2c5905baa6f587cd10d33f7a82f0a3acc84c69bb3639f6d945dedf66b5365d
+  Rebuilt  SHA-256: 9f2c5905baa6f587cd10d33f7a82f0a3acc84c69bb3639f6d945dedf66b5365d
+  Reference SHA-1 verified: True
+
+PASS IVIEW.BIN
+  Original bytes: 17120 | Rebuilt bytes: 17120 | Differing positions: 0
+  Original SHA-1:   8ef018b016a0fd9679c87659ef16433fac2d26da
+  Rebuilt  SHA-1:   8ef018b016a0fd9679c87659ef16433fac2d26da
+  Original SHA-256: 14bc3ec3a95612aa67b488f3162e342d266f504355eeccc9f5f86833019ab376
+  Rebuilt  SHA-256: 14bc3ec3a95612aa67b488f3162e342d266f504355eeccc9f5f86833019ab376
+  Reference SHA-1 verified: True
+
+PASS NFMV.EXE
+  Original bytes: 159744 | Rebuilt bytes: 159744 | Differing positions: 0
+  Original SHA-1:   45592283155ef3bcf04d64d68aa5b54d7dc87834
+  Rebuilt  SHA-1:   45592283155ef3bcf04d64d68aa5b54d7dc87834
+  Original SHA-256: 25955584e850a6523a22eb80bbcf6355c69d9a9957553ecaa8bf46c4151edccb
+  Rebuilt  SHA-256: 25955584e850a6523a22eb80bbcf6355c69d9a9957553ecaa8bf46c4151edccb
+  Reference SHA-1 verified: True
+
+TOTAL: 6 binaries; 940776 original bytes; 940776 rebuilt bytes; 0 differing positions.
+
+Scope: This verifies byte identity of the six supplied original and rebuilt reference binaries. It does not by itself prove how a binary was built, original-source recovery, or Android runtime equivalence. Original Sony SDK/library code and original handwritten assembly may remain in the reference build.
+This is a reproducible project verification record, not a third-party certification.

@@ -1,0 +1,3 @@
+symbol	result	detail
+roadbits	pass	src/roadbits.c: 14 functions func_00020AE4..func_00021F5C 0x00020AE4-0x00022168; .data one block at 0x86710+0xC; .sbss one block at 0x97038+0x24; .sdata one block at 0x967A8+0x10; exe identical
+(combined)	pass	1 passing units linked together: sha1 94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d

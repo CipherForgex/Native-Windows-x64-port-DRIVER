@@ -1,0 +1,53 @@
+{
+  "extracted_at_utc": "2026-12-01T07:50:10.902450+00:00",
+  "disc_filename": "Driver - You Are the Wheelman (USA) (v1.1).bin",
+  "disc_bytes": 747030480,
+  "disc_sha256": "e01c8db5140c7594650d426d883445971e8160188271a4e0e756d05aacae486a",
+  "image_format": "BIN/CUE single MODE2/2352 track, ISO9660 filesystem",
+  "extraction": "Read directory records from the image; extract exact file lengths from Mode 2 Form 1 user data.",
+  "files": [
+    {
+      "name": "CRED.BIN",
+      "disc_path": "DRIVER/CRED.BIN",
+      "start_lba": 24,
+      "file_bytes": 79992,
+      "sha256": "9f2c5905baa6f587cd10d33f7a82f0a3acc84c69bb3639f6d945dedf66b5365d"
+    },
+    {
+      "name": "FRONTEND.BIN",
+      "disc_path": "DRIVER/FRONTEND.BIN",
+      "start_lba": 88,
+      "file_bytes": 78600,
+      "sha256": "48c8fc35572e1917620ce4ea73b89e74f58e6e2eafbb76642b5ec88a38c3d641"
+    },
+    {
+      "name": "IVIEW.BIN",
+      "disc_path": "DRIVER/IVIEW.BIN",
+      "start_lba": 127,
+      "file_bytes": 17120,
+      "sha256": "14bc3ec3a95612aa67b488f3162e342d266f504355eeccc9f5f86833019ab376"
+    },
+    {
+      "name": "MCARD.BIN",
+      "disc_path": "DRIVER/MCARD.BIN",
+      "start_lba": 136,
+      "file_bytes": 50312,
+      "sha256": "4b16de6278fa43b12741826f89e380b2823b4236f59dc875b94684278be80732"
+    },
+    {
+      "name": "NFMV.EXE",
+      "disc_path": "DRIVER/NFMV/NFMV.EXE",
+      "start_lba": 63213,
+      "file_bytes": 159744,
+      "sha256": "25955584e850a6523a22eb80bbcf6355c69d9a9957553ecaa8bf46c4151edccb"
+    },
+    {
+      "name": "SLUS_008.42",
+      "disc_path": "SLUS_008.42",
+      "start_lba": 17095,
+      "file_bytes": 555008,
+      "sha256": "51b383d5a6c9f4fe3151b30833596b5c37ff602e7281926439856bd95db552ed"
+    }
+  ],
+  "scope": "Six executable files inside the original disc image. No rebuilt whole-disc image was produced or compared."
+}

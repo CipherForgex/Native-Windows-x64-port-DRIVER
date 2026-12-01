@@ -1,0 +1,26 @@
+{
+  "matched_functions": 1259,
+  "counted_functions": 1259,
+  "matched_code_bytes": 501420,
+  "counted_code_bytes": 501420,
+  "remaining": 0,
+  "remaining_symbols": [],
+  "new_matches_this_round": [
+    "func_00062DB0",
+    "func_001C2114",
+    "func_001CD7C0",
+    "func_000E96F8",
+    "func_001E06B8",
+    "func_000E7508",
+    "func_000E91B8",
+    "func_001E0F1C",
+    "func_00020AE4",
+    "func_00064360"
+  ],
+  "all_new_matches_tagged": "FAKEMATCH: compiler-only hints, register bindings, and reviewed target-specific HI/LO projection; no instruction templates inserted",
+  "bios_added": false,
+  "emulator_added": false,
+  "matching_complete": true,
+  "scope": "Counted game functions; SDK excluded. Native PSX_PC routines unchanged.",
+  "completed_on": "2026-12-01T06:15:51.458236+00:00"
+}

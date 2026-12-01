@@ -1,0 +1,27 @@
+{
+  "checked_at_utc": "2026-12-01T06:21:21.565370+00:00",
+  "all_passed": true,
+  "tests": [
+    {
+      "case": "one-byte mutation at offset 4096 in a temporary rebuilt copy",
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "detected_differing_positions": 1,
+      "first_differing_offset": 4096,
+      "passed": true
+    },
+    {
+      "case": "missing input binary in temporary copy",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "passed": true
+    },
+    {
+      "case": "same original and rebuilt files rejected",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "passed": true
+    }
+  ],
+  "actual_original_and_rebuilt_files_unchanged": true
+}

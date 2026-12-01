@@ -1,0 +1,31 @@
+{
+  "scope": "Historical packaging audit and final-function compilation checks; not a fresh full APK build or on-device test.",
+  "apk_sha256": "a7668d43b684855af5dbc15a39a7cbc072a4e0ddf28d92e3a044c988425f231b",
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "native_libraries": [
+    {
+      "path": "lib/arm64-v8a/libdriver.so",
+      "elf_class": 2,
+      "machine": 183,
+      "bytes": 35399072
+    },
+    {
+      "path": "lib/arm64-v8a/libSDL2.so",
+      "elf_class": 2,
+      "machine": 183,
+      "bytes": 6154400
+    }
+  ],
+  "bios_file_name_matches": [],
+  "final_function_target": "aarch64-linux-android26",
+  "final_function_compile_exit": 0,
+  "native_asm_hints_present": false,
+  "native_reference_hi_helpers_present": false,
+  "note": "No BIOS or runtime CPU emulator was introduced by matching. Existing native compatibility implementations remain.",
+  "underlying_record_sha256": {
+    "android-existing-apk-audit.json": "9b13944aa476fa887662813eaecdf03afff9b10a7d2e78734e12d82b3f316c1c",
+    "final643-android-toolchain-review.json": "18891cdba7ac54b83a78efbe7c4edd1dfb5cf7a91491772e5c4430a59d2be3d3"
+  }
+}

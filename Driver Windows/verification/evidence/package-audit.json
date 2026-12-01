@@ -1,0 +1,37 @@
+{
+  "audited_at_utc": "2026-12-01T07:53:58.192911+00:00",
+  "stage_name": "driver",
+  "files": 1373,
+  "bytes": 9492127,
+  "original_game_or_bios_full_file_sha256_matches": [],
+  "original_asset_hashes_compared": 151,
+  "forbidden_path_or_extension_hits": [],
+  "executable_rom_or_keystore_magic_hits": [],
+  "private_path_or_secret_hits": [],
+  "excluded_attribution_marker_hits": [],
+  "png_files": [],
+  "retained_notice_paths": [
+    "LICENSE-NOTICE.md",
+    "native/include/psyq/LICENSE-PsyCross",
+    "native/port/psycross/LICENSE",
+    "native/THIRD_PARTY.md",
+    "reference/include/psyq/LICENSE-PsyCross",
+    "reference/port/psycross/LICENSE",
+    "reference/THIRD_PARTY.md"
+  ],
+  "scope": [
+    "Content/packaging audit, not a legal clearance or independent game behavior certification.",
+    "Hashes compare complete staged files against prior preservation hashes of original game assets and the known unused OpenBIOS image. This does not prove absence of every possible fragment.",
+    "Game logic constants, lookup tables and required third-party source remain. PsyCross embeds a 2112-byte utility debug font in font.h; it is not identified as Driver-disc art.",
+    "No root blanket license existed in upstream source; preserve component notices and do not label entire tree MIT."
+  ],
+  "source_license_findings": {
+    "redriver2": "MIT notice retained in THIRD_PARTY.md",
+    "psycross": "MIT notices in port/psycross/LICENSE and include/psyq/LICENSE-PsyCross",
+    "gcc_research_sources": "Optional pilot/gccsrc omitted from clean package; not needed to build",
+    "blanket_upstream_license": "No root LICENSE found; no blanket license or publication clearance inferred"
+  },
+  "packaging_checks_pass": true,
+  "scope_of_file_count": "Source and report files audited before adding this summary and the checksum manifest.",
+  "record_context": "Historical local export/build record restored for provenance. For the frozen public source build see ../online-source/. The current repository inventory is covered by the top-level SHA256SUMS.txt."
+}

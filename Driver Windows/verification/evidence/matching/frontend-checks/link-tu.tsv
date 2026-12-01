@@ -1,0 +1,3 @@
+symbol	result	detail
+ladoptions	pass	src/frontend/ladoptions.c: 24 functions func_001CD5A8..func_001CDC44 0x001CD5A8-0x001CDC80; .rodata one block at 0x1C0AE0+0x3; exe identical
+(combined)	pass	1 passing units linked together: sha1 62f9e054eccd83f0aa688b6e1b5aad5693f35849

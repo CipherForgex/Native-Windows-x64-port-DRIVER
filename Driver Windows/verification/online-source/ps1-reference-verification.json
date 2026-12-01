@@ -1,0 +1,93 @@
+{
+  "verified_at_utc": "2026-12-01T08:35:46.633978+00:00",
+  "source_commit": "aef1e39fa2736d9cf7ddb2707fea61868a55c1c3",
+  "input_archive": {
+    "filename": "Driver - You Are the Wheelman (USA) (v1.1).7z",
+    "bytes": 380903086,
+    "sha256": "8202c98ace58916826e1e95ee3e72ee7f98229f2d55e5848cf4fc16c99e801f9"
+  },
+  "disc": {
+    "filename": "Driver - You Are the Wheelman (USA) (v1.1).bin",
+    "bytes": 747030480,
+    "sha256": "e01c8db5140c7594650d426d883445971e8160188271a4e0e756d05aacae486a"
+  },
+  "archive_note": "7-Zip reported 38 trailing bytes after the archive; extraction completed with Everything is Ok and the extracted originals passed all six expected SHA-1 checks.",
+  "results": [
+    {
+      "file": "SLUS_008.42",
+      "original_bytes": 555008,
+      "rebuilt_bytes": 555008,
+      "differing_positions": 0,
+      "original_sha1": "94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d",
+      "rebuilt_sha1": "94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d",
+      "original_sha256": "51b383d5a6c9f4fe3151b30833596b5c37ff602e7281926439856bd95db552ed",
+      "rebuilt_sha256": "51b383d5a6c9f4fe3151b30833596b5c37ff602e7281926439856bd95db552ed",
+      "expected_original_sha1": "94b44a84de2f9fa2dcaf120db2e7b3d74bc70d3d",
+      "passed": true
+    },
+    {
+      "file": "FRONTEND.BIN",
+      "original_bytes": 78600,
+      "rebuilt_bytes": 78600,
+      "differing_positions": 0,
+      "original_sha1": "62f9e054eccd83f0aa688b6e1b5aad5693f35849",
+      "rebuilt_sha1": "62f9e054eccd83f0aa688b6e1b5aad5693f35849",
+      "original_sha256": "48c8fc35572e1917620ce4ea73b89e74f58e6e2eafbb76642b5ec88a38c3d641",
+      "rebuilt_sha256": "48c8fc35572e1917620ce4ea73b89e74f58e6e2eafbb76642b5ec88a38c3d641",
+      "expected_original_sha1": "62f9e054eccd83f0aa688b6e1b5aad5693f35849",
+      "passed": true
+    },
+    {
+      "file": "MCARD.BIN",
+      "original_bytes": 50312,
+      "rebuilt_bytes": 50312,
+      "differing_positions": 0,
+      "original_sha1": "d25d51e8bf2226168551f46da83b238f7a62754b",
+      "rebuilt_sha1": "d25d51e8bf2226168551f46da83b238f7a62754b",
+      "original_sha256": "4b16de6278fa43b12741826f89e380b2823b4236f59dc875b94684278be80732",
+      "rebuilt_sha256": "4b16de6278fa43b12741826f89e380b2823b4236f59dc875b94684278be80732",
+      "expected_original_sha1": "d25d51e8bf2226168551f46da83b238f7a62754b",
+      "passed": true
+    },
+    {
+      "file": "CRED.BIN",
+      "original_bytes": 79992,
+      "rebuilt_bytes": 79992,
+      "differing_positions": 0,
+      "original_sha1": "ea5a8e516f3642789131882aa5a2d17edd09ad4d",
+      "rebuilt_sha1": "ea5a8e516f3642789131882aa5a2d17edd09ad4d",
+      "original_sha256": "9f2c5905baa6f587cd10d33f7a82f0a3acc84c69bb3639f6d945dedf66b5365d",
+      "rebuilt_sha256": "9f2c5905baa6f587cd10d33f7a82f0a3acc84c69bb3639f6d945dedf66b5365d",
+      "expected_original_sha1": "ea5a8e516f3642789131882aa5a2d17edd09ad4d",
+      "passed": true
+    },
+    {
+      "file": "IVIEW.BIN",
+      "original_bytes": 17120,
+      "rebuilt_bytes": 17120,
+      "differing_positions": 0,
+      "original_sha1": "8ef018b016a0fd9679c87659ef16433fac2d26da",
+      "rebuilt_sha1": "8ef018b016a0fd9679c87659ef16433fac2d26da",
+      "original_sha256": "14bc3ec3a95612aa67b488f3162e342d266f504355eeccc9f5f86833019ab376",
+      "rebuilt_sha256": "14bc3ec3a95612aa67b488f3162e342d266f504355eeccc9f5f86833019ab376",
+      "expected_original_sha1": "8ef018b016a0fd9679c87659ef16433fac2d26da",
+      "passed": true
+    },
+    {
+      "file": "NFMV.EXE",
+      "original_bytes": 159744,
+      "rebuilt_bytes": 159744,
+      "differing_positions": 0,
+      "original_sha1": "45592283155ef3bcf04d64d68aa5b54d7dc87834",
+      "rebuilt_sha1": "45592283155ef3bcf04d64d68aa5b54d7dc87834",
+      "original_sha256": "25955584e850a6523a22eb80bbcf6355c69d9a9957553ecaa8bf46c4151edccb",
+      "rebuilt_sha256": "25955584e850a6523a22eb80bbcf6355c69d9a9957553ecaa8bf46c4151edccb",
+      "expected_original_sha1": "45592283155ef3bcf04d64d68aa5b54d7dc87834",
+      "passed": true
+    }
+  ],
+  "total_bytes": 940776,
+  "total_differing_positions": 0,
+  "all_passed": true,
+  "scope": "Six freshly rebuilt PS1 reference executables from the frozen online source, compared to the six original files extracted from the owner-specified archive. Not a whole-disc-image or Windows-machine-code comparison."
+}

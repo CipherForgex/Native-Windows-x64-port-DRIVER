@@ -1,0 +1,42 @@
+{
+  "source": "native Android working source snapshot",
+  "exported_files_before_portability_edits": 675,
+  "excluded_tracked_research_or_validation_files": [
+    "pilot/gccsrc/flow.c",
+    "pilot/gccsrc/global.c",
+    "pilot/gccsrc/jump.c",
+    "pilot/gccsrc/local-alloc-2.95.c",
+    "pilot/gccsrc/local-alloc.c",
+    "pilot/gccsrc/loop.c",
+    "tools/pc/compare/coverage.py",
+    "tools/pc/compare/lockstep.py",
+    "tools/pc/compare/lrhost.c",
+    "tools/pc/compare/mods_garage.ini",
+    "tools/pc/compare/padgen.py",
+    "tools/pc/compare/run.sh",
+    "tools/pc/compare/session.sh",
+    "tools/pc/compare/sessions.txt",
+    "tools/pc/compare/trace.spec"
+  ],
+  "excluded_local_trees": [
+    ".git",
+    "port/android/build",
+    "port/android/deps",
+    "port/android/tools",
+    "port/android/__pycache__",
+    "port/android/touch-test"
+  ],
+  "excluded_device_helper": "port/android/test_newgame.py",
+  "game_assets_included": false,
+  "original_source_modified": false,
+  "dependencies": {
+    "SDL": {
+      "url": "https://github.com/libsdl-org/SDL.git",
+      "commit": "5d249570393f7a37e037abf22cd6012a4cc56a71"
+    },
+    "openal-soft": {
+      "url": "https://github.com/kcat/openal-soft.git",
+      "commit": "dc7d7054a5b4f3bec1dc23a42fd616a0847af948"
+    }
+  }
+}

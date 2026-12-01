@@ -1,0 +1,2334 @@
+{
+  "verified_at_utc": "2026-12-01T08:38:53.862925+00:00",
+  "source_commit": "aef1e39fa2736d9cf7ddb2707fea61868a55c1c3",
+  "build_host": "Local Windows PC; source and pinned dependencies freshly obtained online.",
+  "exe_sha256": "0f9364585316da4a002dc55c7bce8542810f064644dd207bc980d1567f4e5811",
+  "exe_bytes": 48377608,
+  "pe_machine": "0x8664 AMD64",
+  "pe_format": "0x020b PE32+",
+  "image_base": "0x140000000",
+  "link_timestamp": 0,
+  "nx_compatible": true,
+  "game_compilation_units": 75,
+  "global_game_functions_linked_as_native_code": 1212,
+  "missing_linked_game_functions": [],
+  "original_image_buffer_section": {
+    "name": ".bss",
+    "rva": 5058560,
+    "virtual_size": 10993985,
+    "flags": "0xc0000080",
+    "executable": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "imports": [
+    "AVRT.dll",
+    "libc++.dll",
+    "KERNEL32.dll",
+    "api-ms-win-crt-convert-l1-1-0.dll",
+    "api-ms-win-crt-environment-l1-1-0.dll",
+    "api-ms-win-crt-filesystem-l1-1-0.dll",
+    "api-ms-win-crt-heap-l1-1-0.dll",
+    "api-ms-win-crt-locale-l1-1-0.dll",
+    "api-ms-win-crt-math-l1-1-0.dll",
+    "api-ms-win-crt-private-l1-1-0.dll",
+    "api-ms-win-crt-runtime-l1-1-0.dll",
+    "api-ms-win-crt-stdio-l1-1-0.dll",
+    "api-ms-win-crt-string-l1-1-0.dll",
+    "ole32.dll",
+    "SHELL32.dll",
+    "libunwind.dll",
+    "USER32.dll",
+    "WINMM.dll",
+    "SDL2d.dll"
+  ],
+  "toolchain": {
+    "compiler": {
+      "version": "clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)",
+      "sha256": "83ac337810727bc8561279d762b7dd82104e9e06e8e56b91c2be6002c82fe428"
+    },
+    "linker": {
+      "version": "GNU ld (GNU Binutils) 2.47.20260726",
+      "sha256": "74e33b8a740554b54a84fdbcb74e3eff712532b13e655084af8edb1e666dc2c9"
+    },
+    "ninja": {
+      "version": "1.13.2.git.kitware.jobserver-pipe-1",
+      "sha256": "a7f084e8ee37bff0872aa8bd3d17cc19632d2a37734f6c242dd3dee22d77c0b4"
+    }
+  },
+  "dependencies": {
+    "SDL": {
+      "commit": "5d249570393f7a37e037abf22cd6012a4cc56a71",
+      "tracked_changes": ""
+    },
+    "openal-soft": {
+      "commit": "dc7d7054a5b4f3bec1dc23a42fd616a0847af948",
+      "tracked_changes": ""
+    }
+  },
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 4096,
+      "virtual_size": 3910944,
+      "flags": "0x60000020",
+      "executable": true,
+      "sha256": "69228cbb09acefdfd6d921910e2d1b680129568cc77cded3da6906a98fe39ac3"
+    },
+    {
+      "name": ".data",
+      "rva": 3915776,
+      "virtual_size": 40857,
+      "flags": "0xc0000040",
+      "executable": false,
+      "sha256": "b5ef0c11c0488ee60f4cbd9a93d7c7888f128b3552045343356c4c032f043ee9"
+    },
+    {
+      "name": ".rdata",
+      "rva": 3956736,
+      "virtual_size": 512984,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "e37f9e5996c967bd946d906d1f5872d90e5dd9b9e4c79672d1c8cb283db477dd"
+    },
+    {
+      "name": ".gfids",
+      "rva": 4472832,
+      "virtual_size": 84,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "16a553fadbd0f7869a91cc0436094da9427d2d43c99a8c94fa0e225d9f58db97"
+    },
+    {
+      "name": ".00cfg",
+      "rva": 4476928,
+      "virtual_size": 16,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "8834d309155ef70cf6ceb445c269f7063634a84bfa92fa6ca7418efbc5873c16"
+    },
+    {
+      "name": ".pdata",
+      "rva": 4481024,
+      "virtual_size": 302160,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "1474ca16e6406c6a2931dc0bda7c1ed4e16ca4cf4caedb9516bf6404daa00f32"
+    },
+    {
+      "name": ".xdata",
+      "rva": 4784128,
+      "virtual_size": 271224,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "fa11cfa9f34ae02fa6b8aeca5480b006cb1bb73ab5b35d32c638ea2ade224314"
+    },
+    {
+      "name": ".bss",
+      "rva": 5058560,
+      "virtual_size": 10993985,
+      "flags": "0xc0000080",
+      "executable": false,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": ".edata",
+      "rva": 16056320,
+      "virtual_size": 128,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "40888ca38b941a86be44fab13cb0db6a7c9601a888a737bda6633ccbd025a165"
+    },
+    {
+      "name": ".idata",
+      "rva": 16060416,
+      "virtual_size": 24474,
+      "flags": "0x40000040",
+      "executable": false,
+      "sha256": "65b8f58356ee838d7f351a18183721dbd91035abcccce556022017fccefcbfc8"
+    },
+    {
+      "name": ".tls",
+      "rva": 16084992,
+      "virtual_size": 32,
+      "flags": "0xc0000040",
+      "executable": false,
+      "sha256": "66687aadf862bd776c8fc18b8e9f8e20089714856ee233b3902a591d0d5f2925"
+    },
+    {
+      "name": ".reloc",
+      "rva": 16089088,
+      "virtual_size": 11820,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "e022f2eb5076187d60063bf9ade35a698167ef74c51355a8f4a24524bdb347de"
+    },
+    {
+      "name": "/4",
+      "rva": 16101376,
+      "virtual_size": 48,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "1f758f88ed9fd7568a675a18f9afa07cf07ae76865e0b7a83fcde645d0649316"
+    },
+    {
+      "name": "/19",
+      "rva": 16105472,
+      "virtual_size": 8424252,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "edda110427193b4191b22510ced58239c5d1a931ea1607a3fa24f63bb16f4c3a"
+    },
+    {
+      "name": "/31",
+      "rva": 24530944,
+      "virtual_size": 244916,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "7ce6b6b05508a986aa1d2ec32b1f35013e42f640febe73b20a493fb21ab244d9"
+    },
+    {
+      "name": "/45",
+      "rva": 24776704,
+      "virtual_size": 2670380,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "d1e0697f41205cc3cbc891fdca4dbd90d929947f7ca17fc00ea64d8170cccf4b"
+    },
+    {
+      "name": "/57",
+      "rva": 27447296,
+      "virtual_size": 16956758,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "41ad9c61be3fb73c42b83c2c6b4480595c1ba0750804a1bd6d1c35185841b614"
+    },
+    {
+      "name": "/68",
+      "rva": 44404736,
+      "virtual_size": 86527,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "8dd1b5abc1eb0f1990068265cdfe18d574e41cf512532c82d5bf902944bb9455"
+    },
+    {
+      "name": "/79",
+      "rva": 44494848,
+      "virtual_size": 534816,
+      "flags": "0x42000040",
+      "executable": false,
+      "sha256": "12e0edc7431d49eff07aed176c2bf425bde9ec738ba8185558cb2323e498ae4f"
+    }
+  ],
+  "component_tests": "5/5 passed",
+  "game_objects": [
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/ai.c.obj",
+      "machine": "AMD64",
+      "sha256": "a60cdf1b0c10c6f5f31cc168bcc87a07f8ab5afd34e2670bd9c1162ecb19e382",
+      "defined_global_functions": [
+        "func_0001AE7C",
+        "func_0001AECC",
+        "func_0001AF2C",
+        "func_0001B198"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/bcollide.c.obj",
+      "machine": "AMD64",
+      "sha256": "158a2911dc1beb792fe99fe225563f0e10bfdd529b9606561ea1f78376af0a2a",
+      "defined_global_functions": [
+        "CarBuildingCollision",
+        "bFindCollisionPoint",
+        "bFindCollisionTime",
+        "bcollided2d",
+        "func_0003FAE8",
+        "func_0003FC98"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/camera.c.obj",
+      "machine": "AMD64",
+      "sha256": "c2ec9c69ada5f042c583ff4996ceea4d8c4748489a047d61550a82599be15e51",
+      "defined_global_functions": [
+        "CameraCollisionCheck",
+        "OK_To_Zoom",
+        "PlaceCameraAtLocation",
+        "func_0003CFE8",
+        "func_0003D600",
+        "func_0003D6C0",
+        "func_0003D810",
+        "func_0003DC00"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/cars.c.obj",
+      "machine": "AMD64",
+      "sha256": "eb7d1da281b1c84c198ee8ba05d579ce1f991cb45a311e6a597adec05b8c671a",
+      "defined_global_functions": [
+        "DrawCarWheels",
+        "DrawWheelObject",
+        "MangleWheelModels",
+        "func_0003A45C",
+        "func_0003A698",
+        "func_0003B168",
+        "func_0003B994",
+        "func_0003BA7C",
+        "func_0003BBF8",
+        "func_0003BDC8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/civ_ai.c.obj",
+      "machine": "AMD64",
+      "sha256": "e01680de3fd2d385107e3b1b71c0aec2863a127a9b28d42f0a266bbd7eaee911",
+      "defined_global_functions": [
+        "func_0001250C",
+        "func_0001262C",
+        "func_00012E98",
+        "func_000130D4",
+        "func_000138A0",
+        "func_00013A90",
+        "func_00013B80",
+        "func_00013D88",
+        "func_000142CC",
+        "func_000143CC",
+        "func_000147C4",
+        "func_000148C4",
+        "func_00014A8C",
+        "func_00014F28",
+        "func_00014FC4",
+        "func_00015338",
+        "func_0001548C",
+        "func_000154A8",
+        "func_00016094",
+        "func_0001638C",
+        "func_00016760",
+        "func_00016B24",
+        "func_00016CE4",
+        "func_00016F0C",
+        "func_00017780",
+        "func_00017A50",
+        "func_00017A64",
+        "func_00017AA0",
+        "func_00017C50",
+        "func_00017D6C",
+        "func_00017D74",
+        "func_00017DE8",
+        "func_00018100",
+        "func_000181B4",
+        "func_00018478",
+        "func_000184DC",
+        "func_00018540",
+        "func_00018548",
+        "func_00018550",
+        "func_00018618",
+        "func_00018900",
+        "func_00018C74",
+        "func_00018F44",
+        "func_000192D0",
+        "func_00019314",
+        "func_0001943C",
+        "func_000197E0",
+        "func_00019AF4",
+        "func_00019DAC",
+        "func_00019E88",
+        "func_00019FEC",
+        "func_0001A008",
+        "func_0001A024",
+        "func_0001A1BC",
+        "func_0001A30C",
+        "func_0001A94C",
+        "func_0001A9BC",
+        "func_0001AC18"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/civ_draw.c.obj",
+      "machine": "AMD64",
+      "sha256": "d35483379c00a7f30233b16fcb73cf564fa0a5820fbdad0f9afaf8e21378406f",
+      "defined_global_functions": [
+        "DrawCiv",
+        "d1_init_data_civ_draw",
+        "d1_init_data_civ_draw_extra11",
+        "func_0005D974",
+        "func_0005DB30"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/clearmem.c.obj",
+      "machine": "AMD64",
+      "sha256": "fa29fb4e6827923584448a8f6fc125cd0165c59171c48640e61a100a7902368f",
+      "defined_global_functions": [
+        "ClearMem"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/debris.c.obj",
+      "machine": "AMD64",
+      "sha256": "480ade94223d3b45526917a170a70cb3fc0b11d5c224ab06e57a89eb105f0d20",
+      "defined_global_functions": [
+        "AddGroundDebris",
+        "AddRainDrops",
+        "DisplayDebris",
+        "DisplayLightReflections",
+        "DisplaySmoke",
+        "DisplaySpark",
+        "DisplaySplashes",
+        "DisplaySun",
+        "DisplayWater",
+        "DoLightning",
+        "DrawLensFlare",
+        "DrawRainDrops",
+        "GetSmokeDrift",
+        "HandleDebris",
+        "PlacePoolForCar",
+        "RoundShadow",
+        "SetupRain",
+        "Setup_Debris",
+        "Setup_Smoke",
+        "ShowFlare",
+        "ShowGroundLight",
+        "ShowLight",
+        "ShowLight1",
+        "SwirlLeaves",
+        "add_haze",
+        "damage_lamp",
+        "damage_object",
+        "find_lamp_streak",
+        "func_000412D4",
+        "func_0004157C",
+        "func_00041690",
+        "func_00041AC4",
+        "func_00041E2C",
+        "func_00042290",
+        "func_00042678",
+        "func_0004287C",
+        "func_00042BD0",
+        "func_00042C8C",
+        "func_00042EBC",
+        "func_000430B8",
+        "func_0004343C",
+        "func_0004388C",
+        "func_000439E4",
+        "func_00043D0C",
+        "func_00043E8C",
+        "func_00043FDC",
+        "func_00046000",
+        "func_00046234",
+        "func_000467DC",
+        "func_00046A1C",
+        "func_00046C58",
+        "func_00047FA4",
+        "func_00049914",
+        "func_0004A718",
+        "func_0004A83C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/denting.c.obj",
+      "machine": "AMD64",
+      "sha256": "5d25dd40e68e8d9441db9c04f2516fa8a24e933b6f4da5581c39319bd724abbe",
+      "defined_global_functions": [
+        "DentCar",
+        "InitHubcap",
+        "LoseHubcap",
+        "MoveHubcap",
+        "func_0003E540",
+        "func_0003EAE0",
+        "func_0003EB0C",
+        "func_0003ECCC",
+        "func_0003ED58"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/director.c.obj",
+      "machine": "AMD64",
+      "sha256": "ac811662c212a2a7e46e54dec1248e9430b768ec21600f6ba84cc01dccac7a18",
+      "defined_global_functions": [
+        "CameraBar",
+        "CheckCameraChange",
+        "ControlReplay",
+        "DoAutoDirect",
+        "FindFreeCamera",
+        "FindNextChange",
+        "FirstCamera",
+        "NoMoreCamerasErrorMessage",
+        "RecordCamera",
+        "SelectCameraCar",
+        "ShowIcons",
+        "ShowReplayMenu",
+        "cjpRecord",
+        "d1_init_data_director",
+        "dist",
+        "func_00058814",
+        "func_000589B4",
+        "func_00058A00",
+        "func_000595B0",
+        "func_00059638",
+        "func_00059698",
+        "func_00059B84",
+        "func_0005B70C",
+        "func_0005BCE0",
+        "func_0005BDF8",
+        "func_0005BF2C",
+        "func_0005C318",
+        "func_0005C3D0",
+        "func_0005C4C8",
+        "setCamera"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/draw.c.obj",
+      "machine": "AMD64",
+      "sha256": "b05e771a3f3a3c9a19d1b8d27c09f6fe1f62425f1974350b95eebaa1ef34e7e7",
+      "defined_global_functions": [
+        "DrawMapPSX",
+        "InitFrustrumMatrix",
+        "ProcessMapLump",
+        "d1_init_data_draw",
+        "func_0002D79C",
+        "func_0002D7C4",
+        "func_0002DBB4",
+        "func_0002DBEC",
+        "func_0002DC24",
+        "func_0002DCAC",
+        "func_0002E230",
+        "func_0002E6B8",
+        "func_0002EB94",
+        "func_0002F444",
+        "func_00030198"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/felony.c.obj",
+      "machine": "AMD64",
+      "sha256": "06f8ea9ea3aa1d3f71f99e0e317d4a8d668c09da0693a17745923c1fee2c0091",
+      "defined_global_functions": [
+        "func_000635A8",
+        "func_000635B0",
+        "func_000635C0",
+        "func_00063AA8",
+        "func_00063AB4",
+        "func_00063B14",
+        "func_00063B74",
+        "func_00063C60",
+        "func_00063E54",
+        "func_000641C0",
+        "func_0006466C",
+        "func_00064A64",
+        "func_00064C90",
+        "func_00064DEC",
+        "func_00064FE0",
+        "func_000650E4",
+        "func_000651F0",
+        "func_00065424",
+        "func_000660D8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/flyby.c.obj",
+      "machine": "AMD64",
+      "sha256": "e482e9b146606fce1dba1d4bb940964ac2d295c64f352fe69fa5652c9dc350e0",
+      "defined_global_functions": [
+        "func_0006D688",
+        "func_0006DBC8",
+        "func_0006DD3C",
+        "func_0006DEC0",
+        "func_0006E040"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/fmvplay.c.obj",
+      "machine": "AMD64",
+      "sha256": "150e6d961fa5708bcc2bb4c745a1b0ba647e51feb1b5669016e9c2dedcbc605e",
+      "defined_global_functions": [
+        "PlayRender",
+        "ReInitSystem"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/gamesnd.c.obj",
+      "machine": "AMD64",
+      "sha256": "6c80c29d64f2a8226d0134c0a06b12993569c56bce587e35555b659cbb5fbf7a",
+      "defined_global_functions": [
+        "GetEngineRevs",
+        "PlaySpeech",
+        "func_0004C1C8",
+        "func_0004C29C",
+        "func_0004C438",
+        "func_0004C72C",
+        "func_0004C8F8",
+        "func_0004C934",
+        "func_0004C9CC",
+        "func_0004C9EC",
+        "func_0004CA5C",
+        "func_0004CF50",
+        "func_0004D208"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/handlers.c.obj",
+      "machine": "AMD64",
+      "sha256": "9319d3338ba949baf97ae196e8f2786e78810edc098b627d3c6274079877b178",
+      "defined_global_functions": [
+        "func_0006BB24",
+        "func_0006BB38",
+        "func_0006BB58",
+        "func_0006BB9C",
+        "func_0006BBBC",
+        "func_0006BBC8",
+        "func_0006BC00",
+        "func_0006BC0C",
+        "func_0006BC18",
+        "func_0006BCD8",
+        "func_0006BD18"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/handling.c.obj",
+      "machine": "AMD64",
+      "sha256": "66158c90d349e0b60b98fa7baa0229d967adbfea13e3d076df0e6cce08e230eb",
+      "defined_global_functions": [
+        "CheckCarToCarCollisions",
+        "GlobalTimeStep",
+        "LongQuaternion2Matrix",
+        "MapHeight",
+        "SetShadowPoints",
+        "StepCars",
+        "StepOneCar",
+        "func_0001B4A4",
+        "func_0001B720",
+        "func_0001BA14",
+        "func_0001D590",
+        "func_0001D608",
+        "func_0001EEB4",
+        "func_0001F490",
+        "func_0001FA1C",
+        "func_0001FF24",
+        "func_0002054C",
+        "func_00020780",
+        "func_00020998",
+        "func_00020A64",
+        "jump_debris"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/job_fx.c.obj",
+      "machine": "AMD64",
+      "sha256": "3e0d4fca6395c583e7a3db6f12a3b3d8b61e97ed309e0e7f6554a95136d6d7d6",
+      "defined_global_functions": [
+        "DrawExplosion",
+        "func_000661A8",
+        "func_00066224",
+        "func_000669B8",
+        "func_00066CCC"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/ladder.c.obj",
+      "machine": "AMD64",
+      "sha256": "acb98a67cf1fc54a63982142288f965e9bef3c6ea14515aea42ef26ff7ea513e",
+      "defined_global_functions": [
+        "func_0006EACC",
+        "func_0006EB48",
+        "func_0006EB74",
+        "func_0006EE90",
+        "func_0006EEAC",
+        "func_0006EEC4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/main.c.obj",
+      "machine": "AMD64",
+      "sha256": "c89a79f98f271bfeb0410e7df67cad6ae999c21f12b9cf70125eedf5294b5f14",
+      "defined_global_functions": [
+        "InitModelNames",
+        "LoadGameLevel",
+        "ReInitFrontend",
+        "d1_init_data_main",
+        "d1_main",
+        "func_00022168",
+        "func_00022344",
+        "func_00022818",
+        "func_000230B0",
+        "func_0002360C",
+        "func_00024370",
+        "func_00024418",
+        "func_000244B0",
+        "func_000244B8",
+        "func_00024754",
+        "func_00024F1C",
+        "func_00025748",
+        "func_00025C04",
+        "func_00025C68",
+        "func_00025F48",
+        "func_00026040"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/map.c.obj",
+      "machine": "AMD64",
+      "sha256": "22ababb94ca553521e5033c9e162c27271eaf63e3c2110d763febb51f18f89b0",
+      "defined_global_functions": [
+        "CheckUnpackNewRegions",
+        "func_00039450",
+        "func_000394E0",
+        "func_00039570",
+        "func_000395B0",
+        "func_000395D8",
+        "func_00039668",
+        "func_000396A8",
+        "func_00039748",
+        "func_000397F4",
+        "func_000398B0",
+        "func_00039D94",
+        "func_0003A068",
+        "func_0003A100",
+        "func_0003A270"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/misc_636.c.obj",
+      "machine": "AMD64",
+      "sha256": "306ff93339df08dfabb9abb3d03abebfd1ce12ccce94ebde19918e1f6e28076a",
+      "defined_global_functions": [
+        "Long2DDistance",
+        "func_00067838",
+        "func_00067A44",
+        "func_00067C9C",
+        "func_00067E58",
+        "func_00068020",
+        "func_00068054",
+        "func_0006821C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/mission.c.obj",
+      "machine": "AMD64",
+      "sha256": "99bb2d7b048b0fc39463e90e160ff7ee3583fc678b9afdd6549a2f0b12ec8cdf",
+      "defined_global_functions": [
+        "SetColourByValue",
+        "d1_init_data_mission",
+        "d1_init_data_mission_extra9",
+        "func_000682C0",
+        "func_00068360",
+        "func_00068384",
+        "func_000686BC",
+        "func_000687D4",
+        "func_00068928",
+        "func_00068B88",
+        "func_00068C6C",
+        "func_00069D08",
+        "func_0006A178",
+        "func_0006A318",
+        "func_0006A60C",
+        "func_0006A6C8",
+        "func_0006A934",
+        "func_0006ACC8",
+        "func_0006AF48",
+        "func_0006B320",
+        "func_0006B450",
+        "func_0006B4AC",
+        "func_0006B97C",
+        "func_0006B9D8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/models.c.obj",
+      "machine": "AMD64",
+      "sha256": "21918e3c982225f61c50d3b6f64f2cca2ce0899b1ea06c9108383677a12d2fac",
+      "defined_global_functions": [
+        "d1_init_data_models",
+        "func_000317B0",
+        "func_0003181C",
+        "func_00031AE0",
+        "func_00032088"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/motion_c.c.obj",
+      "machine": "AMD64",
+      "sha256": "84a2c08f053d5ae653b22e580e80320da8877bf003d166799e0e630c5c7ac411",
+      "defined_global_functions": [
+        "func_00035BC8",
+        "func_00035DA8",
+        "func_00035FF4",
+        "func_00036218",
+        "func_00036490",
+        "func_00036724",
+        "func_00036A18",
+        "func_00036CB4",
+        "func_00036FB4",
+        "func_00037274",
+        "func_000374C0",
+        "func_0003772C",
+        "func_00037A04",
+        "func_00037C9C",
+        "func_0003811C",
+        "func_0003837C",
+        "func_0003881C",
+        "func_00038D9C",
+        "func_00038DA4",
+        "func_000390C8",
+        "wjmDraw3"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/nfmv/pad.c.obj",
+      "machine": "AMD64",
+      "sha256": "46ea50f93e1e3c69724642534b6b65f224292060b59e96eb722eea582dd7e08a",
+      "defined_global_functions": [
+        "func_80101D88",
+        "func_80101DD8",
+        "func_80101E00",
+        "func_80101F54"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/objanim.c.obj",
+      "machine": "AMD64",
+      "sha256": "44eb91f90fc706bdb75075eff90b201594c9e000fecd683dabbf2bdbc5f25588",
+      "defined_global_functions": [
+        "DrawAnimatingObject",
+        "animate_garage_door",
+        "d1_init_data_objanim",
+        "d1_init_data_objanim_extra15",
+        "d1_init_data_objanim_extra5",
+        "func_00052CDC",
+        "func_0005326C",
+        "func_0005347C",
+        "func_00053600",
+        "func_00053644",
+        "func_00053764",
+        "func_00053828",
+        "func_000538E8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/objcoll.c.obj",
+      "machine": "AMD64",
+      "sha256": "804cbd896395da799b635d2cdf84eee1eaa1fb7a518d2b5f5ec4c9605cc767c5",
+      "defined_global_functions": [
+        "func_0004A9F4",
+        "func_0004AC88",
+        "func_0004AD94",
+        "func_0004BD48",
+        "func_0004C15C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/overmap.c.obj",
+      "machine": "AMD64",
+      "sha256": "04eab1288346fc1e2e80bbc1370a0b5af3d40c419e99c74eb68e5e84954d4978",
+      "defined_global_functions": [
+        "DrawCompass",
+        "DrawN",
+        "DrawOverheadMap",
+        "DrawPercentageBar",
+        "DrawSightCone",
+        "DrawStopZone",
+        "FlashOverheadMap",
+        "InitOverheadMap",
+        "LoadMapTile",
+        "SetMapPos",
+        "d1_init_data_overmap",
+        "draw_box",
+        "func_000539C8",
+        "func_00054140",
+        "func_000542CC",
+        "func_000543D8",
+        "func_00055530",
+        "func_000555F4",
+        "func_00055820",
+        "func_00055CA0",
+        "func_00056610",
+        "func_0005674C",
+        "func_00056754",
+        "func_00056A18",
+        "func_00056B5C",
+        "func_0005717C",
+        "func_000573AC",
+        "func_00057458",
+        "func_00057510",
+        "func_00057AE4",
+        "func_0005813C",
+        "func_00058278",
+        "func_0005847C",
+        "func_000585D8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/pad.c.obj",
+      "machine": "AMD64",
+      "sha256": "bdb871db861417cafdc889a252786aa1df1d7bbd2790fb106b075485ce6967c8",
+      "defined_global_functions": [
+        "d1_init_data_pad",
+        "func_000357B4",
+        "func_000357F0",
+        "func_00035818",
+        "func_000359BC",
+        "func_000359D0",
+        "func_00035B50"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/pathfind.c.obj",
+      "machine": "AMD64",
+      "sha256": "e307fb52340d3ddbd4686a2a381bb344e0eb63c9732c028d796992245d85d93f",
+      "defined_global_functions": [
+        "func_00061B9C",
+        "func_00061C58",
+        "func_00061EDC",
+        "func_00061F5C",
+        "func_00063114"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/pause.c.obj",
+      "machine": "AMD64",
+      "sha256": "c74c70ef88254038cf2e8eb65b99d4d2d2685720b12bc1da106542a4f65e690a",
+      "defined_global_functions": [
+        "d1_init_data_pause",
+        "d1_init_data_pause_extra17",
+        "d1_register_pause_callbacks",
+        "func_0006BD58",
+        "func_0006BD60",
+        "func_0006BDA4",
+        "func_0006BDAC",
+        "func_0006BDD8",
+        "func_0006BE14",
+        "func_0006BE3C",
+        "func_0006BE58",
+        "func_0006BF24",
+        "func_0006BFC8",
+        "func_0006BFD8",
+        "func_0006C020",
+        "func_0006C030",
+        "func_0006C078",
+        "func_0006C12C",
+        "func_0006C1E4",
+        "func_0006C2BC",
+        "func_0006C3FC",
+        "func_0006C438",
+        "func_0006C490",
+        "func_0006C4A4",
+        "func_0006C4AC",
+        "func_0006C4B4",
+        "func_0006C4BC",
+        "func_0006C8CC",
+        "func_0006C8D4",
+        "func_0006C964"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/pedest.c.obj",
+      "machine": "AMD64",
+      "sha256": "e920e43e39b769b3d25e86052e5e6d5a893ce23e2e4f0550dc8407c787bffc67",
+      "defined_global_functions": [
+        "FindSeated",
+        "SetPedestrianTurn",
+        "d1_init_data_pedest",
+        "func_0005EF08",
+        "func_0005EFD0",
+        "func_0005F06C",
+        "func_0005F0EC",
+        "func_0005F3F8",
+        "func_0005FA9C",
+        "func_0005FBE0",
+        "func_0005FECC",
+        "func_0005FF70",
+        "func_0005FF90",
+        "func_0005FFB0",
+        "func_0006009C",
+        "func_00060328",
+        "func_000604B0",
+        "func_000604F8",
+        "func_000605D8",
+        "func_000607AC",
+        "func_00060840",
+        "func_000608A4",
+        "func_00060920",
+        "func_00060AD4",
+        "func_00060C9C",
+        "func_00060F54",
+        "func_000610A4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/players.c.obj",
+      "machine": "AMD64",
+      "sha256": "0ee830a7a0fb2e8a9db44d847771aea34279a354e98ba80deb4f4db5bd9a1d20",
+      "defined_global_functions": [
+        "func_00061214",
+        "func_00061220",
+        "func_00061240",
+        "func_000612FC",
+        "func_00061374",
+        "func_00061408",
+        "func_000614DC",
+        "func_000618C8",
+        "func_00061A14"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/pres.c.obj",
+      "machine": "AMD64",
+      "sha256": "795d52d3c8e864afbf381acb99dbf93d928ff0768f6b71b2baef0151ae5c5b58",
+      "defined_global_functions": [
+        "LoadFont",
+        "PrintDigit",
+        "PrintString",
+        "PrintStringRightAligned",
+        "SetTextColour",
+        "StringWidth",
+        "d1_init_data_pres",
+        "func_0005C68C",
+        "func_0005C8F4",
+        "func_0005CB68",
+        "func_0005D164",
+        "func_0005D4C0",
+        "func_0005D86C",
+        "func_0005D89C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/quad.c.obj",
+      "machine": "AMD64",
+      "sha256": "d046045cb2a567889e24e2b10efe9822db7023c04830ef6cc4a8539e9037a7b5",
+      "defined_global_functions": [
+        "func_0002BDB0",
+        "func_0002C29C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/roadbits.c.obj",
+      "machine": "AMD64",
+      "sha256": "94e259f2ebec60d3ef621e95434296b744b11a8a088a426ab4369718f94914d7",
+      "defined_global_functions": [
+        "ROADS_GetRouteData",
+        "func_00020DB4",
+        "func_000212F0",
+        "func_000213C8",
+        "func_00021558",
+        "func_00021690",
+        "func_00021820",
+        "func_00021BEC",
+        "func_00021C10",
+        "func_00021CA8",
+        "func_00021D54",
+        "func_00021DE8",
+        "func_00021F5C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/scores.c.obj",
+      "machine": "AMD64",
+      "sha256": "2477d61dc59e8f2dfaa8a859091f20dab6594fcdd50e12748aa99ddd1ea0099c",
+      "defined_global_functions": [
+        "func_0006E39C",
+        "func_0006E418",
+        "func_0006E4C0",
+        "func_0006E4CC",
+        "func_0006E558",
+        "func_0006E598",
+        "func_0006E604",
+        "func_0006E644",
+        "func_0006E854",
+        "func_0006EA0C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/shadow.c.obj",
+      "machine": "AMD64",
+      "sha256": "bb047a9a6f388cf81bcc356f4a552abbfd70479fce02d192678cb5deaa21a568",
+      "defined_global_functions": [
+        "DrawTyreTracks",
+        "PlaceShadowForCar",
+        "SubdivShadow",
+        "clipAgainstZ",
+        "clippedPoly",
+        "func_00029980",
+        "func_000299B8",
+        "func_00029B88",
+        "func_00029C00",
+        "func_0002A5CC",
+        "sQuad"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/sky.c.obj",
+      "machine": "AMD64",
+      "sha256": "ac0c31571b40783fabaf9d8a89e5048aca8beadc8479b8ee57b31cc7267b7913",
+      "defined_global_functions": [
+        "Calc_Object_MatrixYZX",
+        "Getlong",
+        "InvertMatrix",
+        "PlotSkyPoly",
+        "ScaleCamera",
+        "func_0004E948",
+        "func_0004EA40",
+        "func_0004EA6C",
+        "func_0004EA98",
+        "func_0004EAC0",
+        "func_0004EB7C",
+        "func_0004ED34",
+        "func_0004F200",
+        "func_0004F7C8",
+        "func_0004FBA0",
+        "func_0004FF4C",
+        "func_0004FFE8",
+        "func_00050024"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/sound.c.obj",
+      "machine": "AMD64",
+      "sha256": "d76d8f7f3ae17c23aafab5c46a2faffc93922022194b843d2735d67d792534bf",
+      "defined_global_functions": [
+        "AllocateReverb",
+        "ClearChannelFields",
+        "CompleteSoundSetup",
+        "GetFreeChannel",
+        "InitSound",
+        "LoadSoundBank",
+        "ResetSound",
+        "SetChannelPitch",
+        "SetMasterVolume",
+        "Start3DSoundVolPitch",
+        "StartSound",
+        "StartXM",
+        "func_0004D5F8",
+        "func_0004D69C",
+        "func_0004D740",
+        "func_0004D8B0",
+        "func_0004DB84",
+        "func_0004DBF8",
+        "func_0004DDA8",
+        "func_0004DE58",
+        "func_0004DF28",
+        "func_0004E024",
+        "func_0004E08C",
+        "func_0004E118",
+        "func_0004E170",
+        "func_0004E1DC",
+        "func_0004E348",
+        "func_0004E40C",
+        "func_0004E430",
+        "func_0004E454",
+        "func_0004E5E4",
+        "func_0004E67C",
+        "func_0004E8A8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/spool.c.obj",
+      "machine": "AMD64",
+      "sha256": "b0cf94547229b7a5c5a1c36c5fd057cdc259c1a8f9cd30dac4ef4c8f36474ed9",
+      "defined_global_functions": [
+        "CheckLoadAreaData",
+        "ClearRegion",
+        "InitSpooling",
+        "LoadInAreaTSets",
+        "LoadRegionData",
+        "ProcessSpoolInfoLump",
+        "SendSBK",
+        "SendTPage",
+        "StartSpooling",
+        "UnpackRegion",
+        "UpdateSpool",
+        "data_cb_misc",
+        "data_cb_regions",
+        "data_cb_textures",
+        "func_00032F98",
+        "func_0003336C",
+        "func_000334B4",
+        "func_00033AF8",
+        "func_00033E54",
+        "func_00033F5C",
+        "func_00034808",
+        "func_0003490C",
+        "func_00034EE4",
+        "func_000352D4",
+        "func_0003542C",
+        "func_000354D8",
+        "func_00035558",
+        "func_0003575C",
+        "ready_cb_regions",
+        "ready_cb_soundbank",
+        "ready_cb_textures",
+        "test_changemode"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/system.c.obj",
+      "machine": "AMD64",
+      "sha256": "db6fd009101d65ec8dff40f0b27df1d7c17865264cbde67ca8a51f1ebfdbeaf4",
+      "defined_global_functions": [
+        "CloseShutters",
+        "FadeGameScreen",
+        "Loadfile",
+        "LoadfileSeg",
+        "ShowLoadingScreen",
+        "d1_init_data_system",
+        "func_000503F4",
+        "func_000505E0",
+        "func_0005071C",
+        "func_000511EC",
+        "func_00051374",
+        "func_000513B4",
+        "func_000513D4",
+        "func_000514E0",
+        "func_00051540",
+        "func_0005167C",
+        "loadsectors",
+        "sector_ready"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/texture.c.obj",
+      "machine": "AMD64",
+      "sha256": "a9336fe942c1cc7ecd98542c7d47b3f4c0d0baa8c5f3eb7ca9e4366582a0d989",
+      "defined_global_functions": [
+        "Find_TexID",
+        "GetTEXINFName",
+        "GetTextureDetails",
+        "ProcessTextureInfo",
+        "func_000516AC",
+        "func_000516E4",
+        "func_00051ADC",
+        "func_00052198",
+        "func_00052434",
+        "func_000525B8",
+        "func_00052620",
+        "func_000527BC",
+        "func_00052944",
+        "func_00052A78",
+        "func_00052C04"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/tile.c.obj",
+      "machine": "AMD64",
+      "sha256": "7ef7031d6b38200f238780bd2882110360a26ad3b9eeef02d4064eef6cf2c05b",
+      "defined_global_functions": [
+        "d1_init_data_tile",
+        "func_000270D4",
+        "func_00027620",
+        "func_000277D4",
+        "func_00027A4C",
+        "func_00027E08",
+        "func_00028340",
+        "func_000287A4",
+        "func_00028AF8",
+        "func_00028FA4",
+        "func_00029448",
+        "func_000298B0",
+        "func_000298BC"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/xaplay.c.obj",
+      "machine": "AMD64",
+      "sha256": "1a8c336c696b45b2dcdebb3a7d2aff3d2f675b935f69e5955b618abcdd095b32",
+      "defined_global_functions": [
+        "cbready",
+        "d1_init_data_xaplay",
+        "func_0006F2DC",
+        "func_0006F478",
+        "func_0006F4D8",
+        "func_0006F57C",
+        "func_0006F5CC",
+        "func_0006F6DC",
+        "func_0006F6E8",
+        "func_0006F728"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/95fb596ecc582fa3e8abc7d99ce47f3d/source/Driver_Windows/native/src/xmplay.c.obj",
+      "machine": "AMD64",
+      "sha256": "c3e910b028fd7f0c72b10ccd0ff031c11ec41ad978e277e159edcc0b7c2a67ef",
+      "defined_global_functions": [
+        "ApplyEffs",
+        "Arpeggio",
+        "CalcPlayPos",
+        "ClearSPU",
+        "CurrentKeyStat",
+        "DoDolbySS",
+        "DoEEffects",
+        "DoS3MRetrig",
+        "DoToneSlide",
+        "DoTremolo",
+        "DoVibrato",
+        "DoVolSlide",
+        "DoXMPanSlide",
+        "GetFreeSongID",
+        "GetFreq2",
+        "InitSPUChannel",
+        "InitXMData",
+        "IntVols",
+        "JCalcPat",
+        "JPClearSPUFlags",
+        "JPlayEffects",
+        "JPlayNote",
+        "PlaySFX",
+        "SPE",
+        "SetFrq",
+        "SetInstr",
+        "SetNote",
+        "SetPer",
+        "SetVol",
+        "SilenceXM",
+        "UpdateEffs",
+        "UpdateHardware",
+        "UpdatePatternData",
+        "UpdateWithTimer",
+        "UpdateXMData",
+        "XM_CloseVAB",
+        "XM_CloseVAB2",
+        "XM_DoFullUpdate",
+        "XM_Init",
+        "XM_Pause",
+        "XM_Restart",
+        "XM_SetMasterVol",
+        "XM_SetSongPos",
+        "func_0006F81C",
+        "func_0006F8DC",
+        "func_0006FA0C",
+        "func_0006FA5C",
+        "func_0006FAAC",
+        "func_0006FD8C",
+        "func_0006FDB8",
+        "func_0007220C",
+        "func_00072C18",
+        "func_00072E1C",
+        "func_000732B4",
+        "func_000736C4",
+        "func_00073738",
+        "func_00073804",
+        "func_00073840",
+        "func_00073880",
+        "func_00073888",
+        "func_000738C0",
+        "func_000738CC",
+        "func_000738D4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/carchases.c.obj",
+      "machine": "AMD64",
+      "sha256": "e8a8124deb74d86cd061884c027c2fb7f8c0c1b788b27a300ae83734a11f7ae8",
+      "defined_global_functions": [
+        "func_001C8D08",
+        "func_001C8DC8",
+        "func_001C8DF0",
+        "func_001C8E20",
+        "func_001C8F54"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/cityselect.c.obj",
+      "machine": "AMD64",
+      "sha256": "beb11d642c607c9d38e4712336c9783b6a1ce1ce2a97e2c6192f1c4c26273e9a",
+      "defined_global_functions": [
+        "func_001C41D8",
+        "func_001C43EC",
+        "func_001C4440",
+        "func_001C444C",
+        "func_001C44FC",
+        "func_001C4554",
+        "func_001C4560",
+        "func_001C4610",
+        "func_001C4668",
+        "func_001C4674",
+        "func_001C46FC",
+        "func_001C4754",
+        "func_001C4760",
+        "func_001C4810",
+        "func_001C49C8",
+        "func_001C4A2C",
+        "func_001C4A50",
+        "func_001C4A7C",
+        "func_001C4AE4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/drivinggames.c.obj",
+      "machine": "AMD64",
+      "sha256": "30d20ec9fa24dd770654c9d0a9136e20aa113b7e6e0fb5545e8b978367d8e2a2",
+      "defined_global_functions": [
+        "func_001C4BC8",
+        "func_001C4D04",
+        "func_001C4DB0",
+        "func_001C4DC0",
+        "func_001C4DCC",
+        "func_001C4E54",
+        "func_001C4E64",
+        "func_001C4E70",
+        "func_001C4EFC",
+        "func_001C4F0C",
+        "func_001C4F18",
+        "func_001C4FA4",
+        "func_001C4FB4",
+        "func_001C4FC0",
+        "func_001C504C",
+        "func_001C505C",
+        "func_001C5068",
+        "func_001C51B8",
+        "func_001C51C8",
+        "func_001C51D4",
+        "func_001C5268",
+        "func_001C5650",
+        "func_001C5674",
+        "func_001C56A0",
+        "func_001C57FC",
+        "func_001C5820",
+        "func_001C584C",
+        "func_001C5968"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/gameplay.c.obj",
+      "machine": "AMD64",
+      "sha256": "1f6d9c5a36718d58eb00f45fce4e0d3836b40b0dbec31302a275c3b2d1bcca60",
+      "defined_global_functions": [
+        "func_001C6438",
+        "func_001C6554",
+        "func_001C6564",
+        "func_001C6574",
+        "func_001C657C",
+        "func_001C6594",
+        "func_001C65AC",
+        "func_001C65E8",
+        "func_001C6600",
+        "func_001C6618",
+        "func_001C6644",
+        "func_001C665C",
+        "func_001C6674",
+        "func_001C66B4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/hiscores.c.obj",
+      "machine": "AMD64",
+      "sha256": "7eba97355afae4e8c865aeedcb216a4580a9658ea9bd9aeec8058374a05b40d3",
+      "defined_global_functions": [
+        "func_001C7CA8",
+        "func_001C7D78",
+        "func_001C7D88",
+        "func_001C7D94",
+        "func_001C7DEC",
+        "func_001C7DFC",
+        "func_001C7E08",
+        "func_001C7F2C",
+        "func_001C7F3C",
+        "func_001C7F48",
+        "func_001C8018",
+        "func_001C80EC",
+        "func_001C8134",
+        "func_001C8144",
+        "func_001C8150",
+        "func_001C81B0",
+        "func_001C81C0",
+        "func_001C81CC",
+        "func_001C822C",
+        "func_001C823C",
+        "func_001C8248",
+        "func_001C82AC",
+        "func_001C82BC",
+        "func_001C82C8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/ladconfirm.c.obj",
+      "machine": "AMD64",
+      "sha256": "393162b5b1f6cc264d3978faf14cb05db4da2ac333a7f8697de77825fe1743b8",
+      "defined_global_functions": [
+        "func_001CA600",
+        "func_001CA7EC",
+        "func_001CA834",
+        "func_001CAA0C",
+        "func_001CAC70",
+        "func_001CACE0",
+        "func_001CAE64",
+        "func_001CAF70",
+        "func_001CB054",
+        "func_001CB070",
+        "func_001CB08C",
+        "func_001CB0A8",
+        "func_001CB0C4",
+        "func_001CB0E0",
+        "func_001CB0FC",
+        "func_001CB104",
+        "func_001CB124",
+        "func_001CB144",
+        "func_001CB14C",
+        "func_001CB16C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/ladlang.c.obj",
+      "machine": "AMD64",
+      "sha256": "aa946586ba01b9942e672c01a56df26de06d8cbb1d9293bd57836f5f7ed98b8d",
+      "defined_global_functions": [
+        "func_001CD0F8",
+        "func_001CD228",
+        "func_001CD230",
+        "func_001CD250",
+        "func_001CD270",
+        "func_001CD278",
+        "func_001CD298",
+        "func_001CD2C4",
+        "func_001CD2CC",
+        "func_001CD2EC",
+        "func_001CD318",
+        "func_001CD320",
+        "func_001CD340",
+        "func_001CD360",
+        "func_001CD368",
+        "func_001CD388",
+        "func_001CD3D8",
+        "func_001CD3E0",
+        "func_001CD400",
+        "func_001CD42C",
+        "func_001CD434",
+        "func_001CD454",
+        "func_001CD474",
+        "func_001CD47C",
+        "func_001CD49C",
+        "func_001CD4BC",
+        "func_001CD4C4",
+        "func_001CD4E4",
+        "func_001CD504",
+        "func_001CD514",
+        "func_001CD53C",
+        "func_001CD544",
+        "func_001CD554",
+        "func_001CD57C",
+        "func_001CD584",
+        "func_001CD58C",
+        "func_001CD594",
+        "func_001CD59C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/ladmenu.c.obj",
+      "machine": "AMD64",
+      "sha256": "e3a4cec481d6c71c5be51b36991a0d669f4aa19a7e5214042a566cd060c4369f",
+      "defined_global_functions": [
+        "func_001CCD58",
+        "func_001CCDF4",
+        "func_001CCE18",
+        "func_001CCEDC",
+        "func_001CCFCC",
+        "func_001CCFD4",
+        "func_001CCFF4",
+        "func_001CD018",
+        "func_001CD020",
+        "func_001CD040",
+        "func_001CD048",
+        "func_001CD050",
+        "func_001CD070",
+        "func_001CD090",
+        "func_001CD098",
+        "func_001CD0B8"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/ladoptions.c.obj",
+      "machine": "AMD64",
+      "sha256": "242f296939f5876fa19987f871e6abb61243ca49508835d87e60e8fbfa620ad9",
+      "defined_global_functions": [
+        "func_001CD5A8",
+        "func_001CD780",
+        "func_001CD90C",
+        "func_001CD9FC",
+        "func_001CDA20",
+        "func_001CDA28",
+        "func_001CDA48",
+        "func_001CDA5C",
+        "func_001CDA64",
+        "func_001CDA84",
+        "func_001CDAC4",
+        "func_001CDACC",
+        "func_001CDAEC",
+        "func_001CDB18",
+        "func_001CDB28",
+        "func_001CDB50",
+        "func_001CDB58",
+        "func_001CDB68",
+        "func_001CDB90",
+        "func_001CDB98",
+        "func_001CDBD0",
+        "func_001CDC0C",
+        "func_001CDC44"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/ladtext.c.obj",
+      "machine": "AMD64",
+      "sha256": "1b0ce1c60687e4dd2d95950824abd7aa3e76c16a146291370a03a55b9351bbcc",
+      "defined_global_functions": [
+        "func_001CA270",
+        "func_001CA298",
+        "func_001CA408"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/ladview.c.obj",
+      "machine": "AMD64",
+      "sha256": "4da53c45f9a1d745783f7d97f0167307b52fc110e09637f7302a2855b1b0d1e0",
+      "defined_global_functions": [
+        "func_001CB190",
+        "func_001CB290",
+        "func_001CB380",
+        "func_001CB4A0",
+        "func_001CB790",
+        "func_001CB95C",
+        "func_001CBA18",
+        "func_001CBA94",
+        "func_001CBA9C",
+        "func_001CBAA4",
+        "func_001CBD08",
+        "func_001CBE30",
+        "func_001CBEFC",
+        "func_001CC1D0",
+        "func_001CC76C",
+        "func_001CC894"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/nameentry.c.obj",
+      "machine": "AMD64",
+      "sha256": "a8e01af3625674291536cf76f55a05319c586a1b0013cb92bb58114a4baf6378",
+      "defined_global_functions": [
+        "func_001C8330",
+        "func_001C84C0",
+        "func_001C8640"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/newgame.c.obj",
+      "machine": "AMD64",
+      "sha256": "8ac8f799a7b9c13656841eb486afa5e641f552b2173dc1d4ad3ecf24992ed51b",
+      "defined_global_functions": [
+        "func_001C6DE0",
+        "func_001C6EA4",
+        "func_001C6EBC",
+        "func_001C6EC8",
+        "func_001C6F24",
+        "func_001C6F34",
+        "func_001C6F40"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/options.c.obj",
+      "machine": "AMD64",
+      "sha256": "d1714b6b31dfd21641812c7efee7c477c25618b985c515e04047259bcdfdb4a3",
+      "defined_global_functions": [
+        "func_001C3530",
+        "func_001C35F4",
+        "func_001C3604",
+        "func_001C3610",
+        "func_001C3668",
+        "func_001C3678",
+        "func_001C3684",
+        "func_001C36DC",
+        "func_001C36EC",
+        "func_001C36F8",
+        "func_001C374C",
+        "func_001C375C",
+        "func_001C3768",
+        "func_001C37BC",
+        "func_001C3988",
+        "func_001C3FD0"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/scoretable.c.obj",
+      "machine": "AMD64",
+      "sha256": "b6fdfc7d5e2a26c552511e3591c02cf5e129238047216ed04561d9085a2e0a03",
+      "defined_global_functions": [
+        "func_001C7730",
+        "func_001C786C",
+        "func_001C78A0",
+        "func_001C78A8",
+        "func_001C78B0",
+        "func_001C78F0",
+        "func_001C78F8",
+        "func_001C7900"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/soundopts.c.obj",
+      "machine": "AMD64",
+      "sha256": "d129d3067379a820d9c9e3f8ebc087128f1f8379ddfe84923e949587a92ca815",
+      "defined_global_functions": [
+        "func_001C6748",
+        "func_001C6894",
+        "func_001C68A4",
+        "func_001C68B4",
+        "func_001C68BC",
+        "func_001C6910",
+        "func_001C694C",
+        "func_001C6954",
+        "func_001C6970",
+        "func_001C6988",
+        "func_001C6990",
+        "func_001C6C3C",
+        "func_001C6CA8",
+        "func_001C6D20",
+        "func_001C6D78"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/ade13a6e1e12d50648fd63974a82f5d4/native/src/frontend/training.c.obj",
+      "machine": "AMD64",
+      "sha256": "481f0289bffeb8e37f9d7b1080def300e30c5e6cca829a83fb221ed13ba82e38",
+      "defined_global_functions": [
+        "func_001C5A30",
+        "func_001C5AEC",
+        "func_001C5B1C",
+        "func_001C5B28",
+        "func_001C5C10",
+        "func_001C5C40",
+        "func_001C5C4C",
+        "func_001C5D28",
+        "func_001C5EE0"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/cred/cred.c.obj",
+      "machine": "AMD64",
+      "sha256": "288af0ed1c080b476c186918e6aaa2aa751244c49f7096ba7dfec05b020ceb87",
+      "defined_global_functions": [
+        "func_001E088C",
+        "func_001E0974",
+        "func_001E0B0C",
+        "func_001E0BE8",
+        "func_001E0D40",
+        "func_001E10D4",
+        "func_001E1294",
+        "func_001E14D8",
+        "func_001E1660",
+        "func_001E1830",
+        "func_001E19B4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/frontend/cheats.c.obj",
+      "machine": "AMD64",
+      "sha256": "eaf6fc023cf4a31510d0fbedafc4676e34cc15f6c008062ad0f9aa8426474a11",
+      "defined_global_functions": [
+        "func_001C70F0",
+        "func_001C753C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/frontend/detail.c.obj",
+      "machine": "AMD64",
+      "sha256": "4fe5ff43a945a382e105ed727f0b02748b29d871cd16cbb288cc9a198d8672f2",
+      "defined_global_functions": [
+        "func_001C5F48",
+        "func_001C5F60",
+        "func_001C5F78",
+        "func_001C5F98",
+        "func_001C5FB0",
+        "func_001C5FC8",
+        "func_001C5FF4",
+        "func_001C600C",
+        "func_001C6024",
+        "func_001C6050",
+        "func_001C6068",
+        "func_001C6080",
+        "func_001C60A0",
+        "func_001C60B8",
+        "func_001C60D0",
+        "func_001C60D8",
+        "func_001C60F0",
+        "func_001C6108",
+        "func_001C6134",
+        "func_001C614C",
+        "func_001C6164",
+        "func_001C6184",
+        "func_001C619C",
+        "func_001C61B4",
+        "func_001C61D4",
+        "func_001C61EC",
+        "func_001C6204",
+        "func_001C6224",
+        "func_001C6240",
+        "func_001C6258",
+        "func_001C6278",
+        "func_001C6294",
+        "func_001C62AC",
+        "func_001C62CC",
+        "func_001C6370",
+        "func_001C63A4",
+        "func_001C63D4",
+        "func_001C6408"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/frontend/fecore.c.obj",
+      "machine": "AMD64",
+      "sha256": "e1be1fc555bc8146ce4366aa6c91b0633e0fe957a7c08635b31704fdea2f8c93",
+      "defined_global_functions": [
+        "func_001C1B00",
+        "func_001C1B4C",
+        "func_001C1BD4",
+        "func_001C1C4C",
+        "func_001C1F40",
+        "func_001C2014",
+        "func_001C2644",
+        "func_001C26E4",
+        "func_001C2DAC",
+        "func_001C2F78",
+        "func_001C334C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/frontend/femain.c.obj",
+      "machine": "AMD64",
+      "sha256": "a6b2cc76c6994d429ebec43c7d24efed3398bc0ca20830f5536dd8a48119f4be",
+      "defined_global_functions": [
+        "func_001C0AE8",
+        "func_001C0CCC",
+        "func_001C0CEC",
+        "func_001C0CF8",
+        "func_001C0DA4",
+        "func_001C0DD0",
+        "func_001C0DDC",
+        "func_001C0E2C",
+        "func_001C0E58",
+        "func_001C0E64",
+        "func_001C0EE8",
+        "func_001C0F10",
+        "func_001C0F1C",
+        "func_001C0F6C",
+        "func_001C0F8C",
+        "func_001C0F98",
+        "func_001C0FE8",
+        "func_001C1008",
+        "func_001C1014",
+        "func_001C106C",
+        "func_001C108C",
+        "func_001C1098",
+        "func_001C10E4",
+        "func_001C1104",
+        "func_001C1110",
+        "func_001C1160",
+        "func_001C11E4",
+        "func_001C1270",
+        "func_001C18AC",
+        "func_001C19C4"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/frontend/ladcam.c.obj",
+      "machine": "AMD64",
+      "sha256": "23b57fc6e70efa8dd5614e62475afad8cd93d9db05a2b2643f364a6a6c95388f",
+      "defined_global_functions": [
+        "func_001C96C8",
+        "func_001C9724",
+        "func_001C977C",
+        "func_001C9848",
+        "func_001C98F4",
+        "func_001C9928",
+        "func_001C9A0C",
+        "func_001C9A18",
+        "func_001C9C0C",
+        "func_001C9CF0",
+        "func_001C9E58"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/frontend/ladder.c.obj",
+      "machine": "AMD64",
+      "sha256": "57ce8c5afeec64e5b3bd3a93a5898331fe8d5588851948b7e9a8c45f06cdbcb8",
+      "defined_global_functions": [
+        "func_001C9048",
+        "func_001C9298",
+        "func_001C9344",
+        "func_001C9404"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/iview/iview.c.obj",
+      "machine": "AMD64",
+      "sha256": "3c407215c2c05d77caf7b10c9cedf51426cc9a321507b68e6fe7bb9ef216595e",
+      "defined_global_functions": [
+        "func_001E0290",
+        "func_001E1008",
+        "func_001E1248",
+        "func_001E14D4",
+        "func_001E16D8",
+        "func_001E19E4",
+        "func_001E1A14",
+        "func_001E1B70",
+        "func_001E1BCC",
+        "func_001E1D30",
+        "func_001E1E08",
+        "func_001E22CC",
+        "func_001E22F4",
+        "func_001E232C",
+        "func_001E282C",
+        "func_001E2AB4",
+        "func_001E2CC8",
+        "func_001E2D70",
+        "func_001E2E70",
+        "func_001E320C",
+        "func_001E32A0",
+        "func_001E3310",
+        "func_001E333C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/mcard/mcard.c.obj",
+      "machine": "AMD64",
+      "sha256": "15dd49c74a02ce2b4362f62ee2f727fc11c91fd34e865c3a6613917f993253ac",
+      "defined_global_functions": [
+        "func_000E6D60",
+        "func_000E6F14",
+        "func_000E6F98",
+        "func_000E7350",
+        "func_000E7398",
+        "func_000E7B2C",
+        "func_000E7F5C",
+        "func_000E806C",
+        "func_000E8B80",
+        "func_000E8CBC",
+        "func_000E8DD4",
+        "func_000E8E84",
+        "func_000E8F68",
+        "func_000E90D8",
+        "func_000E950C",
+        "func_000E9CE0",
+        "func_000EA484",
+        "func_000EAAFC",
+        "func_000EABBC",
+        "func_000EAE3C",
+        "func_000EB104",
+        "func_000EB1F8",
+        "func_000EB5B8",
+        "func_000EB728",
+        "func_000EC02C",
+        "func_000EC260",
+        "func_000EC280",
+        "func_000EC4DC",
+        "func_000EC508",
+        "func_000EC550",
+        "func_000EC6BC",
+        "func_000EC89C"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/nfmv/main.c.obj",
+      "machine": "AMD64",
+      "sha256": "5496aa27497cbbcd257fce07b233f1cba08f7cd37086c53cb9a888912d1cd17e",
+      "defined_global_functions": [
+        "func_80100C80",
+        "func_80100DF8",
+        "func_80100E4C",
+        "func_80100EA8",
+        "func_80100FB8",
+        "func_801010B4",
+        "func_80101160",
+        "func_801011C4",
+        "nfmv_main"
+      ]
+    },
+    {
+      "object": "CMakeFiles/d1_game_objects.dir/d5d20d8fc03239c0ce46c07a8691ce17/Driver_Windows/native/src/nfmv/movie.c.obj",
+      "machine": "AMD64",
+      "sha256": "d5b45257451ed1b7e2598c74fdfcc4c12ffbd128de4c17b42b7e39dced3c496d",
+      "defined_global_functions": [
+        "func_8010127C",
+        "func_801014C0",
+        "func_801015CC",
+        "func_80101904",
+        "func_80101958",
+        "func_801019C8",
+        "func_80101A7C",
+        "func_80101B48",
+        "func_80101BB0",
+        "func_80101C3C",
+        "func_80101CA0",
+        "func_80101D0C",
+        "func_80101D40",
+        "func_80101D60"
+      ]
+    }
+  ],
+  "game_compilation_commands": [
+    {
+      "source": "src/ai.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\ai.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\ai.c\""
+    },
+    {
+      "source": "src/bcollide.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\bcollide.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\bcollide.c\""
+    },
+    {
+      "source": "src/camera.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\camera.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\camera.c\""
+    },
+    {
+      "source": "src/cars.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\cars.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\cars.c\""
+    },
+    {
+      "source": "src/civ_ai.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\civ_ai.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\civ_ai.c\""
+    },
+    {
+      "source": "src/civ_draw.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\civ_draw.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\civ_draw.c\""
+    },
+    {
+      "source": "src/clearmem.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\clearmem.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\clearmem.c\""
+    },
+    {
+      "source": "src/cred/cred.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\cred\\cred.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\cred\\cred.c\""
+    },
+    {
+      "source": "src/debris.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\debris.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\debris.c\""
+    },
+    {
+      "source": "src/denting.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\denting.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\denting.c\""
+    },
+    {
+      "source": "src/director.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\director.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\director.c\""
+    },
+    {
+      "source": "src/draw.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\draw.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\draw.c\""
+    },
+    {
+      "source": "src/felony.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\felony.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\felony.c\""
+    },
+    {
+      "source": "src/flyby.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\flyby.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\flyby.c\""
+    },
+    {
+      "source": "src/fmvplay.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\fmvplay.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\fmvplay.c\""
+    },
+    {
+      "source": "src/frontend/carchases.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\carchases.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\carchases.c\""
+    },
+    {
+      "source": "src/frontend/cheats.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\frontend\\cheats.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\cheats.c\""
+    },
+    {
+      "source": "src/frontend/cityselect.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\cityselect.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\cityselect.c\""
+    },
+    {
+      "source": "src/frontend/detail.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\frontend\\detail.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\detail.c\""
+    },
+    {
+      "source": "src/frontend/drivinggames.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\drivinggames.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\drivinggames.c\""
+    },
+    {
+      "source": "src/frontend/fecore.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\frontend\\fecore.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\fecore.c\""
+    },
+    {
+      "source": "src/frontend/femain.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\frontend\\femain.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\femain.c\""
+    },
+    {
+      "source": "src/frontend/gameplay.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\gameplay.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\gameplay.c\""
+    },
+    {
+      "source": "src/frontend/hiscores.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\hiscores.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\hiscores.c\""
+    },
+    {
+      "source": "src/frontend/ladcam.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\frontend\\ladcam.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladcam.c\""
+    },
+    {
+      "source": "src/frontend/ladconfirm.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\ladconfirm.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladconfirm.c\""
+    },
+    {
+      "source": "src/frontend/ladder.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\frontend\\ladder.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladder.c\""
+    },
+    {
+      "source": "src/frontend/ladlang.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\ladlang.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladlang.c\""
+    },
+    {
+      "source": "src/frontend/ladmenu.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\ladmenu.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladmenu.c\""
+    },
+    {
+      "source": "src/frontend/ladoptions.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\ladoptions.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladoptions.c\""
+    },
+    {
+      "source": "src/frontend/ladtext.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\ladtext.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladtext.c\""
+    },
+    {
+      "source": "src/frontend/ladview.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\ladview.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\ladview.c\""
+    },
+    {
+      "source": "src/frontend/nameentry.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\nameentry.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\nameentry.c\""
+    },
+    {
+      "source": "src/frontend/newgame.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\newgame.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\newgame.c\""
+    },
+    {
+      "source": "src/frontend/options.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\options.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\options.c\""
+    },
+    {
+      "source": "src/frontend/scoretable.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\scoretable.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\scoretable.c\""
+    },
+    {
+      "source": "src/frontend/soundopts.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\soundopts.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\soundopts.c\""
+    },
+    {
+      "source": "src/frontend/training.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\ade13a6e1e12d50648fd63974a82f5d4\\native\\src\\frontend\\training.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\frontend\\training.c\""
+    },
+    {
+      "source": "src/gamesnd.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\gamesnd.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\gamesnd.c\""
+    },
+    {
+      "source": "src/handlers.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\handlers.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\handlers.c\""
+    },
+    {
+      "source": "src/handling.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\handling.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\handling.c\""
+    },
+    {
+      "source": "src/iview/iview.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\iview\\iview.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\iview\\iview.c\""
+    },
+    {
+      "source": "src/job_fx.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\job_fx.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\job_fx.c\""
+    },
+    {
+      "source": "src/ladder.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\ladder.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\ladder.c\""
+    },
+    {
+      "source": "src/main.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\main.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\main.c\""
+    },
+    {
+      "source": "src/map.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\map.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\map.c\""
+    },
+    {
+      "source": "src/mcard/mcard.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\mcard\\mcard.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\mcard\\mcard.c\""
+    },
+    {
+      "source": "src/misc_636.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\misc_636.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\misc_636.c\""
+    },
+    {
+      "source": "src/mission.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\mission.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\mission.c\""
+    },
+    {
+      "source": "src/models.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\models.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\models.c\""
+    },
+    {
+      "source": "src/motion_c.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\motion_c.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\motion_c.c\""
+    },
+    {
+      "source": "src/nfmv/main.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\nfmv\\main.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\nfmv\\main.c\""
+    },
+    {
+      "source": "src/nfmv/movie.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\d5d20d8fc03239c0ce46c07a8691ce17\\Driver_Windows\\native\\src\\nfmv\\movie.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\nfmv\\movie.c\""
+    },
+    {
+      "source": "src/nfmv/pad.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\nfmv\\pad.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\nfmv\\pad.c\""
+    },
+    {
+      "source": "src/objanim.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\objanim.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\objanim.c\""
+    },
+    {
+      "source": "src/objcoll.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\objcoll.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\objcoll.c\""
+    },
+    {
+      "source": "src/overmap.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\overmap.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\overmap.c\""
+    },
+    {
+      "source": "src/pad.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\pad.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\pad.c\""
+    },
+    {
+      "source": "src/pathfind.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\pathfind.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\pathfind.c\""
+    },
+    {
+      "source": "src/pause.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\pause.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\pause.c\""
+    },
+    {
+      "source": "src/pedest.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\pedest.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\pedest.c\""
+    },
+    {
+      "source": "src/players.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\players.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\players.c\""
+    },
+    {
+      "source": "src/pres.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\pres.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\pres.c\""
+    },
+    {
+      "source": "src/quad.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\quad.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\quad.c\""
+    },
+    {
+      "source": "src/roadbits.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\roadbits.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\roadbits.c\""
+    },
+    {
+      "source": "src/scores.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\scores.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\scores.c\""
+    },
+    {
+      "source": "src/shadow.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\shadow.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\shadow.c\""
+    },
+    {
+      "source": "src/sky.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\sky.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\sky.c\""
+    },
+    {
+      "source": "src/sound.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\sound.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\sound.c\""
+    },
+    {
+      "source": "src/spool.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\spool.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\spool.c\""
+    },
+    {
+      "source": "src/system.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\system.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\system.c\""
+    },
+    {
+      "source": "src/texture.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\texture.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\texture.c\""
+    },
+    {
+      "source": "src/tile.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\tile.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\tile.c\""
+    },
+    {
+      "source": "src/xaplay.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\xaplay.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\xaplay.c\""
+    },
+    {
+      "source": "src/xmplay.c",
+      "command": "installed-build-tools\\windows-tools\\llvm-mingw-20261117-ucrt-x86_64\\bin\\x86_64-w64-mingw32-clang.exe -DD1_ADDRESS32 -DD1_WINDOWS -DUSE_EXTENDED_PRIM_POINTERS=0 -DUSE_PGXP=0 -I\"verification-workspace/source/Driver Windows/native/include\" -I\"verification-workspace/source/Driver Windows/native/src\" -I\"verification-workspace/source/Driver Windows/native/port/windows\" -I\"verification-workspace/source/Driver Windows/native/port/android\" -I\"verification-workspace/source/Driver Windows/native/port/pc\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include\" -I\"verification-workspace/source/Driver Windows/native/port/psycross/include/psx\" -g -std=gnu11 \"-ffile-prefix-map=verification-workspace/source/Driver Windows=driver-source\" -ffile-prefix-map=installed-build-tools/windows-tools/llvm-mingw-20261117-ucrt-x86_64=toolchain -include \"verification-workspace/source/Driver Windows/native/port/pc/pc_compat.h\" -funsigned-char -fno-strict-aliasing -fwrapv -fgnu89-inline -Wno-everything -Werror=int-conversion -Werror=pointer-to-int-cast -Werror=int-to-pointer-cast -ferror-limit=0 -o CMakeFiles\\d1_game_objects.dir\\95fb596ecc582fa3e8abc7d99ce47f3d\\source\\Driver_Windows\\native\\src\\xmplay.c.obj -c \"verification-workspace\\source\\Driver Windows\\native\\src\\xmplay.c\""
+    }
+  ],
+  "source_review": [
+    "CMake compiles all 75 game C files and links their AMD64 COFF objects into driver.exe.",
+    "d1_main is called directly by Windows startup. Original addresses map to C function pointers; unresolved callback addresses abort.",
+    "pc_psxram stores original image bytes as non-executable data; it is not an instruction execution engine.",
+    "pc_psyq.c implements BIOS API replacements using native C/library calls. Exec calls the linked native FMV player.",
+    "Source inspection found no PS1 CPU fetch/decode/execute loop, dynamic recompilation engine or BIOS-ROM loader in the Windows target.",
+    "PsyCross and the PC layer reimplement platform, GPU/GTE, audio and file APIs. Mission-script interpretation and media decoding are not PS1 CPU interpretation."
+  ],
+  "limits": [
+    "Not a formal mathematical proof of absence of every possible execution path.",
+    "No GitHub-hosted build was performed; no published online executable existed to compare against.",
+    "This SHA-256 identifies this build, not a guarantee of deterministic hashes across build times or machines.",
+    "Native Windows x64 machine code is not byte-identical to the PS1 reference binaries.",
+    "The published snapshot has missing verification files and stale checksum-manifest entries; see online-source-provenance.json."
+  ],
+  "runtime_smoke_test": {
+    "process_exit": 0,
+    "data_validation_exit": 0,
+    "quit_vblank": 4200,
+    "input_script": "1800=D,1900=D,2000=D,2100=D,2200=D,2300=Return,2500=Return,2700=Return,2900-3600=W,3100-3250=D,3700=Escape,3900=Escape,3950-4100=W",
+    "method": "Scripted key states through the native Windows keyboard mapping; no BIOS file supplied.",
+    "telemetry": [
+      {
+        "tick": 0,
+        "position": [
+          134000,
+          164,
+          420739
+        ],
+        "speed": 0
+      },
+      {
+        "tick": 120,
+        "position": [
+          125972,
+          164,
+          420736
+        ],
+        "speed": 173
+      },
+      {
+        "tick": 240,
+        "position": [
+          116424,
+          164,
+          423557
+        ],
+        "speed": 109
+      },
+      {
+        "tick": 360,
+        "position": [
+          138226,
+          176,
+          424224
+        ],
+        "speed": 38
+      },
+      {
+        "tick": 480,
+        "position": [
+          136696,
+          164,
+          419679
+        ],
+        "speed": 68
+      }
+    ],
+    "scope": "Startup, data/overlay fixups, menu navigation and a short Miami driving session. Not full-game equivalence or complete gameplay coverage."
+  }
+}

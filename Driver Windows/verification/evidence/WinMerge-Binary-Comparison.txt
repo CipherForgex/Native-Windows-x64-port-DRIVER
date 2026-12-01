@@ -1,0 +1,13 @@
+WINMERGE BINARY COMPARISON — TEXT TRANSCRIPTION
+
+Compare Original with Rebuilt
+01/12/2026 06:33:56
+Filename | Folder | Comparison Result | Left Date | Right Date | Extension
+CRED.BIN | .\ | Identical | 01/12/2026 05:06:08 | * 01/12/2026 06:16:24 | BIN
+FRONTEND.BIN | .\ | Identical | 01/12/2026 05:06:08 | * 01/12/2026 06:16:25 | BIN
+IVIEW.BIN | .\ | Identical | 01/12/2026 05:06:08 | * 01/12/2026 06:16:24 | BIN
+MCARD.BIN | .\ | Identical | 01/12/2026 05:06:08 | * 01/12/2026 06:16:24 | BIN
+NFMV.EXE | .\ | Identical | 01/12/2026 05:06:08 | * 01/12/2026 05:08:07 | EXE
+SLUS_008.42 | .\ | Identical | 01/12/2026 05:06:08 | * 01/12/2026 06:16:18 | 42
+
+Transcribed from the recorded WinMerge report; comparison results and timestamps are retained. The native report was HTML; only this text version is distributed.

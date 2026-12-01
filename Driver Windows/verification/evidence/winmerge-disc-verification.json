@@ -1,0 +1,18 @@
+{
+  "application": "WinMerge",
+  "version": "2.16.60.2",
+  "mode": "Binary",
+  "exit_code": 0,
+  "identical_pairs": 6,
+  "source": "Fresh extraction from original MODE2/2352 BIN/CUE image, with ISO9660 file records and disc SHA-256 recorded in disc-extraction.json.",
+  "rebuilt": "Current PS1 reference outputs copied from the matching build.",
+  "read_only_inputs": true,
+  "original_report_sha256": "d781a9c5dd87b6fecf88fe0f0af1188c372856dcbf669155f55d847fae0c9eef",
+  "redaction": "Only private directory prefixes and the UTF-8 BOM were removed from the shared HTML; comparison rows and timestamps are unchanged.",
+  "scope": "Six executable files inside the disc image, not a complete reconstructed disc image and not the native Windows executable.",
+  "historical_shared_html_sha256": "0d0e62252ed4b3d50b461a4dad3da1927d9067f029f7fe070876aa16079f885c",
+  "shared_report_file": "WinMerge-Disc-Comparison.txt",
+  "shared_report_format": "plain text",
+  "shared_report_sha256": "0448da1d99c1b3c7ec3c03feb557fcab93cb02d80628e0840d7990f8819f1ce3",
+  "text_transcription_note": "Comparison rows and recorded timestamps retained; formatting converted to plain text. Historical HTML fingerprints identify the earlier report and are not checksums of this text file."
+}

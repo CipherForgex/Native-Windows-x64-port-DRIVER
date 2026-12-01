@@ -1,0 +1,31 @@
+
+7-Zip 26.05 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-10-21
+
+Scanning the drive for archives:
+1 file, 380903086 bytes (364 MiB)
+
+Extracting archive: private-inputs\Driver - You Are the Wheelman (USA) (v1.1).7z
+
+WARNINGS:
+There are data after the end of archive
+
+--
+Path = private-inputs\Driver - You Are the Wheelman (USA) (v1.1).7z
+Type = 7z
+WARNINGS:
+There are data after the end of archive
+Physical Size = 380903048
+Tail Size = 38
+Headers Size = 209
+Method = LZMA:96m
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Archives with Warnings: 1
+
+Warnings: 1
+Files: 2
+Size:       747030588
+Compressed: 380903086

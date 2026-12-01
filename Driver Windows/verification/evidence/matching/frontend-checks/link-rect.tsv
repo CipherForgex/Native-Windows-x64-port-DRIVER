@@ -1,0 +1,3 @@
+symbol	result	detail
+func_001C2114	pass	src/pilot/frontend/func_001C2114.wip.c: 0x001C2114 size 0x530, .rodata at 0x1C0170; exe identical
+(combined)	pass	1 passing functions linked together: sha1 62f9e054eccd83f0aa688b6e1b5aad5693f35849

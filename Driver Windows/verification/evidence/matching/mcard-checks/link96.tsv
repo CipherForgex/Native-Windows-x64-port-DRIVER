@@ -1,0 +1,3 @@
+symbol	result	detail
+func_000E96F8	pass	src/pilot/mcard/func_000E96F8.wip.c: 0x000E96F8 size 0x5E8; exe identical
+(combined)	pass	1 passing functions linked together: sha1 d25d51e8bf2226168551f46da83b238f7a62754b

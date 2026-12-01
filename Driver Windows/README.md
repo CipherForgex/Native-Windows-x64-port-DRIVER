@@ -111,3 +111,15 @@ BIN/CUE image and compared with the current PS1 rebuild using WinMerge in Binary
 mode: **6 Identical, exit code 0**. An independent direct comparison examined
 **940,776 bytes with zero differences**. This verifies the six executable files
 inside the disc, not an entire rebuilt disc image or the native Windows executable.
+
+## Text verification reports
+
+See [the verification index](verification/README.md) for direct byte comparisons,
+plain-text WinMerge results, and the fresh native Windows build audit from the
+frozen public source. The records include hashes, build logs, linker evidence
+and the tested scope. All verification reports are provided as text.
+
+The current SHA256SUMS.txt records the bytes of the committed files. Downloaded
+source should use LF line endings; local editors can change file hashes if they
+convert line endings. Historical export manifests retain their original scope
+and do not replace the current repository checksum list.

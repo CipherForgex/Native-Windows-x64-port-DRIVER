@@ -61,3 +61,6 @@ local.properties
 !**/slus_008.42.yaml
 !**/slus_008.42.sha1
 !verification/evidence/*.log
+
+# Text verification build logs
+!verification/**/*.log

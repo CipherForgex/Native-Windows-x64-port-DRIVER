@@ -1,0 +1,114 @@
+{
+  "scope": "Current Windows additions and compatibility fixes.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "1fb9b08af53013af0fd97097becaf49717c6cda49a45c1fbb495bafb7564e8c3"
+    },
+    {
+      "path": "BUILD_WINDOWS_BYOR.md",
+      "sha256": "e9f028b56595a6aaa5646ffbed00b6a7fc11138403d7f26a6bacfebd9af36069"
+    },
+    {
+      "path": "port/android/test_address.c",
+      "sha256": "67e8b7b72625657e4ced66260488e6ce019f61e6a933eb40c98235a1c63cd095"
+    },
+    {
+      "path": "port/pc/pc_compat.h",
+      "sha256": "e0cdca3f1f8d8de8bcc6a40240f4793e4ca8aafbb3be8608db75429033e2d270"
+    },
+    {
+      "path": "port/pc/pc_gendata.py",
+      "sha256": "9fbb4383dc07f421616c7a50e7ade889df467d4e014ffd1d852773e08247658a"
+    },
+    {
+      "path": "port/pc/pc_mcard.c",
+      "sha256": "3af6b7b84b285f148a5812c8e7b23f09f76809912ffb8b16a55fce5688e8b675"
+    },
+    {
+      "path": "port/psycross/src/PsyX_main.cpp",
+      "sha256": "7d6b8f8963baa8a4a5daae214db4b88651fa5cb8ab6efcbab2eeb27b3e186fc3"
+    },
+    {
+      "path": "port/psycross/src/audio/PsyX_SPUAL.cpp",
+      "sha256": "8845952a43b39a2c65606423d591dc71cf1a8c763afe092967e6c6273f049765"
+    },
+    {
+      "path": "port/psycross/src/pad/PsyX_pad.cpp",
+      "sha256": "ce40dc97dc93258d433516149ad86ba5709452c2a2a8fa3cc1e1371bf1f1385f"
+    },
+    {
+      "path": "port/psycross/src/render/PsyX_render.cpp",
+      "sha256": "3541ff0715a5a4ece2cd46e680af3dff72ac25acf8bc3dd0d7d5365c84a3104a"
+    },
+    {
+      "path": "port/windows/CMakeLists.txt",
+      "sha256": "2a2e6f29fa33afe2557a077759d29b44a48411882dd549cffc5811c46ead57ff"
+    },
+    {
+      "path": "port/windows/build.py",
+      "sha256": "b95e6e7700b0a40bf5ea6efe8784eab02b2fdaf2fad87aad38cc555a0ca1d9b5"
+    },
+    {
+      "path": "port/windows/coff_sizes.py",
+      "sha256": "1c024aaaf58716121d1ffda51b79bc3c591ef1de1da75006064b0f45974fae6e"
+    },
+    {
+      "path": "port/windows/d1_controls.c",
+      "sha256": "f4db8c58b5e0258f65206a35a267b28ec97cc17adc712af0d6aa9a4e9ba10c24"
+    },
+    {
+      "path": "port/windows/d1_keyboard.c",
+      "sha256": "3e6efbbf8294af021d25887f2ee490cc28aba867f349f7848b17978a00ac70f8"
+    },
+    {
+      "path": "port/windows/d1_keyboard.h",
+      "sha256": "9975abb8badeb85c9bc955d60048f5a5a6a0c6497f3c08e0f4f6e27710523a1f"
+    },
+    {
+      "path": "port/windows/d1_main.c",
+      "sha256": "2cc20fc20a5c3070635e442860116277cea4832585c027f92763a2f849df4e02"
+    },
+    {
+      "path": "port/windows/generate_link.py",
+      "sha256": "6ad71d76e17de8b94a5b75cf6f00db9b55c1d9d51a5db84e38257da3aec409cb"
+    },
+    {
+      "path": "port/windows/package.py",
+      "sha256": "6fc4e2b19a3de8b65d2552d6284617472da8323d0d8f4a9129ffcd68e6129c76"
+    },
+    {
+      "path": "port/windows/test_colour.c",
+      "sha256": "a5385d3b7a93e9c649648dea6961c35e67c899ccf7e6f08438bb782cf4dd4e06"
+    },
+    {
+      "path": "port/windows/test_keyboard.c",
+      "sha256": "121efbae2ab9011f50d4ee7bacefa6017e356a80191cf23548e99a5367b70e86"
+    },
+    {
+      "path": "port/windows/test_mcard.c",
+      "sha256": "9faff8f24ccc09174f608e134aaa2e4ec3e933a275ae5b185940dd1dbc1015c5"
+    },
+    {
+      "path": "port/windows/win_host.c",
+      "sha256": "d08298006c48a433a95800c34d3942c4667cd154462fdb4dea7ec7bce2009e55"
+    },
+    {
+      "path": "src/frontend/options.c",
+      "sha256": "dc49a1a8f186d426cc993f899f0637531f227dce35d862c90fbc481cdf85e778"
+    },
+    {
+      "path": "src/main.c",
+      "sha256": "34c8215cef03ab499b9b80e5f8db1b2d0074fb516a62b5d63d189e71fbd5c642"
+    },
+    {
+      "path": "src/mission.c",
+      "sha256": "0f5efebba7417ac7e80ca2f8f0dd951dc40b337db0b6b4fe17d1682186fd058b"
+    },
+    {
+      "path": "src/pause.c",
+      "sha256": "bff9101f658cdf938617722468e837bb946375b3ec3488bdb5b0ece05a958342"
+    }
+  ],
+  "record_context": "Historical local export/build record restored for provenance. For the frozen public source build see ../online-source/. The current repository inventory is covered by the top-level SHA256SUMS.txt."
+}

@@ -1,0 +1,18 @@
+Controls and keyboard regression; process exit 0.
+[driving] tick=0 car=(134000,164,420739) speed=0
+[driving] tick=120 car=(125796,164,420735) speed=175
+[driver1] vblank 5000: shot_5000.ppm (512x240 at 0,256)
+[driving] tick=240 car=(115210,175,417271) speed=93
+[driver1] vblank 5500: shot_5500.ppm (512x240 at 0,256)
+[driving] tick=360 car=(117092,171,416766) speed=67
+[driving] tick=480 car=(125668,182,399093) speed=251
+[driving] tick=600 car=(127816,163,391404) speed=124
+[driver1] vblank 6200: shot_6200.ppm (512x240 at 0,256)
+[driving] tick=720 car=(128026,192,389906) speed=1
+[driving] tick=840 car=(128011,192,389881) speed=1
+[driver1] vblank 6800: shot_6800.ppm (512x240 at 0,0)
+[driver1] D1_QUIT: exit at vblank 7000
+[controls] Windows keyboard screen opened
+[controls] Windows keyboard screen closed
+[controls] Windows keyboard screen opened
+[controls] Windows keyboard screen closed

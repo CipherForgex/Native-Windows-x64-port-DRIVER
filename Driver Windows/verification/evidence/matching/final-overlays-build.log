@@ -1,0 +1,45 @@
+.venv/bin/python tools/mainsyms.py
+build/NFMV.EXE: OK
+3014 addresses / 3015 names from build/slus_008.42.elf
+.venv/bin/python tools/linkcheck.py --target frontend -j 2 --workdir build/tulink-frontend --link build/frontend.elf --tu src/frontend/carchases.c src/frontend/cheats.c src/frontend/cityselect.c src/frontend/detail.c src/frontend/drivinggames.c src/frontend/fecore.c src/frontend/femain.c src/frontend/gameplay.c src/frontend/hiscores.c src/frontend/ladcam.c src/frontend/ladconfirm.c src/frontend/ladder.c src/frontend/ladlang.c src/frontend/ladmenu.c src/frontend/ladoptions.c src/frontend/ladtext.c src/frontend/ladview.c src/frontend/nameentry.c src/frontend/newgame.c src/frontend/options.c src/frontend/scoretable.c src/frontend/soundopts.c src/frontend/training.c
+.venv/bin/python tools/linkcheck.py --target mcard -j 2 --workdir build/tulink-mcard --link build/mcard.elf --tu src/mcard/mcard.c
+baseline relink from 152 blocks: sha1 OK
+baseline relink from 747 blocks: sha1 OK
+mcard: 35 functions 0x000E6D60-0x000ED52C
+carchases: 5 functions 0x001C8D08-0x001C9048
+.venv/bin/python tools/linkcheck.py --target cred -j 2 --workdir build/tulink-cred --link build/cred.elf --tu src/cred/cred.c
+baseline relink from 46 blocks: sha1 OK
+cheats: 2 functions 0x001C70F0-0x001C7730
+cityselect: 19 functions 0x001C41D8-0x001C4BC8
+cred: 13 functions 0x001E06B8-0x001E1AB4
+.venv/bin/python tools/linkcheck.py --target iview -j 2 --workdir build/tulink-iview --link build/iview.elf --tu src/iview/iview.c
+detail: 38 functions 0x001C5F48-0x001C6438
+drivinggames: 28 functions 0x001C4BC8-0x001C5A30
+baseline relink from 98 blocks: sha1 OK
+fecore: 12 functions 0x001C1B00-0x001C3530
+femain: 30 functions 0x001C0AE8-0x001C1B00
+gameplay: 14 functions 0x001C6438-0x001C6748
+hiscores: 24 functions 0x001C7CA8-0x001C8330
+iview: 23 functions 0x001E0290-0x001E3358
+mips-linux-gnu-objcopy -O binary build/mcard.elf build/MCARD.BIN
+mips-linux-gnu-objcopy -O binary build/cred.elf build/CRED.BIN
+mips-linux-gnu-objcopy -O binary build/iview.elf build/IVIEW.BIN
+build/MCARD.BIN: OK
+build/CRED.BIN: OK
+build/IVIEW.BIN: OK
+ladcam: 11 functions 0x001C96C8-0x001CA270
+ladconfirm: 20 functions 0x001CA600-0x001CB190
+ladder: 4 functions 0x001C9048-0x001C96C8
+ladlang: 38 functions 0x001CD0F8-0x001CD5A8
+ladmenu: 16 functions 0x001CCD58-0x001CD0F8
+ladoptions: 24 functions 0x001CD5A8-0x001CDC80
+ladtext: 3 functions 0x001CA270-0x001CA600
+ladview: 16 functions 0x001CB190-0x001CCD58
+nameentry: 3 functions 0x001C8330-0x001C8D08
+newgame: 7 functions 0x001C6DE0-0x001C70F0
+options: 16 functions 0x001C3530-0x001C41D8
+scoretable: 8 functions 0x001C7730-0x001C7CA8
+soundopts: 15 functions 0x001C6748-0x001C6DE0
+training: 9 functions 0x001C5A30-0x001C5F48
+mips-linux-gnu-objcopy -O binary build/frontend.elf build/FRONTEND.BIN
+build/FRONTEND.BIN: OK
