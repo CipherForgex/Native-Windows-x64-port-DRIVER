@@ -352,7 +352,7 @@ extern void func_001C19C4();
 extern void func_001C49C8();
 extern void func_001C5EE0();
 extern void func_000E7350();
-extern void func_000E6F14();
+extern void func_000E6F14(short x, short y, char font, char justify, unsigned char *rgb);
 extern void func_000E6F98();
 extern void PC_ModMenuExtra(void *tbl);
 

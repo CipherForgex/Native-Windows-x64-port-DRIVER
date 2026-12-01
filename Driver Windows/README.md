@@ -17,6 +17,10 @@ All six complete reference binaries were compared directly: **940,776 bytes per 
 
 ## Repository layout
 
+The latest native update corrects a Windows x64 argument mismatch that could
+crash the Cheats screen. See the [menu update and reference recheck](verification/windows-menu-update-2026-12-01.txt)
+for the tested scope and current executable hash. The PS1 reference is unchanged.
+
 | Directory | Contents |
 |---|---|
 | `native/` | ARM64 Android and Windows x64 development source, build helpers and tests |

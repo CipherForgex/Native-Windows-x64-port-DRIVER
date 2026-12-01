@@ -1,0 +1,75 @@
+Driver Windows x64 - menu update and reference preservation
+Date: 2026-12-01
+
+CHANGE
+The native frontend used an unprototyped declaration for func_000E6F14.
+On Windows x64, a literal zero passed as the fifth argument could occupy
+only 32 bits of a stack argument that the callee reads as a 64-bit pointer.
+The observed Cheats crash dereferenced an invalid colour pointer at
+mcard.c:323. The three native callers now declare the exact parameter
+types, including the unsigned-char pointer used for the optional colour.
+
+Changed native files:
+  src/frontend/cheats.c
+  src/frontend/fecore.c
+  port/pc/wips_pc.c
+
+No Controls-menu change is part of this update. No PS1 reference source
+was changed. No BIOS dependency or CPU interpreter was introduced.
+
+OBSERVED TESTS
+The crash was reproduced under a debugger before the correction.
+The corrected build entered the real Cheats menu, switched Invincibility
+from OFF to ON and back to OFF, and returned to the main menu. The test
+unlocked that cheat in test-process memory; it did not alter the player's
+save or the distributed game defaults.
+
+The Take a Ride Miami daytime failure path was exercised by setting the
+car's damage above its totalled threshold in test-process memory. Keyboard
+input selected Play Again. A breakpoint confirmed the Play Again handler
+ran, and the simulation restarted and continued beyond 1,200 ticks.
+That confirmed retry was on the preserved pre-update build. Consequently,
+this report does not claim a separately diagnosed restart-code repair.
+The player subsequently reported that the issue was resolved. Attempts
+that selected Exit are excluded from the successful retry evidence.
+
+All five component tests passed on the corrected native build:
+  address_layout, rle_decode, windows_save, windows_keyboard,
+  colour_endpoints.
+
+This is targeted verification, not a claim of exhaustive gameplay testing.
+
+PS1 REFERENCE RECHECK
+All 634 reference files retain their pre-update SHA-256 values.
+The six preserved rebuilt binaries were compared directly with the
+disc-extracted originals again. Every byte agrees. This is a recheck of
+the previously built reference outputs, not a new reference compilation.
+
+File           Bytes     Differing bytes
+CRED.BIN       79,992    0
+FRONTEND.BIN   78,600    0
+IVIEW.BIN      17,120    0
+MCARD.BIN      50,312    0
+NFMV.EXE      159,744    0
+SLUS_008.42   555,008    0
+TOTAL        940,776    0
+
+The recorded reference result remains 1,259 / 1,259 counted game
+functions and 501,420 / 501,420 counted game-code bytes. Its scope and
+exclusions remain as described in the repository README.
+
+WINDOWS EXECUTABLE
+Format inspected: PE32+, machine AMD64 (0x8664).
+SHA-256 of the installed executable after removing debug information:
+5f5010110dc73864c7476fefe811f0326010108cb54fd9e960ba0bacd87ebded
+
+The native Windows executable is not byte-identical to a PS1 executable.
+The 100% byte-match claim applies to the separate PS1 reference build.
+
+DISTRIBUTION
+This repository and its source ZIP contain source and text documentation.
+They do not contain the executable, extracted game data, disc images,
+memory-card saves or BIOS files. Players supply their supported disc data.
+Existing local game assets and the player's memory card are preserved.
+The root SHA256SUMS.txt describes the current source package; historical
+build reports retain their original hashes and scope.

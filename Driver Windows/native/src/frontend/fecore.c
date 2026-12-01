@@ -50,7 +50,7 @@ extern void func_0004E08C();
 extern void func_0006F2DC();
 extern void func_0006F57C();
 extern void func_000E7350();
-extern void func_000E6F14();
+extern void func_000E6F14(short x, short y, char font, char justify, unsigned char *rgb);
 extern void func_000E6F98();
 extern POLY_FT4 D_001D2C70[];
 extern POLY_FT4 D_001D2CC0[];

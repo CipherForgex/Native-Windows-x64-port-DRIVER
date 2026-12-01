@@ -31,7 +31,7 @@ extern void func_001C2114();
 extern void func_001C19C4();
 extern void func_001C11E4();
 extern D1_PTR_VALUE(typeof ((char *)0)) D_001CEA40[];
-extern void func_000E6F14();
+extern void func_000E6F14(short x, short y, char font, char justify, unsigned char *rgb);
 extern void func_000E6F98();
 
 /* ---- functions defined in this file ---- */

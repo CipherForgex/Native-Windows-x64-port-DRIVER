@@ -8,6 +8,7 @@ game binaries, screenshots or formatted binary documents are included.
 - [WinMerge comparison against fresh disc extraction](evidence/WinMerge-Disc-Comparison.txt)
 - [Fresh build from the frozen public source](online-source/Driver-Windows-Verification.md)
 - [Restoration inventory](restoration-inventory.json)
+- [Windows menu update and PS1 reference recheck](windows-menu-update-2026-12-01.txt)
 
 The historical evidence retains its original dates and scope. The online-source
 records verify commit aef1e39fa2736d9cf7ddb2707fea61868a55c1c3 and report the missing
